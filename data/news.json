@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-28T18:38:36Z",
+      "fetchedAt": "2026-11-28T20:28:56Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo#1",
+          "title": "Lens striker Sima scores five goals in 38 minutes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+          "description": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
+          "author": "",
+          "publishedAt": "2026-11-28T19:56:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3183/live/dc9181e0-eb5f-11f1-9cf7-135cfa88f02c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o#0",
+          "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+          "description": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+          "author": "",
+          "publishedAt": "2026-11-28T19:39:15Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno#0",
+          "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+          "description": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+          "author": "",
+          "publishedAt": "2026-11-28T19:36:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo#0",
+          "title": "From jeers to European dreams - how Farke transformed Leeds",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+          "author": "",
+          "publishedAt": "2026-11-28T18:51:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o#2",
           "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
@@ -57,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo#5",
           "title": "Swansea close in on Alexandersson as next boss",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
           "description": "Swansea City are close to agreeing a deal to appoint Freyr Alexandersson as their new head coach.",
@@ -67,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32da/live/2a878c80-eb30-11f1-8c00-ff7035d56586.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo#5",
           "title": "England call up Wubben-Moy for World Cup play-off",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
@@ -77,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo#5",
           "title": "Work in progress but Liverpool find belief again with Iraola",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
           "description": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
@@ -87,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o#3",
           "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
           "description": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
@@ -95,16 +135,6 @@
           "publishedAt": "2026-11-28T11:53:00Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo#5",
-          "title": "Man Utd trigger Fernandes' one-year contract extension",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United activate an option on captain Bruno Fernandes' contract, extending it until 2028.",
-          "author": "",
-          "publishedAt": "2026-11-28T10:28:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b71f/live/40130840-ea6d-11f1-a094-5fdc692f3e33.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo#5",
@@ -127,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23d7/live/8dc009a0-eb06-11f1-a094-5fdc692f3e33.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo#5",
           "title": "Ranking the Premier League's ultimate free-kick specialists",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
           "description": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
@@ -147,27 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e08/live/726932e0-ea56-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o#5",
-          "title": "How dad's embarrassment was making of Gross at Brighton",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss",
-          "description": "Pascal Gross says his dad 'embarrassment' at him looking for free-kicks played an important part in him becoming the player he is today at Brighton.",
-          "author": "",
-          "publishedAt": "2026-11-28T07:25:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/feb8/live/786c73f0-e8ee-11f1-8808-1d4222955d7e.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c35y1kgn2l90o#5",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c35y1kgn2l90o?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-11-28T07:04:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#3",
           "title": "How a football team rebuilt after 19 players died in plane crash",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
           "description": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
@@ -217,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70aa/live/6d1cc8f0-eab1-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o#5",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o#15",
           "title": "Celtic defend head of security amid Green Brigade row",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss",
           "description": "Celtic defend their head of security Mark Hargreaves and the action taken against the Green Brigade last season.",
@@ -241,8 +251,68 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-28T18:38:36Z",
+      "fetchedAt": "2026-11-28T20:28:56Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Ipswich latest: 'Best mentality in the PL' - O'Neil hails players after Villa comeback",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-28T20:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
+        },
+        {
+          "guid": "",
+          "title": "Ipswich come from behind TWICE to share points with Villa",
+          "url": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+          "description": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+          "author": "",
+          "publishedAt": "2026-11-28T19:35:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419159.jpg?20261128193715"
+        },
+        {
+          "guid": "",
+          "title": "Ipswich twice fight back in exciting draw with Villa",
+          "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+          "description": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+          "author": "",
+          "publishedAt": "2026-11-28T19:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-leif-davis-premier-league_7419110.jpg?20261128185024"
+        },
+        {
+          "guid": "",
+          "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
+          "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-28T19:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817"
+        },
+        {
+          "guid": "",
+          "title": "Bayern struggle without Kane as Kimmich sent off in Hamburg draw",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-28T19:01:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-joshua-kimmich-bayern_7419120.jpg?20261128190809"
+        },
+        {
+          "guid": "",
+          "title": "Pochettino admits Man Utd job is tougher than he expected",
+          "url": "https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+          "description": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
+          "author": "",
+          "publishedAt": "2026-11-28T19:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7418833.jpg?20261128165120"
+        },
         {
           "guid": "",
           "title": "Coventry latest: Lampard defends switch to back three in Leeds defeat",
@@ -275,17 +345,7 @@
         },
         {
           "guid": "",
-          "title": "Brentford latest: Andrews hails Wilson in Thiago absence after Old Trafford double",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-28T17:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049"
-        },
-        {
-          "guid": "",
-          "title": "Naderi scores 99th-minute winner in dramatic Rangers victory over Falkirk",
+          "title": "90+9! Naderi scores late winner as Rangers move top",
           "url": "https://www.skysports.com/football/rangers-vs-falkirk/report/558421",
           "description": "Ryan Naderi's last-gasp penalty gave Rangers their 10th straight Premiership win as they stormed to the top of the table.",
           "author": "",
@@ -365,16 +425,6 @@
         },
         {
           "guid": "",
-          "title": "Joao Gomes nets spectacular strike for Villa at Ipswich LIVE!",
-          "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/live/559559",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-28T15:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-joao-gomes_7419036.jpg?20261128180212"
-        },
-        {
-          "guid": "",
           "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
           "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
           "description": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson.",
@@ -382,16 +432,6 @@
           "publishedAt": "2026-11-28T13:31:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-merson-says-premier-league_7414330.jpg?20261123112357"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Alexandersson verbally agrees to join Swansea",
-          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-28T12:47:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-freyr-alexandersson_7415559.jpg?20261124183015"
         },
         {
           "guid": "",
@@ -412,36 +452,6 @@
           "publishedAt": "2026-11-27T23:40:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-chelsea-forest_7418332.jpg?20261127231744"
-        },
-        {
-          "guid": "",
-          "title": "Vardy left out of Burnley squad with question marks over future",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-27T23:18:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-jamie-vardy-burnley_7376674.jpg?20261014111846"
-        },
-        {
-          "guid": "",
-          "title": "West Ham latest: Bowen limps off injured for Hammers",
-          "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-27T19:02:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817"
-        },
-        {
-          "guid": "",
-          "title": "PL Predictions: How will your club fare this weekend?",
-          "url": "https://www.skysports.com/football/news/11095/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more",
-          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
-          "author": "",
-          "publishedAt": "2026-11-26T16:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
         }
       ]
     }
