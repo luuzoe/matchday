@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-29T22:47:38Z",
+      "fetchedAt": "2026-11-29T23:54:13Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/iplayer/episode/m0035186#0",
@@ -17,6 +17,16 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg"
         },
         {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo#0",
+          "title": "Has Scotland got another three-team title race on its hands?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+          "description": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+          "author": "",
+          "publishedAt": "2026-11-29T23:16:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
+        },
+        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo#3",
           "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
@@ -25,16 +35,6 @@
           "publishedAt": "2026-11-29T21:46:15Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/l00594rz#3",
-          "title": "Bundesliga",
-          "url": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
-          "description": "Watch highlights from matchday 11 in the Bundesliga.",
-          "author": "",
-          "publishedAt": "2026-11-29T21:42:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppnkjk.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo#2",
@@ -64,7 +64,7 @@
           "author": "",
           "publishedAt": "2026-11-29T21:16:24Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/327f/live/fbb07170-ec41-11f1-99b6-a35a62fa4264.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo#0",
@@ -84,7 +84,7 @@
           "author": "",
           "publishedAt": "2026-11-29T20:30:23Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb1d/live/6d361a00-ec35-11f1-99b6-a35a62fa4264.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o#3",
@@ -215,23 +215,13 @@
           "publishedAt": "2026-11-29T18:08:47Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d97/live/2d21fbb0-ec1b-11f1-b11d-3991e70125bb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o#5",
-          "title": "Bayern keeper Neuer to retire at end of season",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
-          "description": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
-          "author": "",
-          "publishedAt": "2026-11-29T17:58:44Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-29T22:47:38Z",
+      "fetchedAt": "2026-11-29T23:54:13Z",
       "articles": [
         {
           "guid": "",
