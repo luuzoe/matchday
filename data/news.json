@@ -4,17 +4,27 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-29T07:21:31Z",
+      "fetchedAt": "2026-11-29T09:20:09Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o#0",
-          "title": "Who am I? Guess Premier League star No 132",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o?at_medium=RSS&at_campaign=rss",
-          "description": "Work out the identity of today's player in as few attempts as possible.",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo#15",
+          "title": "'Duran committed to Celtic despite Premier League interest' - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo?at_medium=RSS&at_campaign=rss",
+          "description": "Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League.",
           "author": "",
-          "publishedAt": "2026-11-29T07:17:23Z",
+          "publishedAt": "2026-11-29T08:43:24Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb38/live/55cf7c10-85b2-11f1-926f-c90d1bcfbc84.png"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-11-29T07:39:57Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo#0",
@@ -44,7 +54,7 @@
           "author": "",
           "publishedAt": "2026-11-29T06:08:23Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo#3",
@@ -55,6 +65,16 @@
           "publishedAt": "2026-11-29T05:52:23Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bdd/live/a1746250-ea6d-11f1-a828-d384c0290f6b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o#3",
+          "title": "Will Wilkinson's story lead to a sixth World Cup?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
+          "description": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
+          "author": "",
+          "publishedAt": "2026-11-29T04:32:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6242/live/a0a50270-e4dd-11f1-9cc5-e9713e77fd78.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o#0",
@@ -88,7 +108,7 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko#15",
-          "title": "Watch Saturday's Scottish Premiership highlights",
+          "title": "Watch: Saturday's Scottish Premiership highlights",
           "url": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss",
           "description": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
           "author": "",
@@ -150,7 +170,7 @@
           "guid": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo#1",
           "title": "Lens striker Sima scores five goals in 38 minutes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
-          "description": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
+          "description": "Abdallah Sima becomes the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
           "author": "",
           "publishedAt": "2026-11-28T19:56:58Z",
           "publisher": "BBC Sport",
@@ -225,43 +245,13 @@
           "publishedAt": "2026-11-28T17:23:45Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko#0",
-          "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-          "description": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
-          "author": "",
-          "publishedAt": "2026-11-28T17:04:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo#16",
-          "title": "England call up Wubben-Moy for World Cup play-off",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-          "author": "",
-          "publishedAt": "2026-11-28T13:41:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o#3",
-          "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-          "description": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
-          "author": "",
-          "publishedAt": "2026-11-28T11:53:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-29T07:21:31Z",
+      "fetchedAt": "2026-11-29T09:20:09Z",
       "articles": [
         {
           "guid": "",
@@ -295,13 +285,13 @@
         },
         {
           "guid": "",
-          "title": "Aston Villa latest: Villa heading in right direction, says Emery",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
+          "title": "Rangers 2-1 Falkirk",
+          "url": "https://www.skysports.com/watch/video/13617835/rangers-2-1-falkirk-scottish-premiership-highlights",
+          "description": "Watch highlights from the Scottish Premiership match between Rangers and Falkirk.",
           "author": "",
-          "publishedAt": "2026-11-28T20:00:00Z",
+          "publishedAt": "2026-11-28T21:20:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/8256c3accc293b0b3f7d58011a6d987be26bc269a6525e5b90d738778414658b_7419253.jpg?20261128212304"
         },
         {
           "guid": "",
@@ -312,16 +302,6 @@
           "publishedAt": "2026-11-28T19:35:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419159.jpg?20261128193715"
-        },
-        {
-          "guid": "",
-          "title": "Ipswich twice fight back in exciting draw with Villa",
-          "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-          "description": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-          "author": "",
-          "publishedAt": "2026-11-28T19:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-leif-davis-premier-league_7419110.jpg?20261128185024"
         },
         {
           "guid": "",
@@ -352,6 +332,16 @@
           "publishedAt": "2026-11-28T17:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Brentford latest: Andrews hails Wilson in Thiago absence after Old Trafford double",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-28T17:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049"
         },
         {
           "guid": "",
@@ -405,16 +395,6 @@
         },
         {
           "guid": "",
-          "title": "Leeds climb into top six with dominant Coventry win",
-          "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560",
-          "description": "Leeds' European push continued in a dominant 3-0 victory over Coventry.",
-          "author": "",
-          "publishedAt": "2026-11-28T16:50:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-sean-longstaff_7418837.jpg?20261128165524"
-        },
-        {
-          "guid": "",
           "title": "Parker gets first West Ham win to end winless run vs Stoke",
           "url": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/report/560712",
           "description": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker.",
@@ -435,16 +415,6 @@
         },
         {
           "guid": "",
-          "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
-          "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
-          "description": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson.",
-          "author": "",
-          "publishedAt": "2026-11-28T13:31:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-merson-says-premier-league_7414330.jpg?20261123112357"
-        },
-        {
-          "guid": "",
           "title": "Championship highlights and round-up: West Ham win as Birmingham lose",
           "url": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/live/560712",
           "description": "",
@@ -455,13 +425,33 @@
         },
         {
           "guid": "",
-          "title": "What went wrong for Alonso's Chelsea at Forest?",
-          "url": "https://www.skysports.com/football/news/11095/13617391/xabi-alonso-called-for-chelsea-to-get-back-to-fundamentals-before-slipping-to-new-low-at-nottingham-forest",
-          "description": "Xabi Alonso called for his Chelsea side to get back to the fundamentals before kick-off - and then watched on as they were outworked and outclassed on their way to a miserable 3-2 defeat at Nottingham Forest.",
+          "title": "Maresca: You can't compare Man City and Arsenal",
+          "url": "https://www.skysports.com/football/news/11095/13617231/arsenal-vs-man-city-enzo-maresca-says-two-teams-cannot-be-compared-due-to-being-in-different-stages-of-project",
+          "description": "Enzo Maresca said Premier League title rivals Manchester City and Arsenal couldn&#8217;t be compared after his side's early-season form raised expectations.",
           "author": "",
-          "publishedAt": "2026-11-27T23:40:00Z",
+          "publishedAt": "2026-11-27T14:47:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-chelsea-forest_7418332.jpg?20261127231744"
+          "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-maresca-arteta_7417937.jpg?20261127151212"
+        },
+        {
+          "guid": "",
+          "title": "PL Predictions: How will your club fare on Sunday?",
+          "url": "https://www.skysports.com/football/news/11095/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more",
+          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
+          "author": "",
+          "publishedAt": "2026-11-26T16:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+        },
+        {
+          "guid": "",
+          "title": "Wirtz unlocking Isak, plus a signing of the season contender",
+          "url": "https://www.skysports.com/football/news/11095/13616467/florian-wirtz-helping-to-unlock-alexander-isak-at-liverpool-as-antonio-silva-shines-for-bournemouth-the-radar",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-25T17:18:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-the-radar-isak-silva_7417192.jpg?20261126154055"
         }
       ]
     }
