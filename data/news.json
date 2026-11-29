@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-29T00:02:31Z",
+      "fetchedAt": "2026-11-29T01:30:44Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o#0",
+          "title": "What Farke is doing right at Leeds United",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+          "description": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-11-29T00:02:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14b3/live/f6381960-eb87-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo#0",
+          "title": "How 'clever' Damsgaard picked apart Man Utd",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+          "description": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-11-29T00:02:01Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o#0",
           "title": "La Liga condemns racist abuse of Williams brothers",
@@ -57,7 +77,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro#2",
           "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
           "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
           "description": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
@@ -67,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5624/live/19946ec0-eb5d-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o#2",
           "title": "Ipswich and Villa extend winless runs with draw",
           "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
@@ -127,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo#6",
           "title": "Lampard credits high-flying Leeds after 3-0 loss",
           "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
           "description": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
@@ -207,16 +227,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o#6",
-          "title": "I watched every Brighton game at Dortmund - Gross",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
-          "description": "Brighton's Pascal Gross shares why he returned after getting his move to Borussia Dortmund.",
-          "author": "",
-          "publishedAt": "2026-11-28T07:29:50Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e08/live/726932e0-ea56-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#3",
           "title": "How a football team rebuilt after 19 players died in plane crash",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
@@ -245,23 +255,13 @@
           "publishedAt": "2026-11-27T22:45:22Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2c/live/67522bc0-eab3-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o#6",
-          "title": "Bremen fight back to earn draw in six-goal thriller",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-          "description": "Bundesliga bottom side Borussia M'gladbach miss out on a much needed three points after surrendering a 3-1 lead at Werder Bremen.",
-          "author": "",
-          "publishedAt": "2026-11-27T22:37:16Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b319/live/827c8ba0-eab0-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-29T00:02:31Z",
+      "fetchedAt": "2026-11-29T01:30:45Z",
       "articles": [
         {
           "guid": "",
