@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-30T14:49:12Z",
+      "fetchedAt": "2026-11-30T17:14:55Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o#0",
+          "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+          "author": "",
+          "publishedAt": "2026-11-30T17:10:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cwlyl102yz8po#4",
+          "title": "New football project set up in honour of Diogo Jota",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyl102yz8po?at_medium=RSS&at_campaign=rss",
+          "description": "The project has been funded by the money raised by football fans after Jota's death.",
+          "author": "",
+          "publishedAt": "2026-11-30T16:42:30Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/19832800-ecce-11f1-9bde-a990e3a760d4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o#0",
+          "title": "Returning Grainger aims to prolong Wales' World Cup wait",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+          "description": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
+          "author": "",
+          "publishedAt": "2026-11-30T16:42:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ed/live/7b68a1d0-ecb0-11f1-8c26-c73f200610dd.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do#0",
+          "title": "Why Chelsea are backing Alonso despite another difficult run",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+          "description": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
+          "author": "",
+          "publishedAt": "2026-11-30T16:33:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a4d/live/fd2c6f60-eccb-11f1-9bde-a990e3a760d4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko#0",
+          "title": "Attempted murder investigation into Marseille violence",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+          "description": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+          "author": "",
+          "publishedAt": "2026-11-30T14:48:06Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o#0",
           "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
@@ -17,7 +67,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/428f/live/5cdcedf0-ec44-11f1-a094-5fdc692f3e33.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo#2",
           "title": "West Ham's Bowen might face lengthy injury lay-off",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
           "description": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
@@ -37,14 +87,14 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o#4",
           "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
           "description": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray.",
           "author": "",
           "publishedAt": "2026-11-30T11:30:21Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55c7/live/3c1d1d60-ec17-11f1-b11d-3991e70125bb.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a86c/live/bedd5d00-ecda-11f1-bea7-dbdff43ac2cf.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#13",
@@ -117,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o#4",
           "title": "Underdogs Wales aim to take down 'top dogs' Norway",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
           "description": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
@@ -155,64 +205,74 @@
           "publishedAt": "2026-11-30T00:05:05Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dcf/live/b2b54d30-ec49-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o#3",
-          "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City.",
-          "author": "",
-          "publishedAt": "2026-11-30T00:05:03Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a67e/live/be7ed6a0-ec48-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo#0",
-          "title": "Has Scotland got another three-team title race on its hands?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
-          "description": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
-          "author": "",
-          "publishedAt": "2026-11-29T23:16:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo#4",
-          "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
-          "description": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
-          "author": "",
-          "publishedAt": "2026-11-29T21:46:15Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo#0",
-          "title": "Who has made Troy's Premier League team of the week?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
-          "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-          "author": "",
-          "publishedAt": "2026-11-29T21:32:07Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo#3",
-          "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
-          "url": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
-          "description": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
-          "author": "",
-          "publishedAt": "2026-11-29T21:20:47Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-30T14:49:13Z",
+      "fetchedAt": "2026-11-30T17:14:55Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Greenwood signs new deal at Man City",
+          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-30T17:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-alex-greenwood-man-city_7420755.jpg?20261130165600"
+        },
+        {
+          "guid": "",
+          "title": "EFL latest: Cole talks with Bristol Rovers stall",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-30T16:31:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-ashley-cole-cesena_7368813.jpg?20261005134245"
+        },
+        {
+          "guid": "",
+          "title": "#AskKaveh: VAR, Alonso's future and what relegation could cost Man Utd",
+          "url": "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-30T16:17:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: Kroenke in London with transfer talks on the agenda",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-30T15:37:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd are in a relegation battle but can they adjust to that reality?",
+          "url": "https://www.skysports.com/football/news/11095/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
+          "description": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust their approach because the other teams down the bottom know their limitations.",
+          "author": "",
+          "publishedAt": "2026-11-30T15:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7420453.jpg?20261130114230"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: Poch warns club can't spend their way out of trouble",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-11-30T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
         {
           "guid": "",
           "title": "Beans on toast and tattoos - How Stanway became England's goal machine",
@@ -222,16 +282,6 @@
           "publishedAt": "2026-11-30T14:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-stanway-england_7416949.jpg?20261126110535"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: 'United in big trouble if they're in bottom three by 2027'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-30T12:32:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
         },
         {
           "guid": "",
@@ -265,16 +315,6 @@
         },
         {
           "guid": "",
-          "title": "Defoe in 'serious contention' for Swindon job",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-30T10:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/03/1920x1080/skysports-jermaine-defoe_7206414.jpg?20260329200521"
-        },
-        {
-          "guid": "",
           "title": "Ref Watch: Man City denied 'obvious' penalty for Gyokeres handball",
           "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
           "description": "",
@@ -292,26 +332,6 @@
           "publishedAt": "2026-11-30T10:20:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-merson-says-premier-league_7414330.jpg?20261123112357"
-        },
-        {
-          "guid": "",
-          "title": "Send in YOUR questions for Kaveh to be answered live on Sky Sports News!",
-          "url": "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-30T10:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845"
-        },
-        {
-          "guid": "",
-          "title": "West Ham latest: Can Mavropanos break Championship defender goal record?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-30T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817"
         },
         {
           "guid": "",
@@ -365,16 +385,6 @@
         },
         {
           "guid": "",
-          "title": "Arsenal latest: 'The ball hit my hip,' claims Timber on equaliser",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-29T19:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
           "title": "Man City latest: Club to demand 'full explanation' over refereeing calls in Arsenal draw",
           "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -402,16 +412,6 @@
           "publishedAt": "2026-11-29T18:29:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420002.jpg?20261129184633"
-        },
-        {
-          "guid": "",
-          "title": "Raphinha hat-trick as Barcelona thrash Deportivo",
-          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-11-28T21:59:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-barcelona-raphinha_7420195.jpg?20261129221423"
         }
       ]
     }
