@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-11-30T03:53:58Z",
+      "fetchedAt": "2026-11-30T05:24:19Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o#4",
@@ -221,7 +221,7 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-11-30T03:53:58Z",
+      "fetchedAt": "2026-11-30T05:24:19Z",
       "articles": [
         {
           "guid": "",
