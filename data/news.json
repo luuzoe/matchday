@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-01T05:24:34Z",
+      "fetchedAt": "2026-12-01T07:45:57Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo#16",
+          "title": "Celtic seek SFA answers over lack of penalty - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic seek answers over controversial decision as Rangers players attract interest.",
+          "author": "",
+          "publishedAt": "2026-12-01T07:28:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fc5/live/9aa055e0-ed58-11f1-a094-5fdc692f3e33.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo#0",
+          "title": "'I have team-mates whose families are on the front line'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+          "description": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+          "author": "",
+          "publishedAt": "2026-12-01T07:20:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo#0",
+          "title": "After yet more VAR controversy - is a challenge system the answer?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+          "description": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+          "author": "",
+          "publishedAt": "2026-12-01T06:47:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c804/live/21524490-ecc8-11f1-b324-798a232d0975.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-01T06:15:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo#0",
+          "title": "Can Wales shock Grainger in World Cup play-off?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+          "description": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+          "author": "",
+          "publishedAt": "2026-12-01T04:29:25Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o#0",
           "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
@@ -107,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/19832800-ecce-11f1-9bde-a990e3a760d4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o#4",
           "title": "Returning Grainger aims to prolong Wales' World Cup wait",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
           "description": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
@@ -127,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a4d/live/fd2c6f60-eccb-11f1-9bde-a990e3a760d4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko#2",
           "title": "Attempted murder investigation into Marseille violence",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
           "description": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
@@ -155,53 +205,13 @@
           "publishedAt": "2026-11-30T13:35:18Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9032/live/839933c0-ecb4-11f1-8c26-c73f200610dd.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo#4",
-          "title": "Morocco and Senegal face off again at African football awards",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-          "description": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-          "author": "",
-          "publishedAt": "2026-11-30T12:40:53Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o#6",
-          "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
-          "description": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray.",
-          "author": "",
-          "publishedAt": "2026-11-30T11:30:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a86c/live/bedd5d00-ecda-11f1-bea7-dbdff43ac2cf.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#13",
-          "title": "Which Premier League players are close to yellow-card suspensions?",
-          "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-          "description": "Seventeen players are on the brink of a one-match ban in the 2026-27 Premier League.",
-          "author": "",
-          "publishedAt": "2026-11-30T10:18:41Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e023/live/bd41f6f0-eca2-11f1-b49d-d3d9eece4b14.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o#4",
-          "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
-          "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
-          "description": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-          "author": "",
-          "publishedAt": "2026-11-30T09:57:40Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-01T05:24:34Z",
+      "fetchedAt": "2026-12-01T07:45:58Z",
       "articles": [
         {
           "guid": "",
@@ -315,7 +325,7 @@
         },
         {
           "guid": "",
-          "title": "Man Utd to boost transfer funds in January to avoid relegation fight",
+          "title": "Man Utd to boost funds in January as Poch issues transfer warning",
           "url": "https://www.skysports.com/football/news/11095/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
           "description": "Manchester United are ready to intensify their January transfer plans and make more money available to strengthen the squad - in a determined effort to stave off a Premier League relegation battle.",
           "author": "",
