@@ -4,8 +4,78 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-03T21:11:39Z",
+      "fetchedAt": "2026-12-04T05:37:38Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o#0",
+          "title": "Who has made Troy's Premier League team of the week?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+          "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+          "author": "",
+          "publishedAt": "2026-12-04T00:04:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a50c/live/0cc33300-ef74-11f1-a094-5fdc692f3e33.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po#0",
+          "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+          "author": "",
+          "publishedAt": "2026-12-03T22:53:08Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c06/live/8e4eb520-ef24-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo#0",
+          "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+          "description": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+          "author": "",
+          "publishedAt": "2026-12-03T22:46:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc5a/live/4d2a8b20-ef72-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo#0",
+          "title": "Bergvall rescues a point for Spurs against Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+          "description": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
+          "author": "",
+          "publishedAt": "2026-12-03T22:34:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9805/live/ba57b990-ef66-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o#0",
+          "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+          "description": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+          "author": "",
+          "publishedAt": "2026-12-03T22:13:20Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b27d/live/dfa1dff0-ef61-11f1-86a9-4990d1e92fdd.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0prct0v#3",
+          "title": "Euro Leagues",
+          "url": "https://www.bbc.co.uk/sounds/play/p0prct0v?at_medium=RSS&at_campaign=rss",
+          "description": "Could Bayern lose the Bundesliga title this season, and who are the 'French Wrexham'?",
+          "author": "",
+          "publishedAt": "2026-12-03T22:07:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0p4zrww.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o#1",
+          "title": "Endrick asks to leave Real Madrid  - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+          "description": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+          "author": "",
+          "publishedAt": "2026-12-03T21:46:13Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b629/live/5ea19300-ef52-11f1-a094-5fdc692f3e33.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo#0",
           "title": "A bad month for VAR - but has it actually got worse?",
@@ -17,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/f423a4e0-ef43-11f1-ac9e-c777e43aa98b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o#1",
           "title": "Cardiff boss sickened by racist abuse of Cabango",
           "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
           "description": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
@@ -27,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c437/live/4a216510-ef0a-11f1-bd44-5519a705eaf5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo#1",
           "title": "New Swansea boss offers Williams coaching role",
           "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
           "description": "New Swansea City head coach Freyr Alexandersson has held talks with ex-interim boss Ashley Williams to join his staff.",
@@ -37,17 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff73/live/61dee6b0-ef31-11f1-a094-5fdc692f3e33.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m0035lwy#2",
-          "title": "Are Hull City changing Premier League football?",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035lwy?at_medium=RSS&at_campaign=rss",
-          "description": "Rick & Lloyd talk Hull City with former player Curtis Davies & presenter James Allcott.",
-          "author": "",
-          "publishedAt": "2026-12-03T16:00:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr8mgr.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o#1",
           "title": "From plastic pitch to PSG - Askou's transformational year",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
           "description": "A year on from a stalemate at Falkirk, Toulouse boss Jens Berthel Askou faces PSG in Ligue 1. The Dane tells BBC Scotland about a transformational 12 months.",
@@ -87,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed63/live/f8698790-ef25-11f1-9997-39ed46de714d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo#1",
           "title": "How Genk goalkeepers became envy of Europe",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
           "description": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
@@ -97,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9db7/live/e2119430-ee60-11f1-b48a-a788ca38e8ae.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o#4",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o#3",
           "title": "Players call for voting rights on Fifa Council",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
           "description": "More than 40 current and former footballers call for a Players' Council to have permanent voting rights within the Fifa Council to allow the \"voices of players and fans\" to help shape the future of football.",
@@ -107,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7607/live/a88e79d0-ef14-11f1-a094-5fdc692f3e33.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o#4",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o#5",
           "title": "How to follow the FA Cup on the BBC this weekend",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o?at_medium=RSS&at_campaign=rss",
           "description": "Our Ask Me Anything experts explain how to follow the FA Cup second round on TV and radio this weekend.",
@@ -127,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o#3",
           "title": "What are the latest comeback wins in Premier League history?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
           "description": "Chelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history.",
@@ -137,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ae1/live/79ad9c70-ef02-11f1-bad7-0745fecd5ac2.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o#1",
           "title": "Clarke 'one phone call away' from return to management",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
           "description": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
@@ -147,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08c8/live/09a40300-ef03-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o#16",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o#15",
           "title": "Duran going nowhere, says Celtic's O'Neill - gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
           "description": "Celtic manager Martin O'Neill rejects any suggestion Camilo Duran could be sold in January, while Rangers-linked Oskar Fallenius will be a free agent this month.",
@@ -155,103 +215,93 @@
           "publishedAt": "2026-12-03T08:31:06Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6y80j03gpz0o#4",
-          "title": "Are Hearts having their own goal of season competition?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6y80j03gpz0o?at_medium=RSS&at_campaign=rss",
-          "description": "Heart of Midlothian blew away Aberdeen on Wednesday and scored the latest in a series of sumptuous strikes they have produced in a matter of days.",
-          "author": "",
-          "publishedAt": "2026-12-03T07:05:46Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cde1/live/f3fb1f70-eead-11f1-99a1-253766e7ad8b.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo#0",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-03T06:38:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo#4",
-          "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
-          "author": "",
-          "publishedAt": "2026-12-03T00:36:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o#2",
-          "title": "Twelve games, 48 goals - five days of chaos in the Scottish Premiership",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
-          "description": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
-          "author": "",
-          "publishedAt": "2026-12-03T00:35:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2776/live/696b2e50-eeb1-11f1-b6db-b10e6944dbb6.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-03T21:11:40Z",
+      "fetchedAt": "2026-12-04T05:37:38Z",
       "articles": [
         {
           "guid": "",
-          "title": "BIG call! Leno's blushes spared while Spurs fume as equaliser ruled out",
-          "url": "https://www.skysports.com/watch/video/13619747/shot-p-porro-tottenham-hotspur-0-1-fulham",
-          "description": "Spurs think they have equalised after Bernd Leno allows Pedro Porro's effort to go through his hands, but the whistle has already gone for a push in the back.",
+          "title": "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
+          "url": "https://www.skysports.com/football/news/11095/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk",
+          "description": "The top stories and transfer rumours from Friday's newspapers...",
           "author": "",
-          "publishedAt": "2026-12-03T20:38:00Z",
+          "publishedAt": "2026-12-03T23:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-porro-spurs_7423705.jpg?20261203204626"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
         },
         {
           "guid": "",
-          "title": "Clever Muniz finish gives Fulham opener at Spurs!",
-          "url": "https://www.skysports.com/watch/video/13619743/goal-r-muniz-21-tottenham-hotspur-0-1-fulham",
-          "description": "Rodrigo Muniz gives Fulham a first-half lead at Tottenham",
+          "title": "Fulham latest: Arbeloa heaps praise on in-form Muniz",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-03T20:28:00Z",
+          "publishedAt": "2026-12-03T22:47:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-goal-fulham_7423693.jpg?20261203203206"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
         },
         {
           "guid": "",
-          "title": "Spurs latest: De Zerbi explains Maddison absence vs Fulham",
+          "title": "Spurs latest: De Zerbi 'proud' of fightback vs Fulham",
           "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-03T19:22:00Z",
+          "publishedAt": "2026-12-03T22:44:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
         },
         {
           "guid": "",
-          "title": "Pro Ref admit mistake in Liverpool opener vs Sunderland",
+          "title": "Man Utd latest: Club slip further from safety after Fulham draw at Spurs",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-03T22:24:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Spurs' winning home run ended by draw with Fulham",
+          "url": "https://www.skysports.com/watch/video/13619769/spurs-1-1-fulham-premier-league-highlights",
+          "description": "FREE TO WATCH: Highlights from Spurs' match against Fulham in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-03T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-spurs-fulham_7423750.jpg?20261203220348"
+        },
+        {
+          "guid": "",
+          "title": "Spurs miss Maddison in draw with Fulham",
+          "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+          "description": "Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man James Maddison.",
+          "author": "",
+          "publishedAt": "2026-12-03T21:59:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-lucas-bergvall-tottenham_7423730.jpg?20261203212320"
+        },
+        {
+          "guid": "",
+          "title": "PL Predictions: How will your team fare this weekend?",
+          "url": "https://www.skysports.com/football/news/11095/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
+          "author": "",
+          "publishedAt": "2026-12-03T21:55:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+        },
+        {
+          "guid": "",
+          "title": "Pro Ref admits mistake in Liverpool opener vs Sunderland",
           "url": "https://www.skysports.com/football/news/11095/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
           "description": "Referees' chief Howard Webb has acknowledged a mistake by the assistant referee in the build-up to Liverpool's opener in their 2-1 win over Sunderland.",
           "author": "",
           "publishedAt": "2026-12-03T18:51:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-var-wirtz_7423305.png?20261203115536"
-        },
-        {
-          "guid": "",
-          "title": "Drama and controversy - but Fulham lead Spurs LIVE!",
-          "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/live/559573",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-03T18:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-rodrigo-muniz-fulham_7423715.jpg?20261203210015"
         },
         {
           "guid": "",
@@ -275,16 +325,6 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Club ridiculed on X by a National League South side",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-03T12:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
           "title": "Bassey to Man Utd? Could Fulham defender help fix Europe's leakiest defence?",
           "url": "https://www.skysports.com/football/news/11095/13619406/calvin-bassey-to-man-utd-could-the-fulham-defender-be-the-solution-to-europes-leakiest-defence",
           "description": "Calvin Bassey has already replaced Lisandro Martinez once. Now, Manchester United could be considering him as the man to fill a similar void at Old Trafford.",
@@ -292,16 +332,6 @@
           "publishedAt": "2026-12-03T10:50:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bassey-man-utd_7423226.jpg?20261203102311"
-        },
-        {
-          "guid": "",
-          "title": "Man City latest: No apology from Pro Ref over Gyokeres 'handball'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-03T10:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
         },
         {
           "guid": "",
@@ -315,7 +345,7 @@
         },
         {
           "guid": "",
-          "title": "Pro Ref admit VAR should've recommended on-field review for Gyokeres handball",
+          "title": "Pro Ref admits VAR should've recommended on-field review for Gyokeres handball",
           "url": "https://www.skysports.com/football/news/11095/13619500/pro-ref-admit-on-field-review-on-viktor-gyokeres-handball-should-have-been-recommended",
           "description": "Pro Ref has admitted that VAR should have recommended an on-field review for a possible handball penalty during injury time between Arsenal and Manchester City - but the referees body has not answered City&#8217;s demand for an apology.",
           "author": "",
@@ -332,16 +362,6 @@
           "publishedAt": "2026-12-03T09:15:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-02T23:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
         },
         {
           "guid": "",
