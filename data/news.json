@@ -4,10 +4,30 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-04T19:27:38Z",
+      "fetchedAt": "2026-12-04T21:58:42Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o#15",
+          "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+          "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship (UK only).",
+          "author": "",
+          "publishedAt": "2026-12-04T21:55:35Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#0",
+          "title": "Bristol Rovers appoint Evatt as boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+          "description": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+          "author": "",
+          "publishedAt": "2026-12-04T20:48:21Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o#0",
           "title": "Fans will start to trust me when Man Utd win games - Pochettino",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
@@ -17,9 +37,9 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/m00352d9#3",
+          "guid": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live#3",
           "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
           "description": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
           "author": "",
           "publishedAt": "2026-12-04T17:42:00Z",
@@ -117,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko#1",
           "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
           "description": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
@@ -157,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60e5/live/a6cd7360-efd9-11f1-a14b-41252eb5a417.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#1",
           "title": "Two WSL players apologise for racist language",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
           "description": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
@@ -165,33 +185,43 @@
           "publishedAt": "2026-12-04T11:39:33Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b5/live/23a299c0-efd4-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o#3",
-          "title": "Bronze set to hit 150 - but who has most England Women caps?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
-          "description": "Our Ask Me Anything team look at who has made the most appearances for the England Women's football team.",
-          "author": "",
-          "publishedAt": "2026-12-04T11:34:05Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b894/live/3ad60b00-efd3-11f1-99a1-253766e7ad8b.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-04T19:27:38Z",
+      "fetchedAt": "2026-12-04T21:58:42Z",
       "articles": [
         {
           "guid": "",
-          "title": "Piroe starts for West Ham at Sheff Utd in first game without Bowen LIVE!",
+          "title": "Andrews: How fearless Brentford are disrupting the elite",
+          "url": "https://www.skysports.com/football/news/11095/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+          "description": "Keith Andrews cracks a smile when told that Brentford, riding high in sixth in the Premier League after <a href='https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing'>thrashing Manchester United</a> and <a href='https://www.skysports.com/football/brentford-vs-arsenal/report/559566'>holding champions Arsenal</a> in their last two games, would actually be top had they held on to their leads this season.",
+          "author": "",
+          "publishedAt": "2026-12-04T19:29:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/09/1920x1080/skysports-keith-andrews-brentford_7339692.jpg?20260903111725"
+        },
+        {
+          "guid": "",
+          "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
+          "url": "https://www.skysports.com/football/news/11095/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
+          "description": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle.",
+          "author": "",
+          "publishedAt": "2026-12-04T19:02:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-mauricio-pochettino_7424501.jpg?20261204191108"
+        },
+        {
+          "guid": "",
+          "title": "Ten-man Sheff Utd hold on for draw vs West Ham LIVE!",
           "url": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-04T18:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7424046.jpg?20261204105425"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-japhet-tanganga-sheffield-united_7424622.jpg?20261204213757"
         },
         {
           "guid": "",
@@ -255,16 +285,6 @@
         },
         {
           "guid": "",
-          "title": "Bronze: World Cup qualification a higher priority than 150th England cap",
-          "url": "https://www.skysports.com/football/news/11095/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
-          "description": "Lucy Bronze is laser-focused on World Cup qualification and glory in Brazil next summer rather than Saturday's 150th appearance for England.",
-          "author": "",
-          "publishedAt": "2026-12-04T14:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-lucy-bronze-england_7424280.jpg?20261204143850"
-        },
-        {
-          "guid": "",
           "title": "Liverpool latest: Nyoni signs new long-term contract",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -282,16 +302,6 @@
           "publishedAt": "2026-12-04T13:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7423927.jpg?20261204092842"
-        },
-        {
-          "guid": "",
-          "title": "Two WSL players apologise for racist remarks in historical social media posts",
-          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T12:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-football-wsl_7424136.jpg?20261204124154"
         },
         {
           "guid": "",
