@@ -4,8 +4,68 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-05T03:28:24Z",
+      "fetchedAt": "2026-12-05T10:23:15Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo#15",
+          "title": "Kilmarnock consider Bruce as next boss - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo?at_medium=RSS&at_campaign=rss",
+          "description": "Veteran English manager linked with Kilmarnock, while Hearts have no worries about losing star player...",
+          "author": "",
+          "publishedAt": "2026-12-05T08:49:50Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/448a/live/d1f9db60-f087-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo#0",
+          "title": "Toone's England comeback a show of character",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
+          "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
+          "author": "",
+          "publishedAt": "2026-12-05T08:00:37Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#0",
+          "title": "Who am I? Guess WSL star No 14",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+          "description": "Work out the identity of today's player in as few attempts as possible.",
+          "author": "",
+          "publishedAt": "2026-12-05T07:31:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59d9/live/d4203540-9afd-11f1-aed2-8d6da8d75094.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o#0",
+          "title": "Man-management is harder without full control of your club - Pulis",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+          "author": "",
+          "publishedAt": "2026-12-05T07:12:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+          "description": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-05T06:53:35Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#0",
+          "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+          "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+          "author": "",
+          "publishedAt": "2026-12-05T06:47:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#0",
           "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
@@ -57,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#5",
           "title": "Bristol Rovers appoint Evatt as boss",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
           "description": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
@@ -77,17 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/m00352d9#5",
-          "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
-          "description": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-04T17:42:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo#5",
           "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
           "description": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
@@ -97,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#1",
           "title": "No Italian scorer in Serie A - a quirk or a warning?",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
           "description": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
@@ -107,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#1",
           "title": "Wales ready to deliver in World Cup play-off",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
           "description": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
@@ -127,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#3",
           "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
           "description": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
@@ -137,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o#3",
           "title": "How Brighton-style data helped Swans hire new boss",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
           "description": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
@@ -145,93 +195,33 @@
           "publishedAt": "2026-12-04T15:26:14Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#3",
-          "title": "NI 'heading in the right direction' - McGinn",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
-          "description": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
-          "author": "",
-          "publishedAt": "2026-12-04T15:25:24Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec3/live/2e2d8280-eff0-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o#3",
-          "title": "Leicester 'still need healing' after struggles - Martin",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
-          "description": "Leicester City manager Russell Martin says the one-time Premier League title winners are \"still healing\" in League One after back-to-back relegations.",
-          "author": "",
-          "publishedAt": "2026-12-04T15:16:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6297/live/51d60e30-efe8-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o#0",
-          "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-          "author": "",
-          "publishedAt": "2026-12-04T15:14:51Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko#1",
-          "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
-          "description": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
-          "author": "",
-          "publishedAt": "2026-12-04T14:58:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/d3f22f90-eff0-11f1-94e8-f5fc2bd6120d.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o#0",
-          "title": "England unthinkable without 150-cap Bronze",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
-          "description": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
-          "author": "",
-          "publishedAt": "2026-12-04T13:37:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o#1",
-          "title": "What to expect in three-way Scottish title race this weekend",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
-          "description": "Kris Doolan's debut as Kilmarnock caretaker, Celtic's in-form Camilo Duran and Hearts danger man Claudio Braga are in the spotlight this weekend.",
-          "author": "",
-          "publishedAt": "2026-12-04T13:33:18Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24ee/live/01719510-efeb-11f1-99a1-253766e7ad8b.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-05T03:28:24Z",
+      "fetchedAt": "2026-12-05T10:23:15Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+          "url": "https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+          "description": "At every club, there is <em>The Goalkeepers Union</em> - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchester City, where competition for places is fierce, the goalkeepers share a close-knit bond.",
+          "author": "",
+          "publishedAt": "2026-12-05T07:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911"
+        },
         {
           "guid": "",
           "title": "Controversial goals and sending off as West Ham draw at Sheff Utd",
           "url": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/report/560722",
-          "description": "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
+          "description": "West Ham failed to win for the seventh time in eight Sky Bet Championship games as controversial incidents dominated a 1-1 draw against 10-man Sheffield United.",
           "author": "",
           "publishedAt": "2026-12-04T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-konstantinos-mavropanos_7424633.jpg?20261204215317"
-        },
-        {
-          "guid": "",
-          "title": "Euro latest: PSG make it 10 wins in a row as Olise fires Bayern top of Bundesliga",
-          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-psg-ferran_7424663.jpg?20261204223847"
         },
         {
           "guid": "",
@@ -245,7 +235,7 @@
         },
         {
           "guid": "",
-          "title": "Andrews: How fearless Brentford are disrupting the elite",
+          "title": "Andrews reveals secrets of why the elite fear Brentford",
           "url": "https://www.skysports.com/football/news/11095/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
           "description": "Keith Andrews cracks a smile when told that Brentford, riding high in sixth in the Premier League after <a href='https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing'>thrashing Manchester United</a> and <a href='https://www.skysports.com/football/brentford-vs-arsenal/report/559566'>holding champions Arsenal</a> in their last two games, would actually be top had they held on to their leads this season.",
           "author": "",
@@ -295,23 +285,13 @@
         },
         {
           "guid": "",
-          "title": "Scot Prem: O'Neill discusses January transfer plans as Osmand blow revealed",
-          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-          "description": "",
+          "title": "Bronze: World Cup qualification a higher priority than 150th England cap",
+          "url": "https://www.skysports.com/football/news/11095/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
+          "description": "Lucy Bronze is laser-focused on World Cup qualification and glory in Brazil next summer rather than Saturday's 150th appearance for England.",
           "author": "",
-          "publishedAt": "2026-12-04T15:27:00Z",
+          "publishedAt": "2026-12-04T14:45:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-martin-oneill-celtic_7424267.jpg?20261204142658"
-        },
-        {
-          "guid": "",
-          "title": "Newcastle latest: Jaissle told by fans about Tyne-Wear derby importance",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T15:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-lucy-bronze-england_7424280.jpg?20261204143850"
         },
         {
           "guid": "",
@@ -405,13 +385,23 @@
         },
         {
           "guid": "",
-          "title": "Arsenal latest: No plans to send Dowman on loan, says Arteta",
+          "title": "Arsenal latest: 'Frustrated' Rice demands north London derby response",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-02T23:20:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Hellberg on his roller-coaster year at Boro & form of Lankshear",
+          "url": "https://www.skysports.com/football/news/11095/13618717/kim-hellberg-interview-middlesbrough-boss-on-his-year-at-the-riverside-and-will-lankshear",
+          "description": "It may not have been the way Kim Hellberg would have wanted to mark his year in charge at Middlesbrough, with defeat at Southampton.",
+          "author": "",
+          "publishedAt": "2026-12-01T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7409677.jpg?20261118150101"
         }
       ]
     }
