@@ -4,20 +4,60 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-04T21:58:42Z",
+      "fetchedAt": "2026-12-05T01:59:18Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o#15",
-          "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#0",
+          "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+          "description": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+          "author": "",
+          "publishedAt": "2026-12-04T23:36:57Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo#2",
+          "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
+          "description": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+          "author": "",
+          "publishedAt": "2026-12-04T23:23:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko#0",
+          "title": "European giants eye Donnarumma - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+          "author": "",
+          "publishedAt": "2026-12-04T22:51:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#0",
+          "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+          "description": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+          "author": "",
+          "publishedAt": "2026-12-04T21:58:19Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o#2",
+          "title": "Livingston come from behind to beat Raith Rovers",
           "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-          "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship (UK only).",
+          "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
           "author": "",
           "publishedAt": "2026-12-04T21:55:35Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo#1",
           "title": "Bristol Rovers appoint Evatt as boss",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
           "description": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
@@ -27,7 +67,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o#2",
           "title": "Fans will start to trust me when Man Utd win games - Pochettino",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
@@ -37,9 +77,9 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live#3",
+          "guid": "https://www.bbc.co.uk/sounds/play/m00352d9#5",
           "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
           "description": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
           "author": "",
           "publishedAt": "2026-12-04T17:42:00Z",
@@ -47,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo#3",
           "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
           "description": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
@@ -87,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#1",
           "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
           "description": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
@@ -107,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo#3",
           "title": "NI 'heading in the right direction' - McGinn",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
           "description": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
@@ -165,34 +205,44 @@
           "publishedAt": "2026-12-04T13:33:18Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24ee/live/01719510-efeb-11f1-99a1-253766e7ad8b.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo#3",
-          "title": "Hunger of young squad key to Rangers' success - McInnes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
-          "description": "Manager Derek McInnes believes the hunger in his young squad has propelled Rangers to their 16-match unbeaten run.",
-          "author": "",
-          "publishedAt": "2026-12-04T12:21:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60e5/live/a6cd7360-efd9-11f1-a14b-41252eb5a417.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o#1",
-          "title": "Two WSL players apologise for racist language",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
-          "description": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
-          "author": "",
-          "publishedAt": "2026-12-04T11:39:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b5/live/23a299c0-efd4-11f1-a094-5fdc692f3e33.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-04T21:58:42Z",
+      "fetchedAt": "2026-12-05T01:59:18Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Controversial goals and sending off as West Ham draw at Sheff Utd",
+          "url": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/report/560722",
+          "description": "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
+          "author": "",
+          "publishedAt": "2026-12-04T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-konstantinos-mavropanos_7424633.jpg?20261204215317"
+        },
+        {
+          "guid": "",
+          "title": "Euro latest: PSG make it 10 wins in a row as Olise fires Bayern top of Bundesliga",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-04T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-psg-ferran_7424663.jpg?20261204223847"
+        },
+        {
+          "guid": "",
+          "title": "Just 12 to go... Ronaldo closes in on 1,000 goals as Al Nassr edge Al Qadsiah",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-04T21:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7424653.jpg?20261204221806"
+        },
         {
           "guid": "",
           "title": "Andrews: How fearless Brentford are disrupting the elite",
@@ -207,21 +257,11 @@
           "guid": "",
           "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
           "url": "https://www.skysports.com/football/news/11095/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-          "description": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle.",
+          "description": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle",
           "author": "",
           "publishedAt": "2026-12-04T19:02:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-mauricio-pochettino_7424501.jpg?20261204191108"
-        },
-        {
-          "guid": "",
-          "title": "Ten-man Sheff Utd hold on for draw vs West Ham LIVE!",
-          "url": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T18:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-japhet-tanganga-sheffield-united_7424622.jpg?20261204213757"
         },
         {
           "guid": "",
@@ -232,16 +272,6 @@
           "publishedAt": "2026-12-04T17:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535"
-        },
-        {
-          "guid": "",
-          "title": "Wimborne boss Sills: 'We've made around £250k - but we want to carry FA Cup fairy tale on!'",
-          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T16:12:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-tim-sills-wimborne-town_7424357.jpg?20261204161127"
         },
         {
           "guid": "",
@@ -322,16 +352,6 @@
           "publishedAt": "2026-12-04T10:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-estevao-cole-palmer_7423948.png?20261204095434"
-        },
-        {
-          "guid": "",
-          "title": "Sheff Utd vs West Ham - No Bowen, no Peck and set-pieces key?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-wes-ham-west-jarrod-bowen_7378869.jpg?20261017142240"
         },
         {
           "guid": "",
