@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-05T10:23:15Z",
+      "fetchedAt": "2026-12-05T12:29:06Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm#15",
+          "title": "Listen: Off the Ball",
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+          "description": "The most petty and ill-informed football show on radio.",
+          "author": "",
+          "publishedAt": "2026-12-05T14:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0d5ff0c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do#0",
+          "title": "Burn extends Newcastle deal until summer of 2028",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+          "description": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+          "author": "",
+          "publishedAt": "2026-12-05T11:41:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o#1",
+          "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+          "description": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+          "author": "",
+          "publishedAt": "2026-12-05T10:17:27Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1abd/live/785ce460-f011-11f1-b798-c3540079c0bd.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo#1",
+          "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
+          "description": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
+          "author": "",
+          "publishedAt": "2026-12-05T10:09:37Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d581/live/56a0c8f0-f025-11f1-baaf-215dc37ff506.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo#0",
+          "title": "Wales eyeing history again in World Cup bid",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+          "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+          "author": "",
+          "publishedAt": "2026-12-05T10:06:03Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ff2/live/d81f8e20-f007-11f1-8975-399a36592ce4.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo#15",
           "title": "Kilmarnock consider Bruce as next boss - gossip",
@@ -14,7 +64,7 @@
           "author": "",
           "publishedAt": "2026-12-05T08:49:50Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/448a/live/d1f9db60-f087-11f1-99a1-253766e7ad8b.png"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/448a/live/e5c498a0-f0a6-11f1-99a1-253766e7ad8b.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo#0",
@@ -27,7 +77,17 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#0",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0prh6tq#15",
+          "title": "Podcast: Ex-Motherwell boss Askou on transformational year",
+          "url": "https://www.bbc.co.uk/sounds/play/p0prh6tq?at_medium=RSS&at_campaign=rss",
+          "description": "Jens Berthel Askou discusses culture, coaching and the season that changed Motherwell.",
+          "author": "",
+          "publishedAt": "2026-12-05T08:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr8116.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo#1",
           "title": "Who am I? Guess WSL star No 14",
           "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
           "description": "Work out the identity of today's player in as few attempts as possible.",
@@ -67,6 +127,16 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
         },
         {
+          "guid": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro#1",
+          "title": "'I drove 4,000 miles to every club that signed me in football game'",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
+          "description": "Toby Raison's virtual career becomes reality during a trip to six European stadiums.",
+          "author": "",
+          "publishedAt": "2026-12-05T06:30:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75b8/live/d9ad77a0-ef37-11f1-a712-bbf507e7303f.jpg"
+        },
+        {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#0",
           "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
           "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
@@ -97,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo#1",
           "title": "Saudi official Alalshikh to revive interest in Derby takeover",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
           "description": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
@@ -137,17 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo#5",
-          "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
-          "author": "",
-          "publishedAt": "2026-12-04T17:10:22Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do#3",
           "title": "No Italian scorer in Serie A - a quirk or a warning?",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
           "description": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
@@ -155,54 +215,34 @@
           "publishedAt": "2026-12-04T16:26:00Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo#1",
-          "title": "Wales ready to deliver in World Cup play-off",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-          "description": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
-          "author": "",
-          "publishedAt": "2026-12-04T16:19:28Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o#0",
-          "title": "'No plans' to loan out teenager Dowman - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
-          "author": "",
-          "publishedAt": "2026-12-04T16:00:12Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o#3",
-          "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-          "description": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
-          "author": "",
-          "publishedAt": "2026-12-04T15:37:59Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o#3",
-          "title": "How Brighton-style data helped Swans hire new boss",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
-          "description": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
-          "author": "",
-          "publishedAt": "2026-12-04T15:26:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-05T10:23:15Z",
+      "fetchedAt": "2026-12-05T12:29:06Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Middlesbrough vs Derby LIVE!",
+          "url": "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-05T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-middlesbrough-derby_7421587.jpg?20261201165129"
+        },
+        {
+          "guid": "",
+          "title": "Newcastle latest: Burn signs one-year contract extension",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-05T11:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+        },
         {
           "guid": "",
           "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
@@ -222,16 +262,6 @@
           "publishedAt": "2026-12-04T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-konstantinos-mavropanos_7424633.jpg?20261204215317"
-        },
-        {
-          "guid": "",
-          "title": "Just 12 to go... Ronaldo closes in on 1,000 goals as Al Nassr edge Al Qadsiah",
-          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T21:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7424653.jpg?20261204221806"
         },
         {
           "guid": "",
@@ -255,33 +285,13 @@
         },
         {
           "guid": "",
-          "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
-          "url": "https://www.skysports.com/football/news/11095/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
-          "description": "It has been over four years since Tottenham last beat Arsenal.",
-          "author": "",
-          "publishedAt": "2026-12-04T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Tielemans defends Lammens and says he is being left 'exposed'",
+          "title": "Man Utd latest: Fans trying to stop team bus leaving Carrington",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-04T16:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "VOTE: What is the biggest Premier League derby?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T15:40:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/25/07/1920x1080/skysports-premier-league-arsenal_6978913.jpg?20250731125337"
         },
         {
           "guid": "",
@@ -372,6 +382,16 @@
           "publishedAt": "2026-12-03T18:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+        },
+        {
+          "guid": "",
+          "title": "Estevao on Chelsea bench again for Liverpool clash LIVE!",
+          "url": "https://www.skysports.com/football/chelsea-vs-liverpool/live/559577",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-03T10:54:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-estevao-chelsea_7424814.jpg?20261205113040"
         },
         {
           "guid": "",
