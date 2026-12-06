@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-06T01:56:05Z",
+      "fetchedAt": "2026-12-06T08:15:58Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo#0",
+          "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+          "description": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+          "author": "",
+          "publishedAt": "2026-12-06T07:45:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/961f/live/af5a9be0-efeb-11f1-94e8-f5fc2bd6120d.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-06T06:57:35Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o#0",
+          "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+          "description": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.",
+          "author": "",
+          "publishedAt": "2026-12-06T06:23:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo#2",
           "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
@@ -157,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#3",
           "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
           "description": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
@@ -167,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o#0",
           "title": "Foden might leave Man City - Sunday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
           "description": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
@@ -187,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb2d/live/956c9870-f0f2-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#7",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#0",
           "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
           "description": "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
@@ -207,7 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#5",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#7",
           "title": "'We've grafted for two years, we deserve this' - McCabe",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro?at_medium=RSS&at_campaign=rss",
           "description": "Republic of Ireland captain Katie McCabe says \"it was amazing\" to lead the side out in front of a record crowd as they beat Poland to seal 2027 World Cup qualification.",
@@ -215,23 +245,13 @@
           "publishedAt": "2026-12-05T20:51:25Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc56/live/d141a2c0-f0e6-11f1-9615-5dbe8274acae.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do#0",
-          "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-          "description": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-          "author": "",
-          "publishedAt": "2026-12-05T20:45:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-06T01:56:05Z",
+      "fetchedAt": "2026-12-06T08:15:58Z",
       "articles": [
         {
           "guid": "",
