@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-06T08:15:58Z",
+      "fetchedAt": "2026-12-06T09:51:01Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o#0",
+          "title": "Who has qualified for 2027 Women's World Cup?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+          "author": "",
+          "publishedAt": "2026-12-06T09:32:50Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2300/live/aa4095e0-f0f1-11f1-a065-f15d1b0c867b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo#16",
+          "title": "Celtic not considering Hassan sale - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+          "author": "",
+          "publishedAt": "2026-12-06T09:11:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/826b/live/dcd4cff0-f153-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo#3",
+          "title": "Plymouth Parkway - a Middle East takeover without the millions",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+          "description": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+          "author": "",
+          "publishedAt": "2026-12-06T08:35:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646e/live/b7ab0560-eccf-11f1-9bde-a990e3a760d4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o#0",
+          "title": "Wales feel the pain at someone else's party",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+          "description": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+          "author": "",
+          "publishedAt": "2026-12-06T08:22:02Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo#0",
+          "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+          "description": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
+          "author": "",
+          "publishedAt": "2026-12-06T08:16:02Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo#0",
           "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
@@ -165,94 +215,24 @@
           "publishedAt": "2026-12-05T22:45:10Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1dd/live/f848e8a0-f0c4-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo#1",
-          "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-          "description": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
-          "author": "",
-          "publishedAt": "2026-12-05T22:39:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccce/live/942a8c70-f0fb-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo#1",
-          "title": "Man Utd claim first win under Pochettino against Coventry",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-          "author": "",
-          "publishedAt": "2026-12-05T22:31:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#3",
-          "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-          "description": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-          "author": "",
-          "publishedAt": "2026-12-05T21:58:18Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o#0",
-          "title": "Foden might leave Man City - Sunday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-          "description": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-          "author": "",
-          "publishedAt": "2026-12-05T21:55:54Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e4f/live/35d2b090-f0f5-11f1-9ead-8bd38ce17237.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo#4",
-          "title": "Chesterfield ease past Cheltenham to progress in the FA Cup",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo?at_medium=RSS&at_campaign=rss",
-          "description": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-          "author": "",
-          "publishedAt": "2026-12-05T21:29:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb2d/live/956c9870-f0f2-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o#0",
-          "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
-          "description": "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
-          "author": "",
-          "publishedAt": "2026-12-05T21:06:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef37/live/51e695d0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0prqcvk#17",
-          "title": "England wrap up World Cup qualification",
-          "url": "https://www.bbc.co.uk/sounds/play/p0prqcvk?at_medium=RSS&at_campaign=rss",
-          "description": "Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
-          "author": "",
-          "publishedAt": "2026-12-05T20:54:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro#7",
-          "title": "'We've grafted for two years, we deserve this' - McCabe",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro?at_medium=RSS&at_campaign=rss",
-          "description": "Republic of Ireland captain Katie McCabe says \"it was amazing\" to lead the side out in front of a record crowd as they beat Poland to seal 2027 World Cup qualification.",
-          "author": "",
-          "publishedAt": "2026-12-05T20:51:25Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc56/live/d141a2c0-f0e6-11f1-9615-5dbe8274acae.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-06T08:15:58Z",
+      "fetchedAt": "2026-12-06T09:51:01Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Inside the Man Utd protests: What happened at Carrington?",
+          "url": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+          "description": "The stated aim of the protesters was to force the postponement of Manchester United's <a href='https://www.skysports.com/football/manchester-united-vs-coventry-city/7728127439048259232' target='_blank'>Premier League game against Coventry City</a>. But the real motivation was to make the world take notice of their frustrations. In that sense at least, this protest worked.",
+          "author": "",
+          "publishedAt": "2026-12-06T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-manchester-united_7425850.png?20261206085530"
+        },
         {
           "guid": "",
           "title": "Brentford latest: The SCARY symmetry between the Bees' last two goals!",
@@ -295,7 +275,7 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Poch's remarkable exchange with protesters at Carrington",
+          "title": "Man Utd latest: Glazer: I don't blame fans for being frustrated",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -432,16 +412,6 @@
           "publishedAt": "2026-12-05T12:45:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-protestors-man-utd_7424936.jpg?20261205134835"
-        },
-        {
-          "guid": "",
-          "title": "Liverpool latest: 'Fifty people' not booked for kicking ball away like Barcola",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-04T14:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
         },
         {
           "guid": "",
