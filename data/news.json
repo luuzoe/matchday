@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-06T00:44:46Z",
+      "fetchedAt": "2026-12-06T01:56:05Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo#2",
@@ -157,16 +157,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo#4",
-          "title": "Newport beat Rochdale in five-goal thriller",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo?at_medium=RSS&at_campaign=rss",
-          "description": "Newport book their place in the FA Cup third round for the first time since the 2023-24 season as an extra-time goal from Matty Jacob secured victory at Rochdale.",
-          "author": "",
-          "publishedAt": "2026-12-05T22:03:47Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b4/live/09ead4a0-f0f3-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo#0",
           "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
@@ -241,7 +231,7 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-06T00:44:46Z",
+      "fetchedAt": "2026-12-06T01:56:05Z",
       "articles": [
         {
           "guid": "",
