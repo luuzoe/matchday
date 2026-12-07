@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-06T23:31:56Z",
+      "fetchedAt": "2026-12-07T00:25:01Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o#3",
+          "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
+          "description": "Charlie Lakin scored a 112th-minute for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
+          "author": "",
+          "publishedAt": "2026-12-07T00:12:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9f3/live/157c4c20-f1b8-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo#1",
+          "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+          "author": "",
+          "publishedAt": "2026-12-07T00:03:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo#1",
+          "title": "Were Sunderland 'lucky' with penalty decisions?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+          "description": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+          "author": "",
+          "publishedAt": "2026-12-07T00:03:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/f7954d30-f1ce-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo#0",
+          "title": "Can anyone catch Arsenal in Premier League title race?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+          "description": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+          "author": "",
+          "publishedAt": "2026-12-06T23:45:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0prvbqn#4",
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
+          "description": "Joe Smith and Laurie Whitwell join Rick and Lloyd to discuss the Man United fan protests",
+          "author": "",
+          "publishedAt": "2026-12-06T23:34:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0prvbqz.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo#0",
           "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
@@ -77,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d28c/live/0edae7b0-f19e-11f1-99a1-253766e7ad8b.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o#4",
           "title": "Hallgrimsson pleased by four-team qualifying group",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss",
           "description": "Republic of Ireland manager Heimir Hallgrimsson said that a four-team group is what he wanted in Euro 2028 qualifying.",
@@ -87,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be89/live/70939ea0-f1a0-11f1-b840-d5fc1d3f36fd.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#1",
           "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
           "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
           "description": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
@@ -137,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e29/live/af6a4070-f1a5-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo#3",
           "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
           "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
@@ -195,63 +245,13 @@
           "publishedAt": "2026-12-06T18:46:09Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o#0",
-          "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
-          "description": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-          "author": "",
-          "publishedAt": "2026-12-06T18:29:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4308/live/632a7120-f1b0-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo#1",
-          "title": "Luton score four in FA Cup win over Fylde",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
-          "description": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-          "author": "",
-          "publishedAt": "2026-12-06T18:26:09Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebcd/live/13961f70-f196-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o#15",
-          "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
-          "description": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
-          "author": "",
-          "publishedAt": "2026-12-06T18:06:02Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f023/live/494eda60-f19d-11f1-83d1-754153def42c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0prtgxy#15",
-          "title": "Premiership review, heartbreak for SWNT & a 13-goal thriller",
-          "url": "https://www.bbc.co.uk/sounds/play/p0prtgxy?at_medium=RSS&at_campaign=rss",
-          "description": "Richard Gordon, Scott Allan, Callum Davidson and Ryan Jack review the weekend's action",
-          "author": "",
-          "publishedAt": "2026-12-06T17:29:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo#1",
-          "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
-          "description": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-          "author": "",
-          "publishedAt": "2026-12-06T17:13:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a24/live/9bc9bf20-f194-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-06T23:31:56Z",
+      "fetchedAt": "2026-12-07T00:25:01Z",
       "articles": [
         {
           "guid": "",
