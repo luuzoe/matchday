@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-07T00:25:01Z",
+      "fetchedAt": "2026-12-07T04:37:53Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o#3",
@@ -138,7 +138,7 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#1",
-          "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+          "title": "Hume penalty earns Sunderland Tyne-Wear derby victory",
           "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
           "description": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
           "author": "",
@@ -251,7 +251,7 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-07T00:25:01Z",
+      "fetchedAt": "2026-12-07T04:37:53Z",
       "articles": [
         {
           "guid": "",
