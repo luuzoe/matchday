@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-08T05:17:38Z",
+      "fetchedAt": "2026-12-08T07:40:28Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo#14",
+          "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
+          "author": "",
+          "publishedAt": "2026-12-08T07:23:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/556f/live/26540740-f2cb-11f1-99b6-a35a62fa4264.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o#0",
+          "title": "Messi considering future 'year by year'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
+          "description": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
+          "author": "",
+          "publishedAt": "2026-12-08T07:22:25Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6292/live/2deef6a0-f2d4-11f1-ab99-9f04c3706548.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-08T06:35:17Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko#0",
+          "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+          "description": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+          "author": "",
+          "publishedAt": "2026-12-08T06:21:47Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75a2/live/bb2326d0-f24e-11f1-ab47-41c52e61b6df.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#1",
           "title": "The best goals from round two of the FA Cup",
@@ -37,7 +77,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o#2",
           "title": "Somali ref denied World Cup duty is given Conference League game",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
           "description": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
@@ -45,16 +85,6 @@
           "publishedAt": "2026-12-07T23:04:37Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e587/live/c2541be0-f27a-11f1-afc8-1fa1277e7603.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o#0",
-          "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
-          "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
-          "description": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
-          "author": "",
-          "publishedAt": "2026-12-07T22:47:03Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3faa/live/542b5cf0-f266-11f1-96a0-edd3735fea89.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0ps0dp0#14",
@@ -127,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0przmj5#2",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0przmj5#4",
           "title": "BBC Women's Football Weekly",
           "url": "https://www.bbc.co.uk/sounds/play/p0przmj5?at_medium=RSS&at_campaign=rss",
           "description": "What changes are we seeing in the Lionesses squad as the 2027 World Cup approaches?",
@@ -167,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o#4",
           "title": "Wales memories led Coleman to shock Lithuania role",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
           "description": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
@@ -187,17 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwp9dvmny2v2o#6",
-          "title": "Tiverton Town seek funding as fears for future grow",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwp9dvmny2v2o?at_medium=RSS&at_campaign=rss",
-          "description": "Two-time FA Vase winners Tiverton Town could go out of business unless they can raise £40,000 to keep going until the end of the season.",
-          "author": "",
-          "publishedAt": "2026-12-07T15:15:18Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68ba/live/c6d1a3a0-f24c-11f1-9dd6-fbf6818d6ef3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo#2",
           "title": "Maresca 'did not speak' about charges when joining Man City",
           "url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
           "description": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
@@ -205,34 +225,24 @@
           "publishedAt": "2026-12-07T15:07:05Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90d/live/e66984e0-f24b-11f1-9dd6-fbf6818d6ef3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o#0",
-          "title": "England to host Nations League finals if Three Lions beat Norway",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-          "description": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-          "author": "",
-          "publishedAt": "2026-12-07T14:26:13Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo#0",
-          "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
-          "author": "",
-          "publishedAt": "2026-12-07T13:57:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3184/live/752dbdc0-f230-11f1-9783-c7064e7ae82a.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-08T05:17:39Z",
+      "fetchedAt": "2026-12-08T07:40:29Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "West Ham hopes dwindle while West Brom surge - Championship Catch-up",
+          "url": "https://www.skysports.com/football/news/11095/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-08T07:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7426995.jpg?20261207115646"
+        },
         {
           "guid": "",
           "title": "Penalties, retakes, red cards and VAR drama as Rangers go top at Hibs",
@@ -312,16 +322,6 @@
           "publishedAt": "2026-12-07T17:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/09/1920x1080/skysports-gray-hibs-david_7353577.jpg?20260916114457"
-        },
-        {
-          "guid": "",
-          "title": "Sheff Utd win Tanganga red appeal as Blues' Beadle handed additional ban",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-07T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-japhet-tanganga-sheffield-united_7424622.jpg?20261204213757"
         },
         {
           "guid": "",
