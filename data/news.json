@@ -4,8 +4,148 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-09T04:21:12Z",
+      "fetchedAt": "2026-12-09T15:13:55Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC#11",
+          "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+          "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+          "description": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+          "author": "",
+          "publishedAt": "2026-12-25T15:36:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po#0",
+          "title": "Spanish Supreme Court upholds Alves' rape acquittal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+          "description": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+          "author": "",
+          "publishedAt": "2026-12-09T14:21:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1375/live/ca4f7dd0-0bc7-11f0-9028-6b47f4f81c48.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo#0",
+          "title": "Concern or defiance? Man City fans' verdict on the club they love",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+          "description": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
+          "author": "",
+          "publishedAt": "2026-12-09T13:36:11Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#0",
+          "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+          "description": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
+          "author": "",
+          "publishedAt": "2026-12-09T13:17:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o#0",
+          "title": "Eriksen retires months after second collapse on pitch",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+          "description": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
+          "author": "",
+          "publishedAt": "2026-12-09T12:31:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo#2",
+          "title": "Wycombe condemn 'misogynistic abuse' of referee",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo?at_medium=RSS&at_campaign=rss",
+          "description": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official.",
+          "author": "",
+          "publishedAt": "2026-12-09T11:22:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64ee/live/cd99ee80-f3ba-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo#2",
+          "title": "Clement's absence 'a cloud' over Norwich - McLean",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo?at_medium=RSS&at_campaign=rss",
+          "description": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club.",
+          "author": "",
+          "publishedAt": "2026-12-09T11:06:36Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ea/live/444dc900-f3b3-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#0",
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "description": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+          "author": "",
+          "publishedAt": "2026-12-09T10:24:41Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o#0",
+          "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+          "author": "",
+          "publishedAt": "2026-12-09T10:22:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#0",
+          "title": "How Bellingham is building a brand beyond the game",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+          "description": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
+          "author": "",
+          "publishedAt": "2026-12-09T08:26:17Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ec/live/870c6160-f31e-11f1-b94d-ad6c8e568ee6.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o#0",
+          "title": "What xG tells us about how well Premier League teams are playing",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
+          "description": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
+          "author": "",
+          "publishedAt": "2026-12-09T08:24:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611c/live/79b625d0-f311-11f1-88b9-059a8c8889e3.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0ps7wpn#15",
+          "title": "Podcast: Thistle's title test & the unstoppable Ross County",
+          "url": "https://www.bbc.co.uk/sounds/play/p0ps7wpn?at_medium=RSS&at_campaign=rss",
+          "description": "Ferocious Friday nights at Gayfield and Conor Sammon's plot to upset Ross County",
+          "author": "",
+          "publishedAt": "2026-12-09T08:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps7wqc.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o#15",
+          "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
+          "description": "Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed.",
+          "author": "",
+          "publishedAt": "2026-12-09T07:37:47Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bdf/live/143480c0-f3a3-11f1-99b6-a35a62fa4264.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9e852zp0rryo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9e852zp0rryo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-09T07:06:53Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo#0",
           "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
@@ -17,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27cd/live/d8ee4230-f35c-11f1-afd8-5f9a3bc45b86.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0ps6r8z#2",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0ps6r8z#6",
           "title": "Football Daily",
           "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
           "description": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
@@ -28,16 +168,16 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo#0",
-          "title": "No protests, but no win - Man Utd continue with baby steps",
+          "title": "No protests, but no win - Man Utd take precautions after fan unrest",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+          "description": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
           "author": "",
           "publishedAt": "2026-12-08T23:51:39Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo#4",
           "title": "Greedy Wrexham take nothing for granted amid upturn",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
           "description": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
@@ -47,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54b8/live/494706b0-f354-11f1-8968-a1a462b8c8fa.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#4",
           "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
           "description": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
@@ -57,17 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo#6",
-          "title": "Keane in talks over New York City FC head coach job",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-          "description": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-          "author": "",
-          "publishedAt": "2026-12-08T18:38:32Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo#11",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo#12",
           "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
           "description": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
@@ -77,17 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3f/live/72363250-f325-11f1-9357-3d4f07238939.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo#6",
-          "title": "Swindon appoint Woodman as new manager",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
-          "description": "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
-          "author": "",
-          "publishedAt": "2026-12-08T16:21:08Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#2",
           "title": "Manchester City say their defence is irrefutable - this is their argument",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
@@ -97,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#8",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#9",
           "title": "Manager ins and outs - 2026-27",
           "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
@@ -107,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo#6",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo#15",
           "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
           "description": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he been chosen?",
@@ -117,17 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o#6",
-          "title": "Football's hidden climate costs - could clubs go out of business?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-          "description": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-          "author": "",
-          "publishedAt": "2026-12-08T12:54:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go#11",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go#12",
           "title": "When is the Women's World Cup draw and how does it work?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
           "description": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
@@ -135,104 +245,64 @@
           "publishedAt": "2026-12-08T11:33:47Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o#4",
-          "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
-          "description": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-          "author": "",
-          "publishedAt": "2026-12-08T11:01:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m0036dhq#1",
-          "title": "Premier League",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
-          "description": "We examine the 958-page judgement that reveals the details behind Man City's charges.",
-          "author": "",
-          "publishedAt": "2026-12-08T11:00:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps4bdy.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo#6",
-          "title": "Northampton name ex-York boss Maynard as manager",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo?at_medium=RSS&at_campaign=rss",
-          "description": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
-          "author": "",
-          "publishedAt": "2026-12-08T10:48:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#1",
-          "title": "Watch: Rangers go top by beating Hibs amid controversy",
-          "url": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
-          "description": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-          "author": "",
-          "publishedAt": "2026-12-08T09:04:50Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o#4",
-          "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
-          "description": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
-          "author": "",
-          "publishedAt": "2026-12-08T08:46:12Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/8b0222e0-f2ed-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro#0",
-          "title": "Arsenal midfielder Rice commits to new long-term contract",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-          "author": "",
-          "publishedAt": "2026-12-08T08:11:06Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0ps1wjw#14",
-          "title": "Listen: Rangers win, Hibs rage while Scotland have mountain to climb",
-          "url": "https://www.bbc.co.uk/sounds/play/p0ps1wjw?at_medium=RSS&at_campaign=rss",
-          "description": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
-          "author": "",
-          "publishedAt": "2026-12-08T08:00:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps1wkn.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo#14",
-          "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
-          "author": "",
-          "publishedAt": "2026-12-08T07:23:40Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/556f/live/26540740-f2cb-11f1-99b6-a35a62fa4264.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o#8",
-          "title": "Messi considering future 'year by year'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
-          "description": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
-          "author": "",
-          "publishedAt": "2026-12-08T07:22:25Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6292/live/2deef6a0-f2d4-11f1-ab99-9f04c3706548.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-09T04:21:12Z",
+      "fetchedAt": "2026-12-09T15:13:56Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man Utd latest: Poch is not a magician but we are improving, says De Ligt",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-09T13:22:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Eriksen announces retirement at 34",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-09T12:52:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-football-christian-eriksen_7268524.jpg?20260608173436"
+        },
+        {
+          "guid": "",
+          "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
+          "url": "https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+          "description": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel has unanimously ruled.",
+          "author": "",
+          "publishedAt": "2026-12-09T10:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157"
+        },
+        {
+          "guid": "",
+          "title": "Man City's attacking drop-off proving costly",
+          "url": "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+          "description": "Man City may be joint top scorers in the Premier League, but a lack of cutting edge has proved a problem, having won just two of their last 11 in all competitions.",
+          "author": "",
+          "publishedAt": "2026-12-09T09:33:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7428269.jpg?20261208215522"
+        },
+        {
+          "guid": "",
+          "title": "Arteta meets Mourinho having won in England the 'Jose way'",
+          "url": "https://www.skysports.com/football/news/11095/13621267/arsenal-vs-real-madrid-mikel-arteta-meets-jose-mourinho-with-similar-coaching-philosophies-clashing-in-the-champions-league",
+          "description": "It's December 2020 and Jose Mourinho has just won the north London derby. The then-Tottenham boss has historically made regular jibes about Arsenal. But this time, the tone is different.",
+          "author": "",
+          "publishedAt": "2026-12-09T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-football-champions-league_7427886.jpg?20261208133135"
+        },
         {
           "guid": "",
           "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
@@ -242,16 +312,6 @@
           "publishedAt": "2026-12-08T23:51:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-ayden-heaven-man-utd_7428296.jpg?20261208221413"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Longest run without a clean sheet for 62 years",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-08T22:50:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
         },
         {
           "guid": "",
@@ -285,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-          "url": "https://www.skysports.com/football/news/11095/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-          "description": "The top stories and transfer rumours from Wednesday's newspapers...",
-          "author": "",
-          "publishedAt": "2026-12-08T22:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
           "title": "LATE DRAMA! West Brom given stoppage-time penalty... but ref overturns decision!",
           "url": "https://www.skysports.com/watch/video/13621706/west-brom-vs-cardiff-city-west-brom-given-stoppage-time-penalty-before-ref-overturns-decision",
           "description": "Referee Ed Duckworth initially awarded West Brom a stoppage-time penalty against Cardiff City before overturning the decision after consulting his assistant.",
@@ -315,9 +365,9 @@
         },
         {
           "guid": "",
-          "title": "Raphinha fires Barcelona to statement victory over Man City",
+          "title": "Man City 'angry' after Raphinha fires Barcelona to statement victory",
           "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-          "description": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
+          "description": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City - although Enzo Fernandez said the Premier League side felt \"angry\" at their missed chances.",
           "author": "",
           "publishedAt": "2026-12-08T22:00:00Z",
           "publisher": "Sky Sports",
@@ -325,7 +375,7 @@
         },
         {
           "guid": "",
-          "title": "Late PSG leveller denies Villa memorable win",
+          "title": "Late PSG leveller 'feels like defeat' for Aston Villa",
           "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
           "description": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
           "author": "",
@@ -345,23 +395,13 @@
         },
         {
           "guid": "",
-          "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
-          "url": "https://www.skysports.com/football/news/11095/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
-          "description": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
+          "title": "How Bellingham has improved under Mourinho",
+          "url": "https://www.skysports.com/football/news/11095/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
+          "description": "Jude Bellingham has already won the Champions League with Real Madrid and established himself as one of the outstanding players in world football. But some believe that he is improving. Bellingham's own explanation? \"Mourinho. Full stop.\"",
           "author": "",
-          "publishedAt": "2026-12-08T21:10:00Z",
+          "publishedAt": "2026-12-08T19:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-jose-mourinho-real-madrid_7428367.jpg?20261208225644"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Poch reveals chat with Sir Alex about January transfers",
-          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-08T19:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-jude-bellingham-real-madrid_7427877.jpg?20261208131946"
         },
         {
           "guid": "",
@@ -375,46 +415,6 @@
         },
         {
           "guid": "",
-          "title": "How Man City plan to appeal verdicts",
-          "url": "https://www.skysports.com/football/news/11095/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
-          "description": "Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
-          "author": "",
-          "publishedAt": "2026-12-08T17:11:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-machester-city-man-city_7428113.png?20261208173354"
-        },
-        {
-          "guid": "",
-          "title": "The emails that first revealed how Man City planned to falsify their accounts",
-          "url": "https://www.skysports.com/football/news/11095/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-          "description": "Manchester City's plan to falsify their financial accounts was hatched at the start of 2010 when senior executives realised their expenditure was hugely outweighing their commercial income, according to newly published details discovered in the independent disciplinary commission report.",
-          "author": "",
-          "publishedAt": "2026-12-08T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/09/1920x1080/skysports-manchester-city-man-city_7365014.jpg?20260930153117"
-        },
-        {
-          "guid": "",
-          "title": "Liverpool latest: Alisson reiterates desire to extend contract",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-08T14:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "Rice signs new Arsenal contract until 2031",
-          "url": "https://www.skysports.com/football/news/11095/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-          "description": "Declan Rice has signed a new long-term contract at Arsenal.",
-          "author": "",
-          "publishedAt": "2026-12-08T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-declan-rice-arsenal_7427659.jpg?20261208095054"
-        },
-        {
-          "guid": "",
           "title": "How Arsenal's 'total player' Rice became £105m bargain",
           "url": "https://www.skysports.com/football/news/11095/13596475/declan-rice-arsenals-total-player-and-105m-bargain-can-unlock-more-levels-after-agreeing-new-contract",
           "description": "Arsenal's Kroenke family owners tend not to get involved in transfer dealings. But when it came to <a href='https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year'>Declan Rice</a>, and the prospect of spending &#163;100m on a player for the first time, they needed to be sure that it was a sensible investment.",
@@ -422,6 +422,26 @@
           "publishedAt": "2026-12-08T10:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7371338.jpg?20261008143645"
+        },
+        {
+          "guid": "",
+          "title": "Merson: Arsenal attack isn't scary - even Man Utd's is more ruthless!",
+          "url": "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
+          "description": "In his latest <em>Sky Sports</em> column, Paul Merson has his say on Arsenal's misfiring attack after five consecutive draws across all competitions.",
+          "author": "",
+          "publishedAt": "2026-12-08T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-merson-says_7426937.jpg?20261207110946"
+        },
+        {
+          "guid": "",
+          "title": "Stoke have won the joint-most league games in top four divisions - is this their season?",
+          "url": "https://www.skysports.com/football/news/11095/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return",
+          "description": "Bouncing back from relegation out of the Premier League presents a challenge of the highest order. But it is not impossible.",
+          "author": "",
+          "publishedAt": "2026-12-07T10:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7417744.jpg?20261127112112"
         },
         {
           "guid": "",
