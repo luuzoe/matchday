@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-10T05:43:53Z",
+      "fetchedAt": "2026-12-10T07:34:24Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC#11",
@@ -15,6 +15,36 @@
           "publishedAt": "2026-12-25T15:36:25Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3vgyprgglno#15",
+          "title": "Hibs seek SFA clarification over ref calls - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgyprgglno?at_medium=RSS&at_campaign=rss",
+          "description": "Hibs seek explanations over referee calls in loss to Rangers.",
+          "author": "",
+          "publishedAt": "2026-12-10T07:31:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cffb/live/476cb2a0-f46b-11f1-8195-9b194497d3ab.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o#0",
+          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+          "author": "",
+          "publishedAt": "2026-12-10T07:01:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-10T06:37:53Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o#0",
@@ -47,17 +77,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18dc/live/17bb8dc0-f429-11f1-a177-cdd300155b36.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o#0",
-          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-          "author": "",
-          "publishedAt": "2026-12-09T23:24:53Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0psdt8v#2",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0psdt8v#7",
           "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
           "url": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss",
           "description": "Time for Saliba? And will Arsenal finish in the Top 8 after losing 4-2 v Real Madrid?",
@@ -225,23 +245,13 @@
           "publishedAt": "2026-12-09T17:10:14Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o#0",
-          "title": "One in five women unpaid at recent international tournaments",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
-          "description": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.",
-          "author": "",
-          "publishedAt": "2026-12-09T17:01:50Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eafa/live/2bd16290-f3ec-11f1-8b6e-afff613566be.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-10T05:43:53Z",
+      "fetchedAt": "2026-12-10T07:34:24Z",
       "articles": [
         {
           "guid": "",
