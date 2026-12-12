@@ -4,11 +4,181 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-11T15:44:30Z",
+      "fetchedAt": "2026-12-12T04:04:48Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#0",
-          "title": "Hibs can 'write history' in final, says Reedijk",
+          "guid": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#0",
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+          "author": "",
+          "publishedAt": "2026-12-12T03:07:50Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o#0",
+          "title": "Parkinson criticises referee in Wrexham loss by Bolton",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+          "description": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+          "author": "",
+          "publishedAt": "2026-12-11T23:08:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/872f/live/81cddbf0-f5af-11f1-a91f-914b36730f79.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#0",
+          "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+          "description": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
+          "author": "",
+          "publishedAt": "2026-12-11T22:11:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5efe/live/b9f255d0-f5ad-11f1-a11e-7d1d67700488.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pstq9r#1",
+          "title": "BBC Women's Football Weekly",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+          "description": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+          "author": "",
+          "publishedAt": "2026-12-11T22:08:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#0",
+          "title": "Former France and Spurs keeper Lloris retires at 39",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+          "description": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+          "author": "",
+          "publishedAt": "2026-12-11T22:03:32Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e499/live/eefdda70-f5ac-11f1-a91f-914b36730f79.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo#0",
+          "title": "Fox loses World Cup rights amid Netflix deal reports",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
+          "description": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
+          "author": "",
+          "publishedAt": "2026-12-11T21:20:47Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3236/live/18fb9340-f5a7-11f1-87df-859f8295ad3c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o#1",
+          "title": "Man City auditor investigated by finance regulator",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+          "description": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+          "author": "",
+          "publishedAt": "2026-12-11T20:17:01Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o#14",
+          "title": "Malta fail in request to switch Scotland date",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+          "description": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
+          "author": "",
+          "publishedAt": "2026-12-11T19:27:27Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5258/live/30a95080-f599-11f1-8f17-fd95af60f585.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo#14",
+          "title": "How quiet man Morrison put the boing back in the Baggies",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+          "description": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+          "author": "",
+          "publishedAt": "2026-12-11T19:03:27Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#0",
+          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+          "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+          "author": "",
+          "publishedAt": "2026-12-11T17:44:45Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o#1",
+          "title": "Clubs reminded kicking spare balls will be punished",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+          "description": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+          "author": "",
+          "publishedAt": "2026-12-11T17:42:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0ba/live/23416a10-f57e-11f1-9aeb-93c1e64a38f2.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko#0",
+          "title": "Rosenior, a Paris derby and the Ligue 1 title race",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+          "description": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
+          "author": "",
+          "publishedAt": "2026-12-11T16:57:15Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#0",
+          "title": "Man Utd in 'a race to believe' - Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+          "author": "",
+          "publishedAt": "2026-12-11T16:19:28Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76fd/live/992c2500-f572-11f1-9d6e-911d62292df9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/m0035lts#5",
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/m0035lts?at_medium=RSS&at_campaign=rss",
+          "description": "John Murray, Ian Dennis and Ali Bruce-Ball chat commentator life and Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-11T16:10:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwxgk.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o#5",
+          "title": "Hibs & Rangers investigated over pyro incidents",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
+          "description": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters.",
+          "author": "",
+          "publishedAt": "2026-12-11T16:02:01Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cdc/live/1b3d3f50-f57a-11f1-bfbb-f7af3aca34ba.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo#0",
+          "title": "Coventry to file report over Man Utd delay",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+          "description": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+          "author": "",
+          "publishedAt": "2026-12-11T15:59:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f38/live/fb231a40-f570-11f1-9d6e-911d62292df9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no#5",
+          "title": "Gray guards against 'knee-jerk' Kilmarnock decisions in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no?at_medium=RSS&at_campaign=rss",
+          "description": "David Gray vows not to make any \"kneejerk\" signings in January as he looks to steer Kilmarnock away from relegation trouble.",
+          "author": "",
+          "publishedAt": "2026-12-11T15:47:41Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0697/live/f2db2b90-f573-11f1-9d6e-911d62292df9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#1",
+          "title": "Hibs can 'write history' in final against Rangers, says Reedijk",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
           "description": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
           "author": "",
@@ -17,17 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed61/live/633ac9b0-f572-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#0",
-          "title": "Man Utd 'on a race to believe' - Pochettino",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
-          "author": "",
-          "publishedAt": "2026-12-11T14:49:35Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76fd/live/992c2500-f572-11f1-9d6e-911d62292df9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#2",
           "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
           "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
@@ -37,231 +197,101 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo#0",
-          "title": "Middlesbrough's Lankshear set to miss festive period",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo?at_medium=RSS&at_campaign=rss",
-          "description": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury.",
+          "guid": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o#14",
+          "title": "Judges reject appeal for rapist Goodwillie to face private prosecution",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o?at_medium=RSS&at_campaign=rss",
+          "description": "A civil action previously found the former Scotland footballer raped Denise Clair at a flat in Armadale in January 2011.",
           "author": "",
-          "publishedAt": "2026-12-11T13:53:22Z",
+          "publishedAt": "2026-12-11T13:46:44Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/311d/live/ec5683a0-f569-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro#2",
-          "title": "Libya bids to host Afcon in 2031 or 2033",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
-          "description": "Libya submits a bid to host the Africa Cup of Nations (Afcon) in 2031 or 2033 despite the country being run by two rival governments.",
-          "author": "",
-          "publishedAt": "2026-12-11T13:44:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03e2/live/0f86ba00-f4bd-11f1-adce-d13ac0b54061.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o#2",
-          "title": "EFL preview: Smiles and frowns among ups and downs",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport highlights five matches to look out for in Saturday's EFL action",
-          "author": "",
-          "publishedAt": "2026-12-11T13:43:47Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a75e/live/a841e020-f559-11f1-8195-9b194497d3ab.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckvg2ddd8plpo#15",
-          "title": "Aberdeen & council may sign new stadium deal - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckvg2ddd8plpo?at_medium=RSS&at_campaign=rss",
-          "description": "Latest on Aberdeen stadium move and coaching departure from Kilmarnock.",
-          "author": "",
-          "publishedAt": "2026-12-11T13:26:42Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e84/live/07537ba0-f54b-11f1-a177-cdd300155b36.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o#0",
-          "title": "Resurgent Wirtz named Premier League player of month",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-          "description": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
-          "author": "",
-          "publishedAt": "2026-12-11T12:46:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o#2",
-          "title": "Fulham lose King and Sessegnon for several weeks",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-          "description": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
-          "author": "",
-          "publishedAt": "2026-12-11T12:06:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce92/live/d90337f0-f558-11f1-a3b0-edb0cfb0b68a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy0e6z43zddo#5",
-          "title": "Martin hopes Chaplin goal marks his Leicester arrival",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e6z43zddo?at_medium=RSS&at_campaign=rss",
-          "description": "Leicester boss Russell Martin hopes Conor Chaplin's first goal for the Foxes marks the \"arrival\" of the experienced attacking midfielder.",
-          "author": "",
-          "publishedAt": "2026-12-11T11:53:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7e5/live/410cc550-f554-11f1-a3b0-edb0cfb0b68a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c98r73x74d00o#3",
-          "title": "Eidur to Andri: The Gudjohnsen propelling Blackburn's promotion bid",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c98r73x74d00o?at_medium=RSS&at_campaign=rss",
-          "description": "Blackburn forward Andri Gudjohnsen, one of the Championship's finest finishers this term, speaks to BBC Sport about his impressive form and father Eidur's path in English football.",
-          "author": "",
-          "publishedAt": "2026-12-11T10:06:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02e5/live/eac18f30-ed7b-11f1-b51d-fbf7c298adc7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#0",
-          "title": "207? 77? 42? Calculating how many points Man City could be deducted",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-          "description": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?",
-          "author": "",
-          "publishedAt": "2026-12-11T09:48:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3adb/live/ac030b10-f48e-11f1-95e4-7551c3b45a6e.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#0",
-          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-          "description": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-          "author": "",
-          "publishedAt": "2026-12-11T09:31:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjdx1p5zpyv0o#5",
-          "title": "Devenny targeting big 2027 for club and country",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjdx1p5zpyv0o?at_medium=RSS&at_campaign=rss",
-          "description": "Northern Ireland's Justin Devenny says the prospect of dropping into the Championship was \"a little scary\" at first but is aiming for a quick return to the Premier League with new club Stoke City.",
-          "author": "",
-          "publishedAt": "2026-12-11T08:23:27Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc0/live/344d6750-f3ee-11f1-b8ff-c92a45682c89.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0psp73b#15",
-          "title": "Podcast: Friday fan zone - VAR mayhem & Hampden showdown",
-          "url": "https://www.bbc.co.uk/sounds/play/p0psp73b?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers v Hibs: revenge or redemption at Hampden?",
-          "author": "",
-          "publishedAt": "2026-12-11T08:00:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0psp73n.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#0",
-          "title": "Have Newcastle made a mistake letting Woltemade go?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-          "description": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
-          "author": "",
-          "publishedAt": "2026-12-11T07:45:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo#0",
-          "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-          "description": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gameweek 15.",
-          "author": "",
-          "publishedAt": "2026-12-11T07:44:16Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df1f/live/7a5ef390-f24e-11f1-ab47-41c52e61b6df.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#0",
-          "title": "'Today might be the last day' - the bond between Bronze & Putellas",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
-          "description": "Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.",
-          "author": "",
-          "publishedAt": "2026-12-11T06:57:16Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ab/live/28ce1e60-f3d0-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o#3",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-11T06:48:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#2",
-          "title": "Midfielders most affected as footballers' MND risk revealed",
-          "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-          "description": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-          "author": "",
-          "publishedAt": "2026-12-11T00:18:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#0",
-          "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-          "description": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-          "author": "",
-          "publishedAt": "2026-12-10T23:55:41Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo#3",
-          "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
-          "description": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
-          "author": "",
-          "publishedAt": "2026-12-10T23:39:26Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef6/live/2b78c720-f4f0-11f1-a5fc-d3cea71a83a2.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/146d/live/4762c9b0-f53e-11f1-9603-853cf5de6bc0.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-11T15:44:30Z",
+      "fetchedAt": "2026-12-12T04:04:48Z",
       "articles": [
         {
           "guid": "",
-          "title": "Investigation opened into Man City accountants",
-          "url": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
-          "description": "",
+          "title": "Papers: Arsenal hold further talks over Brazilian teenager",
+          "url": "https://www.skysports.com/football/news/11095/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+          "description": "The top stories and transfer rumours from Saturday's newspapers...",
           "author": "",
-          "publishedAt": "2026-12-11T15:00:00Z",
+          "publishedAt": "2026-12-11T23:40:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/09/1920x1080/skysports-manchester-city-etihad-stadium_7364320.jpg?20260929171432"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
         },
         {
           "guid": "",
-          "title": "Hull City latest: Carvalho one of Mr Chairman's favourite players, says Jakirovic",
-          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "'Not sure how he gets games!' - Parkinson criticises ref after Wrexham denied pen",
+          "url": "https://www.skysports.com/football/news/11095/13622866/wrexham-phil-parkinson-criticises-referee-gavin-ward-after-penalty-appeal-controversially-turned-down-in-defeat-to-bolton",
+          "description": "Wrexham manager Phil Parkinson criticised referee Gavin Ward in his post-match interview after his side were denied a penalty during their 1-0 defeat to Bolton.",
           "author": "",
-          "publishedAt": "2026-12-11T14:05:00Z",
+          "publishedAt": "2026-12-11T23:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-phil-parkinson-wrexham_7430919.jpg?20261211225903"
         },
         {
           "guid": "",
-          "title": "Pochettino 'open to helping' with Man Utd director of football search",
-          "url": "https://www.skysports.com/football/news/11095/13622700/man-utd-director-of-football-mauricio-pochettino-willing-to-help-as-paul-mitchell-and-dougie-freedman-emerge-as-frontrunners",
-          "description": "Manchester United head coach Mauricio Pochettino says he is open to having an input in the club's search for a new director of football, insisting his role extends beyond coaching the first team.",
+          "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
+          "url": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
+          "description": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday night.",
           "author": "",
-          "publishedAt": "2026-12-11T14:00:00Z",
+          "publishedAt": "2026-12-11T22:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7430532.jpg?20261211142819"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-samuel-iling-junior_7430878.jpg?20261211215636"
+        },
+        {
+          "guid": "",
+          "title": "WSL latest: Spurs beat Charlton to remain five clear of Arsenal",
+          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-11T21:50:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-tottenham-hanson_7430873.jpg?20261211214807"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal rediscover clinical edge in post-Slegers Everton thrashing",
+          "url": "https://www.skysports.com/football/news/11095/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking",
+          "description": "Arsenal fired four past Everton in their first WSL game since head coach Renee Slegers was sacked.",
+          "author": "",
+          "publishedAt": "2026-12-11T21:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-arsenal-everton_7430824.jpg?20261211210510"
+        },
+        {
+          "guid": "",
+          "title": "Burnham met with Man City officials at 54 events",
+          "url": "https://www.skysports.com/football/news/11095/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+          "description": "Details of Andy Burnham's dealings with Manchester City while he served as mayor of Greater Manchester have been published in a long-awaited release.",
+          "author": "",
+          "publishedAt": "2026-12-11T18:50:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-andy-burnham-khaldoon-al-mubarak_7430669.png?20261211185946"
+        },
+        {
+          "guid": "",
+          "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA",
+          "url": "https://www.skysports.com/football/news/11095/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+          "description": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil.",
+          "author": "",
+          "publishedAt": "2026-12-11T18:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-womens-world-cup_7430927.jpg?20261211234204"
+        },
+        {
+          "guid": "",
+          "title": "Fernandez pays tribute to Maresca ahead of Chelsea reunion",
+          "url": "https://www.skysports.com/football/news/11095/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea",
+          "description": "Enzo Fernandez has paid tribute to Enzo Maresca as the Manchester City duo prepare to face their former club Chelsea on Saturday.",
+          "author": "",
+          "publishedAt": "2026-12-11T17:10:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-enzo-maresca-fernandez_7430597.jpg?20261211164539"
         },
         {
           "guid": "",
@@ -295,16 +325,6 @@
         },
         {
           "guid": "",
-          "title": "Fulham latest: King and Sessegnon out long-term after injuries at Everton",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-11T11:18:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
-        },
-        {
-          "guid": "",
           "title": "Liverpool latest: Iraola on Van Dijk fitness and 'huge' players missing vs Leeds",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -312,16 +332,6 @@
           "publishedAt": "2026-12-11T11:01:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "Aston Villa latest: Emery 'so thankful' after signing new deal",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-11T11:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
         },
         {
           "guid": "",
@@ -355,26 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Premier League predictor - play and see how the table could look!",
-          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-11T08:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
-        },
-        {
-          "guid": "",
-          "title": "Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield",
-          "url": "https://www.skysports.com/football/news/11095/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-          "description": "Curtis Jones' departure from Anfield last summer left Liverpool looking short of options in midfield - but Trey Nyoni's emergence this season has extinguished any such concerns, while also giving head coach Andoni Iraola a selection dilemma.",
-          "author": "",
-          "publishedAt": "2026-12-11T08:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
-        },
-        {
-          "guid": "",
           "title": "PL Predictions: How will your team fare this weekend?",
           "url": "https://www.skysports.com/football/news/11095/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
           "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
@@ -382,16 +372,6 @@
           "publishedAt": "2026-12-10T18:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-        },
-        {
-          "guid": "",
-          "title": "Why has Liverpool's uptick stalled under Iraola?",
-          "url": "https://www.skysports.com/football/news/11095/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
-          "description": "Liverpool were back. The final piece of the Florian Wirtz puzzle had finally been placed and a 4-0 home hammering of Man Utd offered hope that Andoni Iraola had created a side resembling his philosophies.",
-          "author": "",
-          "publishedAt": "2026-12-10T15:50:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-graphic-liverpool_7429655.jpg?20261210134537"
         },
         {
           "guid": "",
@@ -425,13 +405,13 @@
         },
         {
           "guid": "",
-          "title": "Coventry latest: Fiery Lampard reveals Man Utd delay dossier",
-          "url": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "Man City's attacking drop-off proving costly",
+          "url": "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+          "description": "Man City may be joint top scorers in the Premier League, but a lack of cutting edge has proved a problem, having won just two of their last 11 in all competitions.",
           "author": "",
-          "publishedAt": "2026-12-05T19:40:00Z",
+          "publishedAt": "2026-12-09T09:33:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7428269.jpg?20261208215522"
         }
       ]
     }
