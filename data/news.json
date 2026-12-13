@@ -4,13 +4,23 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-13T08:12:00Z",
+      "fetchedAt": "2026-12-13T10:12:44Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#0",
+          "title": "Have Hayes' once-intimidating USA lost their aura?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+          "description": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+          "author": "",
+          "publishedAt": "2026-12-13T08:42:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#0",
           "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
           "url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+          "description": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
           "author": "",
           "publishedAt": "2026-12-13T07:39:01Z",
           "publisher": "BBC Sport",
@@ -97,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o#4",
           "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
           "description": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
@@ -187,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4991/live/0cc63420-f662-11f1-9ab6-f7189ec9eaff.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#0",
           "title": "What does league meeting tell us about Hibs v Rangers final?",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
           "description": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
@@ -215,33 +225,13 @@
           "publishedAt": "2026-12-12T19:03:24Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#0",
-          "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-          "description": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-          "author": "",
-          "publishedAt": "2026-12-12T18:51:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa1/live/4bb514b0-f66e-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#0",
-          "title": "Chelsea ensure London remains royal blue",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-          "description": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-          "author": "",
-          "publishedAt": "2026-12-12T16:36:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-13T08:12:00Z",
+      "fetchedAt": "2026-12-13T10:12:44Z",
       "articles": [
         {
           "guid": "",
@@ -365,7 +355,7 @@
         },
         {
           "guid": "",
-          "title": "Newcastle hit three inside TEN minutes to claim victory over Ipswich",
+          "title": "Newcastle hit three inside 10 minutes to claim victory at Ipswich",
           "url": "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights",
           "description": "Highlights from the Premier League match between Ipswich and Newcastle.",
           "author": "",
