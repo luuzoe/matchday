@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-13T23:47:19Z",
+      "fetchedAt": "2026-12-14T01:56:22Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o#2",
+          "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+          "description": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
+          "author": "",
+          "publishedAt": "2026-12-13T23:42:53Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbc/live/0721cea0-f74b-11f1-8195-9b194497d3ab.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#0",
           "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
@@ -167,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d81c/live/7090d6e0-f72f-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo#7",
           "title": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
           "url": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
           "description": "Beata Olsson scores four goals in 16 remarkable first-half minutes as Liverpool blew Birmingham City away with a statement victory.",
@@ -221,7 +231,7 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-13T23:47:19Z",
+      "fetchedAt": "2026-12-14T01:56:22Z",
       "articles": [
         {
           "guid": "",
