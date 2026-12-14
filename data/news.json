@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-14T11:59:52Z",
+      "fetchedAt": "2026-12-14T16:51:03Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#0",
+          "title": "Rangers and Hibs face sanctions over use of flares",
+          "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
+          "description": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
+          "author": "",
+          "publishedAt": "2026-12-14T15:02:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d81/live/18c288e0-f7cb-11f1-9602-df1e2a6c7f07.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#0",
+          "title": "Rangers lose £14.7m despite profit on player sales",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
+          "description": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+          "author": "",
+          "publishedAt": "2026-12-14T13:55:11Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#0",
+          "title": "Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+          "url": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
+          "description": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.",
+          "author": "",
+          "publishedAt": "2026-12-14T13:07:47Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3916/live/da356cd0-f7bd-11f1-a4d2-a5c10aabeb26.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo#0",
+          "title": "How Man Utd defence has got worse - and a dilemma for January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-14T13:07:01Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e36/live/df8d0770-f7bc-11f1-a4d2-a5c10aabeb26.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#0",
+          "title": "Man City lawyer Pannick 'confident' as appeal begins",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+          "author": "",
+          "publishedAt": "2026-12-14T12:46:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cr78203gn69go#16",
           "title": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
@@ -27,16 +77,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c042/live/330495c0-f732-11f1-a177-cdd300155b36.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#0",
-          "title": "Man City appeal against financial breaches verdict under way",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-          "author": "",
-          "publishedAt": "2026-12-14T08:44:40Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#0",
           "title": "The English coaches set to battle the Lionesses in Brazil",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
@@ -45,16 +85,6 @@
           "publishedAt": "2026-12-14T08:00:26Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a2da/live/03dbdac0-f6f0-11f1-bab2-215405a6a43f.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c65y1m4n1m4eo#15",
-          "title": "Celtic target Dappa may go to English Championship - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c65y1m4n1m4eo?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers chairman has message for supporters as Celtic face missing out on teenage striker...",
-          "author": "",
-          "publishedAt": "2026-12-14T08:00:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f24/live/be2a9170-f793-11f1-8195-9b194497d3ab.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0pt2fqp#15",
@@ -95,16 +125,6 @@
           "publishedAt": "2026-12-13T23:42:53Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbc/live/0721cea0-f74b-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#0",
-          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-          "author": "",
-          "publishedAt": "2026-12-13T23:23:53Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33a7/live/bdb57300-f747-11f1-b2c3-0597e7915f29.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#0",
@@ -185,83 +205,103 @@
           "publishedAt": "2026-12-13T21:28:12Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go#4",
-          "title": "Brighton end winless run with victory against Everton",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-          "description": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-          "author": "",
-          "publishedAt": "2026-12-13T21:28:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo#4",
-          "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-          "description": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-          "author": "",
-          "publishedAt": "2026-12-13T21:27:54Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06c1/live/e7c776f0-f71c-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo#0",
-          "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-          "description": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-          "author": "",
-          "publishedAt": "2026-12-13T21:01:31Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o#2",
-          "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-          "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
-          "description": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
-          "author": "",
-          "publishedAt": "2026-12-13T21:00:24Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d95/live/11d5e180-f72b-11f1-9e95-1bf3157f852a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#0",
-          "title": "Bayern want Spurs winger Moore - Monday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
-          "description": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
-          "author": "",
-          "publishedAt": "2026-12-13T20:40:15Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/996f/live/0b35dba0-f71c-11f1-8195-9b194497d3ab.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-14T11:59:52Z",
+      "fetchedAt": "2026-12-14T16:51:03Z",
       "articles": [
         {
           "guid": "",
-          "title": "Man Utd latest: Survey shows fans increasingly against new stadium",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
+          "title": "Gary Neville: Man City players must be affected by guilty verdict",
+          "url": "https://www.skysports.com/football/news/11095/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad",
+          "description": "<em>Sky Sports'</em> Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club.",
           "author": "",
-          "publishedAt": "2026-12-14T11:50:00Z",
+          "publishedAt": "2026-12-14T15:05:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7432981.jpg?20261214125653"
         },
         {
           "guid": "",
-          "title": "Ref Watch: Incidents from Man City-Chelsea thriller analysed LIVE!",
+          "title": "'I’m always confident' - Lord Pannick KC leads Man City appeal",
+          "url": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-14T14:27:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/09/1920x1080/skysports-premier-league-trophy_7361300.jpg?20260925172954"
+        },
+        {
+          "guid": "",
+          "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
+          "url": "https://www.skysports.com/football/news/11095/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-14T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-carabao-cup-crystal-palace_7433027.jpg?20261214135710"
+        },
+        {
+          "guid": "",
+          "title": "Martin on Leicester's young stars",
+          "url": "https://www.skysports.com/football/news/11095/13622408/russell-martin-interview-the-two-years-that-aged-the-leicester-manager-and-the-young-stars-guiding-the-promotion-push",
+          "description": "\"I'm still a reasonably young coach, I think, at 40!\"",
+          "author": "",
+          "publishedAt": "2026-12-14T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-russell-martin-leicester_7328474.jpg?20260822174843"
+        },
+        {
+          "guid": "",
+          "title": "Rangers Cup Winners' Cup hero Willie Johnston dies aged 79",
+          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-14T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-hampden-rangers-willie_7433079.jpg?20261214144328"
+        },
+        {
+          "guid": "",
+          "title": "Is Rangers' Scottish League Cup triumph the start of a new era?",
+          "url": "https://www.skysports.com/football/news/11095/13623659/rangers-end-wait-for-silverware-is-league-cup-final-glory-just-the-beginning-of-a-new-era-for-derek-mcinnes-side",
+          "description": "Rangers ended their three-year wait for silverware as they extended their unbeaten run to 18 games, but can they turn their current dominance into something special?",
+          "author": "",
+          "publishedAt": "2026-12-14T13:29:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7432923.jpg?20261214120811"
+        },
+        {
+          "guid": "",
+          "title": "Ref Watch: Should Colwill's OG vs Man City have been disallowed?",
           "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-14T10:55:00Z",
+          "publishedAt": "2026-12-14T12:16:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-chelsea_7431485.jpg?20261212174240"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-levi-colwill-chelsea_7431636.jpg?20261212192415"
+        },
+        {
+          "guid": "",
+          "title": "Merson: Keeping Man Utd up isn't hard - I could do it for free!",
+          "url": "https://www.skysports.com/football/news/11095/13623707/keeping-man-utd-in-premier-league-isnt-as-hard-as-mauricio-pochettino-claims-says-paul-merson",
+          "description": "In his latest column, Sky Sports' Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guide them to safety.",
+          "author": "",
+          "publishedAt": "2026-12-14T12:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-merson-says_7432937.jpg?20261214121312"
+        },
+        {
+          "guid": "",
+          "title": "Earps always makes headlines - was this one justified?",
+          "url": "https://www.skysports.com/football/news/11095/13623699/mary-earps-looked-unimpressed-by-london-city-lionesses-display-in-humbling-defeat-to-chelsea-she-had-a-point",
+          "description": "<em>Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game.</em>",
+          "author": "",
+          "publishedAt": "2026-12-14T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mary-earps-london-city-lionesses_7432857.jpg?20261214111329"
         },
         {
           "guid": "",
@@ -291,17 +331,17 @@
           "author": "",
           "publishedAt": "2026-12-14T09:46:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7432805.jpg?20261214095703"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-harry-maguire_7433006.jpg?20261214133627"
         },
         {
           "guid": "",
-          "title": "Southampton's problem & Derby on the rise - Championship talking points",
+          "title": "McKirdy on his viral fame, Chelsea and retirement",
           "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-14T08:36:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-southampton-fc_7432359.jpg?20261213190142"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-harry-mckirdy-chelsea_7433084.jpg?20261214150015"
         },
         {
           "guid": "",
@@ -325,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
-          "url": "https://www.skysports.com/football/news/11095/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
-          "description": "<em>Sky Sports</em> football writers analyse all of Sunday's Premier League action as Arsenal lift the mood at the Emirates by beating Bournemouth and Manchester United sink deeper into the depths of relegation despair.",
-          "author": "",
-          "publishedAt": "2026-12-14T06:09:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-arsenal-bruno-guimaraes_7432476.jpg?20261213211308"
-        },
-        {
-          "guid": "",
           "title": "Man City appeal against guilty verdict to start today",
           "url": "https://www.skysports.com/football/news/11095/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules",
           "description": "Manchester City's appeal will start on Monday in central London.",
@@ -355,56 +385,6 @@
         },
         {
           "guid": "",
-          "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace",
-          "url": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587",
-          "description": "Manchester United hit yet another new low as bottom club Crystal Palace beat them 2-1 to leave both sides level on points at the foot of the Premier League table.",
-          "author": "",
-          "publishedAt": "2026-12-13T21:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-palace_7432417.jpg?20261213200955"
-        },
-        {
-          "guid": "",
-          "title": "Euro latest: Bayern beaten again as Real Madrid hit five",
-          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-13T19:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-real-madrid_7432538.jpg?20261213220915"
-        },
-        {
-          "guid": "",
-          "title": "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
-          "url": "https://www.skysports.com/watch/video/13623478/coventry-0-6-aston-villa-premier-league-highlights",
-          "description": "Highlights from the Premier League match between Coventry and Aston Villa.",
-          "author": "",
-          "publishedAt": "2026-12-13T18:48:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-coventry-villa_7432349.jpg?20261213184712"
-        },
-        {
-          "guid": "",
-          "title": "Will League Cup glory be 'significant moment' for Rangers?",
-          "url": "https://www.skysports.com/football/news/11095/13623465/rangers-manager-derek-mcinnes-hopes-scottish-league-cup-win-vs-hibs-can-be-significant-moment-for-club",
-          "description": "\"Hopefully in time it can be quite a significant moment.\"",
-          "author": "",
-          "publishedAt": "2026-12-13T18:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-derek-mcinness_7432333.jpg?20261213183009"
-        },
-        {
-          "guid": "",
-          "title": "Jackson scores hat-trick as Villa hit Coventry for six",
-          "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
-          "description": "Hat-trick hero Nicolas Jackson guided Aston Villa to a dominant 6-0 win at Coventry City to extend their unbeaten run to 11 games in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-13T18:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-aston-villa_7432220.jpg?20261213165050"
-        },
-        {
-          "guid": "",
           "title": "Odegaard double helps Arsenal to victory over Bournemouth",
           "url": "https://www.skysports.com/watch/video/13623393/arsenal-4-1-bournemouth-premier-league-highlights",
           "description": "Highlights from the Premier League match between Arsenal and Bournemouth.",
@@ -412,16 +392,6 @@
           "publishedAt": "2026-12-13T16:06:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-arsenal-bournemouth_7432138.jpg?20261213155442"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal thrash Bournemouth to go six points clear",
-          "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
-          "description": "Arsenal moved six points clear at the top of the Premier League as Martin Odegaard scored twice in a 4-1 win over Bournemouth.",
-          "author": "",
-          "publishedAt": "2026-12-13T16:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-football-arsenal_7432104.jpg?20261213152251"
         },
         {
           "guid": "",
