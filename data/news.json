@@ -4,8 +4,78 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-15T09:50:55Z",
+      "fetchedAt": "2026-12-15T13:04:43Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo#0",
+          "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+          "description": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+          "author": "",
+          "publishedAt": "2026-12-15T12:55:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#0",
+          "title": "Cushing leading candidate to become Arsenal head coach",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "description": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+          "author": "",
+          "publishedAt": "2026-12-15T12:29:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#0",
+          "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+          "description": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+          "author": "",
+          "publishedAt": "2026-12-15T12:08:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm3wgv8nnl03o#15",
+          "title": "Watch highlights of Pressley's final game in charge of Dundee",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm3wgv8nnl03o?at_medium=RSS&at_campaign=rss",
+          "description": "Watch highlights from Kilmarnock's 3-1 win over Dundee on Saturday, in what turned out to be Steven Pressley's final game in charge of the Dens Park club.",
+          "author": "",
+          "publishedAt": "2026-12-15T11:09:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d351/live/d29db910-f875-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o#2",
+          "title": "European football agrees deal to protect player welfare",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+          "description": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+          "author": "",
+          "publishedAt": "2026-12-15T10:46:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c66/live/a70798e0-f86e-11f1-9530-a1ac7bb3bb16.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#0",
+          "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+          "description": "Steven Pressley resigns as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\".",
+          "author": "",
+          "publishedAt": "2026-12-15T10:14:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9570/live/73f7b5d0-f872-11f1-aaf2-df08abe20933.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo#0",
+          "title": "Bradford expect 'world class' Man City opposition",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
+          "description": "Bradford City boss Michael Duff says regardless of who Manchester City name in their team for Tuesday's Carabao Cup quarter-final his side will face \"world class\" opposition.",
+          "author": "",
+          "publishedAt": "2026-12-15T09:43:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/728a/live/3ae4f410-f863-11f1-9530-a1ac7bb3bb16.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#12",
           "title": "Which Premier League players are close to yellow-card suspensions?",
@@ -27,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pt9vqp.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#2",
           "title": "The Irishman thriving in Norway after leaving Liverpool",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
           "description": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
@@ -35,16 +105,6 @@
           "publishedAt": "2026-12-15T07:51:12Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo#15",
-          "title": "Celtic-linked Chiakha could make January move - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic target Amin Chiakha could leave Rosenborg in January, while Odin Thiago Holm is returning to Parkhead after an underwhelming loan spell.",
-          "author": "",
-          "publishedAt": "2026-12-15T07:29:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/e04e62f0-f60c-11f1-8195-9b194497d3ab.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#0",
@@ -108,13 +168,13 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o#0",
-          "title": "Is unpredictable Premier League low on quality or harder than ever?",
+          "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
           "description": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
           "author": "",
           "publishedAt": "2026-12-14T23:10:23Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b58/live/b3116cd0-f803-11f1-8c8f-abeebef60fff.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef28/live/d898e6b0-f874-11f1-b1cd-f33974b307a7.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo#1",
@@ -145,64 +205,34 @@
           "publishedAt": "2026-12-14T22:32:57Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/82dafda0-f809-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#0",
-          "title": "'Brain team & the professor' - how Hull City are defying the odds",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
-          "description": "After Hull City beat Tottenham to move sixth, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-14T22:00:38Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ab6/live/388b3a10-f649-11f1-998e-cbcd9eefb829.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo#2",
-          "title": "Charity renews calls for temporary concussion subs",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-          "description": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
-          "author": "",
-          "publishedAt": "2026-12-14T18:33:28Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pt7dsp#2",
-          "title": "Champions League jeopardy - Women's Football Weekly podcast",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-          "description": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-          "author": "",
-          "publishedAt": "2026-12-14T18:09:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#3",
-          "title": "Rangers and Hibs face sanctions over use of flares",
-          "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
-          "description": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-          "author": "",
-          "publishedAt": "2026-12-14T15:02:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d81/live/18c288e0-f7cb-11f1-9602-df1e2a6c7f07.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#2",
-          "title": "Rangers lose £14.7m despite profit on player sales",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-          "author": "",
-          "publishedAt": "2026-12-14T13:55:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-15T09:50:55Z",
+      "fetchedAt": "2026-12-15T13:04:43Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
+          "url": "https://www.skysports.com/football/news/11095/13624032/steven-pressley-resigns-from-dundee-head-coach-role-after-kilmarnock-defeat-in-scottish-premiership",
+          "description": "Steven Pressley has stepped down as Dundee head coach, saying the club need \"a different voice, fresh energy and a new perspective\".",
+          "author": "",
+          "publishedAt": "2026-12-15T10:49:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-steven-pressley_7431631.jpg?20261212192318"
+        },
+        {
+          "guid": "",
+          "title": "Scot Prem latest: Rangers face SPFL sanction after pyro display at final",
+          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-15T10:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-pyro-hibs_7433656.jpg?20261215111046"
+        },
         {
           "guid": "",
           "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
@@ -215,7 +245,7 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Three in in January? The latest names linked with a move to Old Trafford",
+          "title": "Man Utd latest: The names linked with a move to Old Trafford",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -225,7 +255,7 @@
         },
         {
           "guid": "",
-          "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+          "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
           "url": "https://www.skysports.com/football/news/11095/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
           "description": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers.",
           "author": "",
@@ -315,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Gary Neville: Man City players must be affected by guilty verdict",
-          "url": "https://www.skysports.com/football/news/11095/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad",
-          "description": "<em>Sky Sports'</em> Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club.",
-          "author": "",
-          "publishedAt": "2026-12-14T15:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7432981.jpg?20261214125653"
-        },
-        {
-          "guid": "",
           "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
           "url": "https://www.skysports.com/football/news/11095/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
           "description": "",
@@ -372,16 +392,6 @@
           "publishedAt": "2026-12-14T11:45:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-john-stones-inter_7328637.jpg?20260822194445"
-        },
-        {
-          "guid": "",
-          "title": "Man City latest: Charges process not impacting players - Maresca",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-14T10:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
         },
         {
           "guid": "",
