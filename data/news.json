@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-16T22:48:02Z",
+      "fetchedAt": "2026-12-16T23:32:18Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o#0",
@@ -12,7 +12,7 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
           "author": "",
-          "publishedAt": "2026-12-16T20:49:20Z",
+          "publishedAt": "2026-12-16T23:24:15Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png"
         },
@@ -221,8 +221,28 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-16T22:48:02Z",
+      "fetchedAt": "2026-12-16T23:32:18Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Barca suffer Bayern defeat for first time since 2025 WCL final",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-16T23:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bayern-munich-women_7435079.jpg?20261216231804"
+        },
+        {
+          "guid": "",
+          "title": "Papers: Man Utd make Dortmund defender prime January target",
+          "url": "https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
+          "description": "The top stories and transfer rumours from Thursday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-16T23:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
         {
           "guid": "",
           "title": "Liverpool latest: 'Nyoni could be Reds' No 6 for next decade'",
@@ -235,16 +255,6 @@
         },
         {
           "guid": "",
-          "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
-          "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
-          "description": "Alessia Russo scored a hat-trick as Arsenal ended their Women's Champions League league phase campaign in style with a 6-1 win at Inter Milan.",
-          "author": "",
-          "publishedAt": "2026-12-16T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alessia-russo-arsenal-women_7435054.jpg?20261216223120"
-        },
-        {
-          "guid": "",
           "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
           "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
           "description": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
@@ -252,6 +262,16 @@
           "publishedAt": "2026-12-16T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851"
+        },
+        {
+          "guid": "",
+          "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+          "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+          "description": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
+          "author": "",
+          "publishedAt": "2026-12-16T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alessia-russo-arsenal-women_7435054.jpg?20261216223120"
         },
         {
           "guid": "",
@@ -325,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Arsenal Women agree deal to appoint Cushing",
-          "url": "https://www.skysports.com/football/news/11095/13624533/arsenal-women-agree-deal-to-appoint-nick-cushing-as-head-coach",
-          "description": "Arsenal Women have agreed a deal with Denver Summit to appoint Nick Cushing as their new head coach, <em>Sky Sports News</em> understands.",
-          "author": "",
-          "publishedAt": "2026-12-16T16:41:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555"
-        },
-        {
-          "guid": "",
           "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
           "url": "https://www.skysports.com/football/news/11095/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
           "description": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
@@ -402,16 +412,6 @@
           "publishedAt": "2026-12-16T10:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-arsenal-jurrien-timber_7434400.jpg?20261216100742"
-        },
-        {
-          "guid": "",
-          "title": "Chelsea and Man Utd monitor Quansah",
-          "url": "https://www.skysports.com/football/news/11095/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback",
-          "description": "Chelsea and Manchester United are among several clubs interested in bringing&#160;Jarell Quansah back to the Premier League.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-15T21:16:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/04/1920x1080/skysports-jarell-quansah-bundesliga_7226130.jpg?20260421121350"
         },
         {
           "guid": "",
