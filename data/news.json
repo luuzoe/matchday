@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-16T04:38:36Z",
+      "fetchedAt": "2026-12-16T06:29:46Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#0",
@@ -40,7 +40,7 @@
           "guid": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o#1",
           "title": "Swansea City stronger after Matos exit - Gorringe",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
-          "description": "Swansea City stronger after Matos departure says Gorringe",
+          "description": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
           "author": "",
           "publishedAt": "2026-12-15T21:57:54Z",
           "publisher": "BBC Sport",
@@ -241,8 +241,18 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-16T04:38:36Z",
+      "fetchedAt": "2026-12-16T06:29:46Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-15T22:57:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
         {
           "guid": "",
           "title": "Man City thrash 10-player Bradford to ease into semis",
@@ -305,7 +315,7 @@
         },
         {
           "guid": "",
-          "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
+          "title": "Carpenter ready for Chelsea's 'must-win' match in Champions League",
           "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
           "description": "",
           "author": "",
@@ -432,16 +442,6 @@
           "publishedAt": "2026-12-14T14:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-carabao-cup-crystal-palace_7433027.jpg?20261214135710"
-        },
-        {
-          "guid": "",
-          "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-14T10:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
         }
       ]
     }
