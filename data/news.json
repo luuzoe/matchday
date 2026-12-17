@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-17T09:20:43Z",
+      "fetchedAt": "2026-12-17T10:22:39Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#0",
+          "title": "Earps saves five penalties in London City shootout win",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+          "description": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup.",
+          "author": "",
+          "publishedAt": "2026-12-17T10:06:15Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o#2",
+          "title": "Man City put three past Austria Vienna but miss out on top four",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
+          "author": "",
+          "publishedAt": "2026-12-17T10:02:11Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6016/live/6661d0b0-f9fb-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#0",
+          "title": "Will Sheikh Mansour be forced to sell Man City?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+          "description": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
+          "author": "",
+          "publishedAt": "2026-12-17T09:55:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo#2",
+          "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+          "description": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
+          "author": "",
+          "publishedAt": "2026-12-17T09:49:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9be/live/1df14f50-f9fa-11f1-857b-116d6e26972c.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#0",
           "title": "The evolution of Arsenal - what is the next step for Arteta?",
@@ -137,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko#3",
           "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
           "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
           "description": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
@@ -155,54 +195,34 @@
           "publishedAt": "2026-12-16T17:52:08Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f354/live/0ddac640-f974-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#3",
-          "title": "Arsenal agree deal to appoint Cushing as manager",
-          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-          "author": "",
-          "publishedAt": "2026-12-16T17:22:44Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o#14",
-          "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
-          "description": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
-          "author": "",
-          "publishedAt": "2026-12-16T16:40:52Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e8/live/6f1c7ca0-f96f-11f1-b71d-2b58b566d9bd.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#0",
-          "title": "Fifa to revamp Peace Prize after Trump controversy",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-          "description": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-          "author": "",
-          "publishedAt": "2026-12-16T16:06:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#3",
-          "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-          "author": "",
-          "publishedAt": "2026-12-16T16:05:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-17T09:20:43Z",
+      "fetchedAt": "2026-12-17T10:22:40Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Wells: I hit rock bottom last season - now I'm as good as ever",
+          "url": "https://www.skysports.com/football/news/11095/13623798/nahki-wells-exclusive-lutons-36-year-old-striker-is-in-hot-form-and-just-one-away-from-200-goals-in-english-football",
+          "description": "By traditional footballing standards, Nahki Wells should be starting to wind down his career.",
+          "author": "",
+          "publishedAt": "2026-12-17T10:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-nahki-wells-luton_7434769.jpg?20261216161214"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: Which Gunners contracts still need to be sorted?",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-17T09:42:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
         {
           "guid": "",
           "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
@@ -255,16 +275,6 @@
         },
         {
           "guid": "",
-          "title": "Earps saves FIVE penalties after London City return",
-          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-16T23:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-london-city-mary-earps_7435084.jpg?20261216235228"
-        },
-        {
-          "guid": "",
           "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
           "url": "https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
           "description": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
@@ -302,26 +312,6 @@
           "publishedAt": "2026-12-16T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851"
-        },
-        {
-          "guid": "",
-          "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
-          "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
-          "description": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-          "author": "",
-          "publishedAt": "2026-12-16T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alessia-russo-arsenal-women_7435054.jpg?20261216223120"
-        },
-        {
-          "guid": "",
-          "title": "Man City drop into WCL play-offs despite Austria Wien victory",
-          "url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
-          "description": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-          "author": "",
-          "publishedAt": "2026-12-16T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058"
         },
         {
           "guid": "",
@@ -402,6 +392,16 @@
           "publishedAt": "2026-12-16T13:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910"
+        },
+        {
+          "guid": "",
+          "title": "Premier League predictor - play and see how the table could look!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-11T08:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
         }
       ]
     }
