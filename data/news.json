@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-17T15:57:25Z",
+      "fetchedAt": "2026-12-17T16:44:56Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#0",
+          "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+          "description": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+          "author": "",
+          "publishedAt": "2026-12-17T16:29:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#0",
           "title": "Edwards in Norwich frame as Canaries assess options",
@@ -37,8 +47,18 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d3/live/6129b5e0-fa05-11f1-9bd3-41cc38a77406.jpg"
         },
         {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0ptrhsn#1",
+          "title": "Euro Leagues",
+          "url": "https://www.bbc.co.uk/sounds/play/p0ptrhsn?at_medium=RSS&at_campaign=rss",
+          "description": "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
+          "author": "",
+          "publishedAt": "2026-12-17T12:56:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0p4zrww.jpg"
+        },
+        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#0",
-          "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+          "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
           "description": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
           "author": "",
@@ -77,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do#3",
           "title": "How to follow the Premier League on the BBC this weekend",
           "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
           "description": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
@@ -97,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94c7/live/7467f0c0-fa07-11f1-9bd3-41cc38a77406.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#1",
           "title": "Earps saves five penalties in London City shootout win",
           "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
           "description": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
@@ -175,23 +195,13 @@
           "publishedAt": "2026-12-17T07:59:07Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo#14",
-          "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
-          "description": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
-          "author": "",
-          "publishedAt": "2026-12-17T07:32:19Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13fe/live/b45f3a10-f9e6-11f1-83aa-1be806eb3ef7.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-17T15:57:25Z",
+      "fetchedAt": "2026-12-17T16:44:56Z",
       "articles": [
         {
           "guid": "",
