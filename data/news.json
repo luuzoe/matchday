@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-16T23:32:18Z",
+      "fetchedAt": "2026-12-17T02:58:11Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#0",
+          "title": "Why Arsenal & Man City enter play-offs without fear",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+          "author": "",
+          "publishedAt": "2026-12-17T00:20:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#0",
+          "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+          "description": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+          "author": "",
+          "publishedAt": "2026-12-16T23:56:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o#0",
           "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
@@ -37,7 +57,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#1",
           "title": "Watford owner Pozzo in talks to sell Championship club",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
           "description": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
@@ -177,52 +197,32 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f0d/live/ec5809f0-f93d-11f1-a1cb-233952900ca7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#3",
-          "title": "No win in nine - can O'Neil save big-spending Ipswich?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
-          "description": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+          "guid": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#5",
+          "title": "Everton to stage gigs at Hill Dickinson Stadium",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+          "description": "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
           "author": "",
-          "publishedAt": "2026-12-16T08:23:02Z",
+          "publishedAt": "2026-12-16T12:08:37Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/181f/live/18cc0a40-f885-11f1-9aef-8f395e25563d.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#5",
-          "title": "How Man Utd youngsters can help first-team situation",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
-          "author": "",
-          "publishedAt": "2026-12-16T07:52:48Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/982c/live/db123b90-f8aa-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o#14",
-          "title": "Rangers midfielder Neil set for two months out - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran.",
-          "author": "",
-          "publishedAt": "2026-12-16T07:45:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a7f/live/721d2e90-f924-11f1-a177-cdd300155b36.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#1",
-          "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-          "description": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-          "author": "",
-          "publishedAt": "2026-12-16T07:28:27Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecfd/live/fd4ce9a0-75d7-11f0-800c-75cc9c5c9883.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-16T23:32:18Z",
+      "fetchedAt": "2026-12-17T02:58:12Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Earps saves FIVE penalties after London City return",
+          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-16T23:42:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-london-city-mary-earps_7435084.jpg?20261216235228"
+        },
         {
           "guid": "",
           "title": "Barca suffer Bayern defeat for first time since 2025 WCL final",
@@ -232,6 +232,16 @@
           "publishedAt": "2026-12-16T23:15:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bayern-munich-women_7435079.jpg?20261216231804"
+        },
+        {
+          "guid": "",
+          "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+          "url": "https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+          "description": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
+          "author": "",
+          "publishedAt": "2026-12-16T23:11:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614"
         },
         {
           "guid": "",
@@ -245,7 +255,7 @@
         },
         {
           "guid": "",
-          "title": "Liverpool latest: 'Nyoni could be Reds' No 6 for next decade'",
+          "title": "Liverpool latest: Munoz can make difference up top, says Iraola",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -265,7 +275,7 @@
         },
         {
           "guid": "",
-          "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+          "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
           "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
           "description": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
           "author": "",
@@ -402,26 +412,6 @@
           "publishedAt": "2026-12-16T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
-        },
-        {
-          "guid": "",
-          "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
-          "url": "https://www.skysports.com/football/news/11095/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
-          "description": "Jurrien Timber has committed to a new Arsenal contract until 2031.",
-          "author": "",
-          "publishedAt": "2026-12-16T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-arsenal-jurrien-timber_7434400.jpg?20261216100742"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Nusa 'top of list' for Arsenal so will January move happen?",
-          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-15T08:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-antonio-nusa-nusa_7409043.jpg?20261117200316"
         }
       ]
     }
