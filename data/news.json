@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-17T20:18:39Z",
+      "fetchedAt": "2026-12-17T20:50:13Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#0",
@@ -221,8 +221,18 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-17T20:18:39Z",
+      "fetchedAt": "2026-12-17T20:50:13Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Ince charged with assaulting police officer and motoring offences",
+          "url": "https://www.skysports.com/football/news/11095/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
+          "description": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+          "author": "",
+          "publishedAt": "2026-12-17T20:08:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/23/03/1920x1080/skysports-paul-ince-reading_6074181.jpg?20230301134759"
+        },
         {
           "guid": "",
           "title": "Arsenal latest: I always wanted to remain with Gunners, says Timber",
@@ -245,23 +255,23 @@
         },
         {
           "guid": "",
-          "title": "Panathinaikos vs Brighton LIVE!",
+          "title": "Kostoulas steers Brighton in front at Panathinaikos LIVE!",
           "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-17T18:51:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-yasin-ayari-premier-league_7379819.jpg?20261018143634"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-brighton-hove_7436002.jpg?20261217201754"
         },
         {
           "guid": "",
-          "title": "Fleetwood vs Everton LIVE!",
+          "title": "Tarkowski gives Everton lead at Fleetwood LIVE!",
           "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-17T18:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-fleetwood-town-everton_7432933.jpg?20261214121238"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-james-tarkowski-everton_7436025.jpg?20261217203654"
         },
         {
           "guid": "",
@@ -352,16 +362,6 @@
           "publishedAt": "2026-12-17T07:40:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-alejandro-balde-barcelona_7394671.jpg?20261102101749"
-        },
-        {
-          "guid": "",
-          "title": "Everton latest: Carabao Cup is Toffees' best chance to end unwanted record",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T07:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
         },
         {
           "guid": "",
