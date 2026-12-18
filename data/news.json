@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-18T15:45:08Z",
+      "fetchedAt": "2026-12-18T16:30:23Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#0",
+          "title": "Football regulator opens investigation into Hull City",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+          "description": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+          "author": "",
+          "publishedAt": "2026-12-18T16:13:06Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o#0",
+          "title": "Eustace wants openness and honesty around Derby takeover",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss",
+          "description": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
+          "author": "",
+          "publishedAt": "2026-12-18T15:53:47Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c59b/live/15641c90-faf5-11f1-80c4-a99833a66197.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo#3",
+          "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss",
+          "description": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and Cliftonville.",
+          "author": "",
+          "publishedAt": "2026-12-18T15:27:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ef/live/e2033020-faf4-11f1-80c4-a99833a66197.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#1",
           "title": "Rays of hope in difficult times - what to look out for in the EFL",
@@ -87,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#0",
           "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
           "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
@@ -137,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb85/live/386d9900-fab4-11f1-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#3",
           "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
@@ -157,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#1",
           "title": "Vrancken's Hearts keep believing to secure landmark win",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
           "description": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
@@ -187,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#1",
           "title": "Man Utd target defender Simakan - Friday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
@@ -195,44 +225,24 @@
           "publishedAt": "2026-12-17T21:24:52Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#3",
-          "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-          "description": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-          "author": "",
-          "publishedAt": "2026-12-17T19:24:16Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#0",
-          "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-          "author": "",
-          "publishedAt": "2026-12-17T17:35:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#1",
-          "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-          "description": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-          "author": "",
-          "publishedAt": "2026-12-17T16:29:22Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-18T15:45:08Z",
+      "fetchedAt": "2026-12-18T16:30:23Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Hull latest: Football regulator investigating club",
+          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T16:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
+        },
         {
           "guid": "",
           "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
@@ -315,16 +325,6 @@
         },
         {
           "guid": "",
-          "title": "Man City latest: Haaland is tired, he deserved midweek rest - Maresca",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T10:10:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
-        },
-        {
-          "guid": "",
           "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
           "url": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
           "description": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
@@ -395,16 +395,6 @@
         },
         {
           "guid": "",
-          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-          "author": "",
-          "publishedAt": "2026-12-17T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
-        },
-        {
-          "guid": "",
           "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
           "url": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
           "description": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.&#160;",
@@ -412,6 +402,16 @@
           "publishedAt": "2026-12-17T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg?20261214123939"
+        },
+        {
+          "guid": "",
+          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+          "author": "",
+          "publishedAt": "2026-12-17T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
         },
         {
           "guid": "",
