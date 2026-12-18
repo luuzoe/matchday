@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-18T09:04:22Z",
+      "fetchedAt": "2026-12-18T10:42:51Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#0",
+          "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+          "description": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+          "author": "",
+          "publishedAt": "2026-12-18T10:22:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#14",
+          "title": "Why this is shaping up to be Premiership season like no other",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+          "author": "",
+          "publishedAt": "2026-12-18T10:04:51Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#0",
+          "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+          "description": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+          "author": "",
+          "publishedAt": "2026-12-18T09:15:33Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#3",
           "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
@@ -57,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb85/live/386d9900-fab4-11f1-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#1",
           "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
@@ -147,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#1",
           "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
           "description": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
@@ -157,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#0",
+          "guid": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#1",
           "title": "Ex-England star Ince charged with assaulting police officer",
           "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
           "description": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
@@ -187,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#3",
           "title": "England's World Cup group stage TV picks revealed",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
           "description": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
@@ -195,34 +225,34 @@
           "publishedAt": "2026-12-17T13:00:10Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#3",
-          "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-          "description": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-          "author": "",
-          "publishedAt": "2026-12-17T12:50:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o#5",
-          "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-          "description": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
-          "author": "",
-          "publishedAt": "2026-12-17T12:03:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd8/live/8baa5520-fa11-11f1-9bd3-41cc38a77406.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-18T09:04:23Z",
+      "fetchedAt": "2026-12-18T10:42:51Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man City latest: No talks yet on January transfer plans - Maresca",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T10:10:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
+        {
+          "guid": "",
+          "title": "Ipswich latest: Pope, Penders, Ramsdale on January shortlist",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T10:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
+        },
         {
           "guid": "",
           "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
@@ -232,6 +262,16 @@
           "publishedAt": "2026-12-18T09:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg?20261217103736"
+        },
+        {
+          "guid": "",
+          "title": "Who will top the Scottish Premiership for Christmas?",
+          "url": "https://www.skysports.com/football/news/11095/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
+          "description": "Will Rangers remain top of the Scottish Premiership, or will Hearts give Celtic a gift of taking all three points at Ibrox?",
+          "author": "",
+          "publishedAt": "2026-12-18T09:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7435310.jpg?20261217101928"
         },
         {
           "guid": "",
@@ -245,7 +285,7 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Who said it - Cantona or Kant-ona? Test your knowledge!",
+          "title": "Man Utd latest: Poch - I want to be involved in transfer decisions",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -325,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T21:11:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
           "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
           "url": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
           "description": "",
@@ -342,16 +372,6 @@
           "publishedAt": "2026-12-17T17:25:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354"
-        },
-        {
-          "guid": "",
-          "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-          "url": "https://www.skysports.com/football/news/11095/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
-          "description": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
-          "author": "",
-          "publishedAt": "2026-12-17T14:14:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-chelsea_7435657.jpg?20261217144623"
         },
         {
           "guid": "",
@@ -392,16 +412,6 @@
           "publishedAt": "2026-12-17T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
-        },
-        {
-          "guid": "",
-          "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
-          "url": "https://www.skysports.com/football/news/11095/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
-          "description": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
-          "author": "",
-          "publishedAt": "2026-12-16T13:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910"
         },
         {
           "guid": "",
