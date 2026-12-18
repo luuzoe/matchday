@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-17T23:45:32Z",
+      "fetchedAt": "2026-12-18T02:47:40Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#0",
@@ -211,8 +211,18 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-17T23:45:32Z",
+      "fetchedAt": "2026-12-18T02:47:40Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+          "url": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+          "description": "The top stories and transfer rumours from Friday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-17T23:52:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
         {
           "guid": "",
           "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
@@ -332,16 +342,6 @@
           "publishedAt": "2026-12-17T13:15:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-nick-cushing-denver-summit_7435511.jpg?20261217130206"
-        },
-        {
-          "guid": "",
-          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-          "author": "",
-          "publishedAt": "2026-12-17T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
         },
         {
           "guid": "",
