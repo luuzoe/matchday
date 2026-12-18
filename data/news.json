@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-18T20:45:22Z",
+      "fetchedAt": "2026-12-18T23:41:37Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#2",
+          "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+          "description": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+          "author": "",
+          "publishedAt": "2026-12-18T21:46:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#0",
+          "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+          "description": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+          "author": "",
+          "publishedAt": "2026-12-18T21:17:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo#1",
+          "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+          "description": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+          "author": "",
+          "publishedAt": "2026-12-18T20:53:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#0",
           "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
@@ -117,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ef/live/e2033020-faf4-11f1-80c4-a99833a66197.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#1",
           "title": "Rays of hope in difficult times - what to look out for in the EFL",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss",
           "description": "Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
@@ -167,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#5",
           "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
           "description": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
@@ -190,58 +220,68 @@
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#0",
           "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-          "description": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+          "description": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
           "author": "",
           "publishedAt": "2026-12-18T09:15:33Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#3",
-          "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
-          "author": "",
-          "publishedAt": "2026-12-18T08:15:28Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#1",
-          "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-          "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-          "author": "",
-          "publishedAt": "2026-12-18T08:13:49Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#1",
-          "title": "Brazil striker Endrick wants to leave Real Madrid",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-          "description": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-          "author": "",
-          "publishedAt": "2026-12-18T08:02:40Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-18T20:45:22Z",
+      "fetchedAt": "2026-12-18T23:41:37Z",
       "articles": [
         {
           "guid": "",
-          "title": "West Brom go close to a second vs Sheff Utd LIVE!",
-          "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
+          "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+          "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+          "description": "The top stories and transfer rumours from Saturday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-18T23:18:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
+        {
+          "guid": "",
+          "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-18T19:01:00Z",
+          "publishedAt": "2026-12-18T22:34:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-luis-diaz-bayern_7436991.jpg?20261218220418"
+        },
+        {
+          "guid": "",
+          "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T22:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+        },
+        {
+          "guid": "",
+          "title": "West Brom beat lacklustre Sheff Utd to go third",
+          "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+          "description": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
+          "author": "",
+          "publishedAt": "2026-12-18T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-whitwell-west-brom_7436887.png?20261218201814"
+        },
+        {
+          "guid": "",
+          "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T21:39:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/07/1920x1080/skysports-tom-cleverley-plymouth_7309277.jpg?20260729120547"
         },
         {
           "guid": "",
@@ -272,16 +312,6 @@
           "publishedAt": "2026-12-18T17:27:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/02/1920x1080/skysports-hull-chelsea_7164540.jpg?20260213222414"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal Women appoint Cushing",
-          "url": "https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-          "description": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
-          "author": "",
-          "publishedAt": "2026-12-18T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555"
         },
         {
           "guid": "",
@@ -335,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
-          "url": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-          "description": "Liverpool face Spurs, live on <em>Sky Sports</em> at Anfield on Saturday, in a meeting between two sides in transition.",
-          "author": "",
-          "publishedAt": "2026-12-18T11:47:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs_7436453.jpg?20261218112837"
-        },
-        {
-          "guid": "",
           "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
           "url": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
           "description": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
@@ -375,23 +395,13 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "title": "USA working on deal to appoint Martinez as Pochettino successor",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-18T08:00:00Z",
+          "publishedAt": "2026-12-17T18:58:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T22:58:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-antonio-nusa-nusa_7409043.jpg?20261117200316"
+          "imageUrl": "https://e2.365dm.com/26/02/1920x1080/skysports-martinex-roberto_7163076.jpg?20260212115427"
         },
         {
           "guid": "",
@@ -412,16 +422,6 @@
           "publishedAt": "2026-12-17T14:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-        },
-        {
-          "guid": "",
-          "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
-          "url": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
-          "description": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-17T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg?20261214123939"
         },
         {
           "guid": "",
