@@ -4,8 +4,78 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-18T04:26:05Z",
+      "fetchedAt": "2026-12-18T09:04:22Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#3",
+          "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+          "author": "",
+          "publishedAt": "2026-12-18T08:15:28Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#0",
+          "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+          "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+          "author": "",
+          "publishedAt": "2026-12-18T08:13:49Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#0",
+          "title": "Brazil striker Endrick wants to leave Real Madrid",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+          "description": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+          "author": "",
+          "publishedAt": "2026-12-18T08:02:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pty0jr#14",
+          "title": "Listen: Managerial drama, title dreams and Christmas villains",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pty0jr?at_medium=RSS&at_campaign=rss",
+          "description": "Dundee's manager hunt, Motherwell's struggles and do Hearts have title ambitions?",
+          "author": "",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pty0k2.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo#14",
+          "title": "Vignal eyes Dundee head coach job - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo?at_medium=RSS&at_campaign=rss",
+          "description": "Gregory Vignal wants to be Dundee head coach, while Neil Lennon would never rule out another Celtic return as Aalborg are linked with St Mirren's Eseosa Sule.",
+          "author": "",
+          "publishedAt": "2026-12-18T07:28:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb85/live/386d9900-fab4-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#0",
+          "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
+          "author": "",
+          "publishedAt": "2026-12-18T07:11:21Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a8/live/78c8d5e0-fa33-11f1-83aa-1be806eb3ef7.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-18T06:31:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#0",
           "title": "Vrancken's Hearts keep believing to secure landmark win",
@@ -17,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#1",
           "title": "Netflix wins US rights for 2030 & 2034 World Cups",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
           "description": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
@@ -37,16 +107,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o#14",
-          "title": "Former Spartans manager charged over alleged sexual offences",
-          "url": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o?at_medium=RSS&at_campaign=rss",
-          "description": "Dougie Samuel left his role at Edinburgh-based club Spartans in September following \"allegations of misconduct\".",
-          "author": "",
-          "publishedAt": "2026-12-17T21:29:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4ca/live/6dfb8a20-fa5d-11f1-8c10-11f265848f41.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#0",
           "title": "Man Utd target defender Simakan - Friday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
@@ -57,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#1",
           "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
           "description": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
@@ -77,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/m00361tt#3",
+          "guid": "https://www.bbc.co.uk/sounds/play/m00361tt#5",
           "title": "Football Daily",
           "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
           "description": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
@@ -117,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#5",
           "title": "Rangers' Neil out for two months after operation",
           "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
           "description": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
@@ -137,17 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0ptrhsn#3",
-          "title": "Euro Leagues",
-          "url": "https://www.bbc.co.uk/sounds/play/p0ptrhsn?at_medium=RSS&at_campaign=rss",
-          "description": "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
-          "author": "",
-          "publishedAt": "2026-12-17T12:56:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0p4zrww.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#3",
           "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
           "description": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
@@ -165,54 +215,54 @@
           "publishedAt": "2026-12-17T12:03:43Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd8/live/8baa5520-fa11-11f1-9bd3-41cc38a77406.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o#2",
-          "title": "Russo scores hat-trick as Arsenal thrash Inter",
-          "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-          "description": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-          "author": "",
-          "publishedAt": "2026-12-17T11:53:02Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#3",
-          "title": "Belgian FA considers legal action against Fifa over Balogun",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-          "description": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-          "author": "",
-          "publishedAt": "2026-12-17T11:05:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#1",
-          "title": "Earps saves five penalties in London City shootout win",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-          "description": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
-          "author": "",
-          "publishedAt": "2026-12-17T10:06:15Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o#2",
-          "title": "Man City put three past Austria Vienna but miss out on top four",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
-          "author": "",
-          "publishedAt": "2026-12-17T10:02:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6016/live/6661d0b0-f9fb-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-18T04:26:05Z",
+      "fetchedAt": "2026-12-18T09:04:23Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
+          "url": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
+          "description": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't, is to get a result away from home against the champions.",
+          "author": "",
+          "publishedAt": "2026-12-18T09:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg?20261217103736"
+        },
+        {
+          "guid": "",
+          "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+          "url": "https://www.skysports.com/football/news/11095/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
+          "description": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+          "author": "",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-eric-cantona-doc_7435320.jpg?20261217102309"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: Who said it - Cantona or Kant-ona? Test your knowledge!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: Why the Carabao Cup draw benefits the Gunners",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
         {
           "guid": "",
           "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
@@ -245,7 +295,7 @@
         },
         {
           "guid": "",
-          "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+          "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
           "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
           "description": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
           "author": "",
@@ -282,16 +332,6 @@
           "publishedAt": "2026-12-17T21:11:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal latest: I always wanted to remain with Gunners, says Timber",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T19:07:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
         },
         {
           "guid": "",
@@ -335,63 +375,23 @@
         },
         {
           "guid": "",
-          "title": "Who is Nick Cushing and why do Arsenal want him?",
-          "url": "https://www.skysports.com/football/news/11095/13624807/nick-cushing-to-arsenal-women-who-is-the-former-man-city-women-head-coach-and-why-do-the-gunners-want-him",
-          "description": "You will struggle to find a more respected coach in the English women's game than Nick Cushing. Now, he is set to return to the WSL as Arsenal's new head coach - and the Gunners have finally got the man they have targeted for more than two years.",
+          "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+          "url": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+          "description": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
           "author": "",
-          "publishedAt": "2026-12-17T13:15:00Z",
+          "publishedAt": "2026-12-17T13:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-nick-cushing-denver-summit_7435511.jpg?20261217130206"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg?20261216125554"
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
+          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
           "author": "",
-          "publishedAt": "2026-12-17T11:35:00Z",
+          "publishedAt": "2026-12-17T12:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Euro latest: Endrick reasserts desire to leave Real Madrid after cup win",
-          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T07:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-endrick-real-madrid_7436217.jpg?20261217232730"
-        },
-        {
-          "guid": "",
-          "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-16T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
-        },
-        {
-          "guid": "",
-          "title": "Palace latest: Man Utd discuss Mateta move - but Eagles set to stand firm",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-16T21:40:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
-        },
-        {
-          "guid": "",
-          "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-          "url": "https://www.skysports.com/football/news/11095/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
-          "description": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
-          "author": "",
-          "publishedAt": "2026-12-16T16:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg?20261205164856"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
         },
         {
           "guid": "",
@@ -412,6 +412,16 @@
           "publishedAt": "2026-12-16T11:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7434333.jpg?20261216084814"
+        },
+        {
+          "guid": "",
+          "title": "Premier League predictor - play and see how the table could look!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-11T08:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
         }
       ]
     }
