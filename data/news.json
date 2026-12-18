@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-18T10:42:51Z",
+      "fetchedAt": "2026-12-18T15:45:08Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#1",
+          "title": "Rays of hope in difficult times - what to look out for in the EFL",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss",
+          "description": "Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
+          "author": "",
+          "publishedAt": "2026-12-18T14:51:08Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd93/live/ad61cae0-fae8-11f1-b462-6bbda1ac84cb.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#0",
+          "title": "Arsenal to face PSG in Champions League play-off",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+          "author": "",
+          "publishedAt": "2026-12-18T12:57:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo#0",
+          "title": "Players will be happy to join Man City - Maresca",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+          "author": "",
+          "publishedAt": "2026-12-18T12:29:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o#1",
+          "title": "Swindon leave 'mediocre' training ground",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
+          "description": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
+          "author": "",
+          "publishedAt": "2026-12-18T12:21:48Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/76985e20-fa2f-11f1-89f2-4ff09550d950.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#0",
+          "title": "Man Utd boss Pochettino happy with Rashford talks",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+          "author": "",
+          "publishedAt": "2026-12-18T11:52:33Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#0",
           "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
@@ -17,8 +67,8 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#14",
-          "title": "Why this is shaping up to be Premiership season like no other",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#0",
+          "title": "Why the Scottish Premiership is Europe's most entertaining league",
           "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
           "author": "",
@@ -37,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o#1",
           "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
           "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
@@ -97,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a8/live/78c8d5e0-fa33-11f1-83aa-1be806eb3ef7.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#1",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -117,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#3",
           "title": "Netflix wins US rights for 2030 & 2034 World Cups",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
           "description": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
@@ -127,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#1",
           "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
           "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
           "description": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
@@ -147,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#3",
           "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
           "description": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
@@ -167,16 +217,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/m00361tt#5",
-          "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
-          "description": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
-          "author": "",
-          "publishedAt": "2026-12-17T16:37:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#1",
           "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
@@ -185,57 +225,97 @@
           "publishedAt": "2026-12-17T16:29:22Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#1",
-          "title": "Ex-England star Ince charged with assaulting police officer",
-          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-          "description": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-          "author": "",
-          "publishedAt": "2026-12-17T15:31:35Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#1",
-          "title": "Edwards in Norwich frame as Canaries assess options",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
-          "description": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-          "author": "",
-          "publishedAt": "2026-12-17T14:54:53Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#5",
-          "title": "Rangers' Neil out for two months after operation",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-          "author": "",
-          "publishedAt": "2026-12-17T14:20:42Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#3",
-          "title": "England's World Cup group stage TV picks revealed",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
-          "description": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-          "author": "",
-          "publishedAt": "2026-12-17T13:00:10Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-18T10:42:51Z",
+      "fetchedAt": "2026-12-18T15:45:08Z",
       "articles": [
         {
           "guid": "",
-          "title": "Man City latest: No talks yet on January transfer plans - Maresca",
+          "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+          "url": "https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+          "description": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+          "author": "",
+          "publishedAt": "2026-12-18T14:18:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-football-martin-odegaard_7432122.jpg?20261213153852"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T13:55:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T13:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+          "url": "https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+          "description": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the quarter-finals.",
+          "author": "",
+          "publishedAt": "2026-12-18T12:35:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+        },
+        {
+          "guid": "",
+          "title": "Palace latest: Mateta '100 per cent' stays for season, says Frank",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+        },
+        {
+          "guid": "",
+          "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+          "url": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+          "description": "Liverpool face Spurs, live on <em>Sky Sports</em> at Anfield on Saturday, in a meeting between two sides in transition.",
+          "author": "",
+          "publishedAt": "2026-12-18T11:47:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs_7436453.jpg?20261218112837"
+        },
+        {
+          "guid": "",
+          "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+          "url": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+          "description": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+          "author": "",
+          "publishedAt": "2026-12-18T11:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741"
+        },
+        {
+          "guid": "",
+          "title": "Maresca: Appeal process will not impact players wanting to join in January",
+          "url": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+          "description": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
+          "author": "",
+          "publishedAt": "2026-12-18T10:50:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-enzo-maresca-man-city_7436415.jpg?20261218105046"
+        },
+        {
+          "guid": "",
+          "title": "Man City latest: Haaland is tired, he deserved midweek rest - Maresca",
           "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -245,19 +325,9 @@
         },
         {
           "guid": "",
-          "title": "Ipswich latest: Pope, Penders, Ramsdale on January shortlist",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
-        },
-        {
-          "guid": "",
           "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
           "url": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
-          "description": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't, is to get a result away from home against the champions.",
+          "description": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
           "author": "",
           "publishedAt": "2026-12-18T09:00:00Z",
           "publisher": "Sky Sports",
@@ -265,13 +335,13 @@
         },
         {
           "guid": "",
-          "title": "Who will top the Scottish Premiership for Christmas?",
-          "url": "https://www.skysports.com/football/news/11095/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
-          "description": "Will Rangers remain top of the Scottish Premiership, or will Hearts give Celtic a gift of taking all three points at Ibrox?",
+          "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-18T09:00:00Z",
+          "publishedAt": "2026-12-18T08:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7435310.jpg?20261217101928"
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
         },
         {
           "guid": "",
@@ -285,36 +355,6 @@
         },
         {
           "guid": "",
-          "title": "Man Utd latest: Poch - I want to be involved in transfer decisions",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T08:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal latest: Why the Carabao Cup draw benefits the Gunners",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T08:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
-          "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-          "url": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-          "description": "The top stories and transfer rumours from Friday's newspapers...",
-          "author": "",
-          "publishedAt": "2026-12-17T23:52:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
           "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
@@ -322,46 +362,6 @@
           "publishedAt": "2026-12-17T22:58:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/11/1920x1080/skysports-antonio-nusa-nusa_7409043.jpg?20261117200316"
-        },
-        {
-          "guid": "",
-          "title": "Hearts win at Pafos to progress to Conference League play-offs",
-          "url": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
-          "description": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-          "author": "",
-          "publishedAt": "2026-12-17T22:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-heart_7436177.jpg?20261217223447"
-        },
-        {
-          "guid": "",
-          "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
-          "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-          "description": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-          "author": "",
-          "publishedAt": "2026-12-17T22:21:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
-        },
-        {
-          "guid": "",
-          "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-          "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-          "description": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
-          "author": "",
-          "publishedAt": "2026-12-17T21:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-thierno-barry-everton_7436069.jpg?20261217211405"
-        },
-        {
-          "guid": "",
-          "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
-          "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
-          "description": "Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
-          "author": "",
-          "publishedAt": "2026-12-17T21:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-brighton-fc_7436047.jpg?20261217205531"
         },
         {
           "guid": "",
@@ -385,16 +385,6 @@
         },
         {
           "guid": "",
-          "title": "Man Utd make contact with Al Nassr over defender Simakan",
-          "url": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
-          "description": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
-          "author": "",
-          "publishedAt": "2026-12-17T13:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-simakan-man-utd_7435565.jpg?20261217134359"
-        },
-        {
-          "guid": "",
           "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
           "url": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
           "description": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
@@ -415,13 +405,23 @@
         },
         {
           "guid": "",
-          "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
-          "url": "https://www.skysports.com/football/news/11095/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
-          "description": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+          "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
+          "url": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
+          "description": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.&#160;",
           "author": "",
-          "publishedAt": "2026-12-16T11:00:00Z",
+          "publishedAt": "2026-12-17T12:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7434333.jpg?20261216084814"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg?20261214123939"
+        },
+        {
+          "guid": "",
+          "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
+          "url": "https://www.skysports.com/football/news/11095/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
+          "description": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
+          "author": "",
+          "publishedAt": "2026-12-16T13:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910"
         },
         {
           "guid": "",
