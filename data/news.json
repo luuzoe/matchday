@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-19T08:36:57Z",
+      "fetchedAt": "2026-12-19T09:40:31Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go#14",
@@ -225,24 +225,24 @@
           "publishedAt": "2026-12-18T12:29:26Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o#5",
-          "title": "Swindon leave 'mediocre' training ground",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
-          "description": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
-          "author": "",
-          "publishedAt": "2026-12-18T12:21:48Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/76985e20-fa2f-11f1-89f2-4ff09550d950.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-19T08:36:57Z",
+      "fetchedAt": "2026-12-19T09:40:31Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-19T09:05:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+        },
         {
           "guid": "",
           "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
@@ -252,16 +252,6 @@
           "publishedAt": "2026-12-18T23:18:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
-          "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T22:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
         },
         {
           "guid": "",
@@ -375,6 +365,16 @@
         },
         {
           "guid": "",
+          "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
           "title": "USA working on deal to appoint Martinez as Pochettino successor",
           "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
           "description": "",
@@ -412,16 +412,6 @@
           "publishedAt": "2026-12-17T13:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg?20261216125554"
-        },
-        {
-          "guid": "",
-          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-          "author": "",
-          "publishedAt": "2026-12-17T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
         },
         {
           "guid": "",
