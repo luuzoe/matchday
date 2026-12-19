@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-19T18:51:22Z",
+      "fetchedAt": "2026-12-19T19:06:59Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o#14",
@@ -15,6 +15,16 @@
           "publishedAt": "2026-12-19T18:49:48Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#0",
+          "title": "Donnarumma slips up again to leave questions over Man City keeper",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+          "description": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+          "author": "",
+          "publishedAt": "2026-12-19T18:46:10Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo#2",
@@ -57,7 +67,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#1",
           "title": "Door 'even more closed' on Endrick exit - Mourinho",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
           "description": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
@@ -197,16 +207,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#5",
-          "title": "Vrancken's Hearts keep believing to secure landmark win",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-          "description": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-          "author": "",
-          "publishedAt": "2026-12-17T23:14:55Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#3",
           "title": "Sutton's predictions v Mr Blobby & The Wild Things",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
@@ -231,8 +231,18 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-19T18:51:22Z",
+      "fetchedAt": "2026-12-19T19:06:59Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Maresca admits he was 'shaking' after Donnarumma error vs Hull",
+          "url": "https://www.skysports.com/football/news/11095/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+          "description": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
+          "author": "",
+          "publishedAt": "2026-12-19T18:34:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-gianluigi-donnarumma_7437810.jpg?20261219184316"
+        },
         {
           "guid": "",
           "title": "'It's just SENSATIONAL!' - Gakpo capitalises on Fernandes error to give Liverpool lead",
@@ -337,7 +347,7 @@
           "guid": "",
           "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
           "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
-          "description": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side winless run stretched to five matches in all competitions.",
+          "description": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to five matches in all competitions.",
           "author": "",
           "publishedAt": "2026-12-19T17:00:00Z",
           "publisher": "Sky Sports",
@@ -351,7 +361,7 @@
           "author": "",
           "publishedAt": "2026-12-19T15:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437753.jpg?20261219181406"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-james-maddison-spurs_7437818.jpg?20261219185348"
         },
         {
           "guid": "",
@@ -412,16 +422,6 @@
           "publishedAt": "2026-12-18T09:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg?20261217103736"
-        },
-        {
-          "guid": "",
-          "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
-          "url": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T17:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354"
         },
         {
           "guid": "",
