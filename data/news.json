@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-19T03:45:35Z",
+      "fetchedAt": "2026-12-19T08:36:57Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go#14",
+          "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go?at_medium=RSS&at_campaign=rss",
+          "description": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
+          "author": "",
+          "publishedAt": "2026-12-19T08:12:45Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f9b/live/cd5c93c0-fb83-11f1-b462-6bbda1ac84cb.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#0",
+          "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+          "author": "",
+          "publishedAt": "2026-12-19T07:39:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do#0",
+          "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+          "description": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+          "author": "",
+          "publishedAt": "2026-12-19T07:34:41Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-19T06:30:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#0",
+          "title": "The people in football with a mission to save lives",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+          "description": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+          "author": "",
+          "publishedAt": "2026-12-19T06:18:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#2",
           "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
@@ -17,7 +67,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#1",
           "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
           "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
           "description": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
@@ -27,7 +77,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo#0",
           "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
           "description": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
@@ -77,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8d2/live/5df03b40-fb01-11f1-ab45-c5c33df3b5a5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#3",
           "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
@@ -87,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#0",
+          "guid": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#1",
           "title": "Why Arsenal spent £850k to make Cushing head coach",
           "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
@@ -97,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#1",
           "title": "Football regulator opens investigation into Hull City",
           "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
           "description": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
@@ -127,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o#5",
           "title": "Eustace wants openness and honesty around Derby takeover",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss",
           "description": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
@@ -185,53 +235,13 @@
           "publishedAt": "2026-12-18T12:21:48Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/76985e20-fa2f-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#0",
-          "title": "Man Utd boss Pochettino happy with Rashford talks",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-          "author": "",
-          "publishedAt": "2026-12-18T11:52:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#5",
-          "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-          "description": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-          "author": "",
-          "publishedAt": "2026-12-18T10:22:59Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#0",
-          "title": "Why the Scottish Premiership is Europe's most entertaining league",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-          "author": "",
-          "publishedAt": "2026-12-18T10:04:51Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#0",
-          "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-          "description": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-          "author": "",
-          "publishedAt": "2026-12-18T09:15:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-19T03:45:35Z",
+      "fetchedAt": "2026-12-19T08:36:57Z",
       "articles": [
         {
           "guid": "",
@@ -242,16 +252,6 @@
           "publishedAt": "2026-12-18T23:18:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
-          "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T22:34:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-luis-diaz-bayern_7436991.jpg?20261218220418"
         },
         {
           "guid": "",
@@ -295,36 +295,6 @@
         },
         {
           "guid": "",
-          "title": "'Our owner's favourite is Mbappe!' Andrews hits back at Hull's Carvalho talk",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-18T18:50:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049"
-        },
-        {
-          "guid": "",
-          "title": "Hull City under investigation by Independent Football Regulator",
-          "url": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-          "description": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
-          "author": "",
-          "publishedAt": "2026-12-18T17:27:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/02/1920x1080/skysports-hull-chelsea_7164540.jpg?20260213222414"
-        },
-        {
-          "guid": "",
-          "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
-          "url": "https://www.skysports.com/football/news/11095/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
-          "description": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in football.",
-          "author": "",
-          "publishedAt": "2026-12-18T16:35:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-football-south-asians-in-football_7434355.jpg?20261216092029"
-        },
-        {
-          "guid": "",
           "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
           "url": "https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
           "description": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
@@ -362,6 +332,16 @@
           "publishedAt": "2026-12-18T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+        },
+        {
+          "guid": "",
+          "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+          "url": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+          "description": "Liverpool face Spurs, live on <em>Sky Sports</em> at Anfield on Saturday, in a meeting between two sides in transition.",
+          "author": "",
+          "publishedAt": "2026-12-18T11:47:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs_7436453.jpg?20261218112837"
         },
         {
           "guid": "",
@@ -422,6 +402,36 @@
           "publishedAt": "2026-12-17T14:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+        },
+        {
+          "guid": "",
+          "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+          "url": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+          "description": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
+          "author": "",
+          "publishedAt": "2026-12-17T13:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg?20261216125554"
+        },
+        {
+          "guid": "",
+          "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+          "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+          "description": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+          "author": "",
+          "publishedAt": "2026-12-17T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
+        },
+        {
+          "guid": "",
+          "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+          "url": "https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+          "description": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+          "author": "",
+          "publishedAt": "2026-12-17T10:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-wsl-womens-super-league_7435193.jpg?20261217090417"
         },
         {
           "guid": "",
