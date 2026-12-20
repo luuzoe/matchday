@@ -4,27 +4,137 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-20T20:03:01Z",
+      "fetchedAt": "2026-12-20T23:21:34Z",
       "articles": [
-        {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m00361vh#15",
-          "title": "Watch Sportscene highlights of Sunday's Premiership action",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m00361vh?at_medium=RSS&at_campaign=rss",
-          "description": "Highlights of Aberdeen v Celtic and Rangers v Hearts, and a look back at Saturday's games.",
-          "author": "",
-          "publishedAt": "2026-12-20T20:14:29Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv8zrn.jpg"
-        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo#0",
           "title": "Ipswich sack manager O'Neil after just six months",
           "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
           "author": "",
-          "publishedAt": "2026-12-20T20:00:02Z",
+          "publishedAt": "2026-12-20T22:54:58Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo#0",
+          "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+          "description": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+          "author": "",
+          "publishedAt": "2026-12-20T22:48:41Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o#0",
+          "title": "State of play as European football enters winter break",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+          "description": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+          "author": "",
+          "publishedAt": "2026-12-20T22:18:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o#0",
+          "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+          "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+          "author": "",
+          "publishedAt": "2026-12-20T21:30:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po#0",
+          "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+          "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+          "author": "",
+          "publishedAt": "2026-12-20T21:04:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo#7",
+          "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:49:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70a1/live/36abe1b0-fcaa-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo#3",
+          "title": "'The team is alive' - Pochettino on Arsenal defeat",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:40:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo#1",
+          "title": "Forest withstand nervy finish to earn win over Everton",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+          "description": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:30:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/781c/live/e6dff350-fc91-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o#3",
+          "title": "Birmingham beat West Ham to end five-game losing run",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
+          "description": "Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:17:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bc1/live/bc9ab190-fc94-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo#7",
+          "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
+          "description": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:05:15Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35b4/live/8c469980-fca0-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do#0",
+          "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+          "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:03:21Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno#1",
+          "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+          "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:03:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d967/live/91664720-fc92-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po#1",
+          "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+          "description": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:02:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b58/live/10437a10-fcaf-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#0",
@@ -34,7 +144,7 @@
           "author": "",
           "publishedAt": "2026-12-20T19:13:16Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aae/live/3cccf690-fc98-11f1-8610-e764a7a3660d.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/450a/live/9aebd100-fcb2-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o#0",
@@ -44,7 +154,7 @@
           "author": "",
           "publishedAt": "2026-12-20T18:53:52Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f37/live/ff22b940-fcb2-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o#0",
@@ -97,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo#7",
           "title": "'Things are just not going our way' - Frank on Sunderland draw",
           "url": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss",
           "description": "Crystal Palace manager Thomas Frank admits conceding another late equaliser is \"tough to take\" but insists his side will \"stand up and face\" adversity after letting a two-goal lead slip in a 2-2 draw with relegation rivals Sunderland.",
@@ -115,127 +225,57 @@
           "publishedAt": "2026-12-20T17:58:24Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o#0",
-          "title": "Moyes questions desire as Everton's season continues to drift",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
-          "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-          "author": "",
-          "publishedAt": "2026-12-20T17:50:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o#3",
-          "title": "'Proud that we kept believing' - Le Bris on late Palace draw",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss",
-          "description": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser.",
-          "author": "",
-          "publishedAt": "2026-12-20T17:50:12Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0214/live/70ac61d0-fc98-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o#3",
-          "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
-          "description": "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
-          "author": "",
-          "publishedAt": "2026-12-20T17:38:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f78/live/37831ef0-fc96-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o#2",
-          "title": "'Disappointing and embarrassing' - what now for Bristol City?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-          "description": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-          "author": "",
-          "publishedAt": "2026-12-20T14:34:02Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o#6",
-          "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
-          "description": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
-          "author": "",
-          "publishedAt": "2026-12-20T12:29:35Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o#6",
-          "title": "Cleverley leaves Plymouth to take over at Rosenborg",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
-          "description": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
-          "author": "",
-          "publishedAt": "2026-12-20T11:02:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16a2/live/60fd8af0-fbb4-11f1-9e45-9b61e08bd868.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#4",
-          "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-          "description": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
-          "author": "",
-          "publishedAt": "2026-12-20T07:45:20Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo#15",
-          "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic will reportedly only sell Haissem Hassan if they recoup his transfer fee, while Ryan Gauld reveals his illness before captaining Vancouver Whitecaps to cup glory.",
-          "author": "",
-          "publishedAt": "2026-12-20T07:42:48Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ad2/live/97403b50-fc48-11f1-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#4",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-20T07:02:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#2",
-          "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-          "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-          "author": "",
-          "publishedAt": "2026-12-20T06:37:35Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno#7",
-          "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-20T00:01:47Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-20T20:03:02Z",
+      "fetchedAt": "2026-12-20T23:21:34Z",
       "articles": [
         {
           "guid": "",
-          "title": "Brighton thrash Ipswich to end O'Neil's tenure",
+          "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+          "url": "https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+          "description": "The top stories and transfer rumours from Monday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-20T22:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
+        {
+          "guid": "",
+          "title": "Euro latest: Bellingham scores Real Madrid's last goal of 2026 in win at Deportivo",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-20T22:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-jude-bellingham-vini_7438941.jpg?20261220220338"
+        },
+        {
+          "guid": "",
+          "title": "Rashford debate: EVERY word of Keane and Richards' heated exchange",
+          "url": "https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
+          "description": "Roy Keane and Micah Richards had a heated debate about Marcus Rashford following the Manchester United player&#8217;s performance in their 3-2 defeat to Arsenal on Sunday.",
+          "author": "",
+          "publishedAt": "2026-12-20T20:10:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-arsenal_7438857.jpg?20261220202753"
+        },
+        {
+          "guid": "",
+          "title": "Ipswich latest: Three candidates in running for manager's job",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-20T20:09:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
+        },
+        {
+          "guid": "",
+          "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
           "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
           "description": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
           "author": "",
@@ -245,13 +285,13 @@
         },
         {
           "guid": "",
-          "title": "Ipswich sack manager O'Neil",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
+          "url": "https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+          "description": "Mauricio Pochettino has said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
           "author": "",
-          "publishedAt": "2026-12-20T19:47:00Z",
+          "publishedAt": "2026-12-20T19:49:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7438717.jpg?20261220183649"
         },
         {
           "guid": "",
@@ -335,26 +375,6 @@
         },
         {
           "guid": "",
-          "title": "Brighton latest: Hurzeler praises 'great' Gomez in Ipswich win",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-20T17:33:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
-        },
-        {
-          "guid": "",
-          "title": "Rangers beat Hearts to return top of tree for Christmas",
-          "url": "https://www.skysports.com/football/rangers-vs-hearts/report/558445",
-          "description": "Rampant Rangers made another statement of intent as they hammered Hearts to remain top of the Scottish Premiership for Christmas.",
-          "author": "",
-          "publishedAt": "2026-12-20T16:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-rangers-minsu_7438498.jpg?20261220160634"
-        },
-        {
-          "guid": "",
           "title": "Forest survive nervy finish to secure win against Everton",
           "url": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
@@ -405,33 +425,13 @@
         },
         {
           "guid": "",
-          "title": "WSL: Man City thrash Everton as Russo nets in Arsenal win",
-          "url": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
-          "description": "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
+          "title": "Ipswich sack manager O'Neil",
+          "url": "https://www.skysports.com/football/news/11095/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
+          "description": "Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday&#8217;s 4-0 loss to Brighton.",
           "author": "",
-          "publishedAt": "2026-12-20T14:15:00Z",
+          "publishedAt": "2026-12-12T17:23:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-beth-mead-man-city_7438225.jpg?20261220132821"
-        },
-        {
-          "guid": "",
-          "title": "Duran stars as Celtic cruise to win at Aberdeen",
-          "url": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
-          "description": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
-          "author": "",
-          "publishedAt": "2026-12-20T13:50:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829"
-        },
-        {
-          "guid": "",
-          "title": "Gakpo double sees Liverpool jump to third in PL table",
-          "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-          "description": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-          "author": "",
-          "publishedAt": "2026-12-19T19:39:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/sky-sports-premier-league-liverpool_7437867.jpg?20261219194131"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-gary-o-neil-ipswich_7431312.jpg?20261212154257"
         }
       ]
     }
