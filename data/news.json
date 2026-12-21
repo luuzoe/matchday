@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-20T23:21:34Z",
+      "fetchedAt": "2026-12-21T02:23:09Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo#3",
+          "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+          "author": "",
+          "publishedAt": "2026-12-21T00:00:44Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do#3",
+          "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+          "author": "",
+          "publishedAt": "2026-12-20T23:17:20Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo#0",
           "title": "Ipswich sack manager O'Neil after just six months",
@@ -67,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70a1/live/36abe1b0-fcaa-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo#7",
           "title": "'The team is alive' - Pochettino on Arsenal defeat",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas.",
@@ -87,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/781c/live/e6dff350-fc91-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o#7",
           "title": "Birmingham beat West Ham to end five-game losing run",
           "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
           "description": "Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League.",
@@ -205,33 +225,13 @@
           "publishedAt": "2026-12-20T18:05:58Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo#7",
-          "title": "'Things are just not going our way' - Frank on Sunderland draw",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss",
-          "description": "Crystal Palace manager Thomas Frank admits conceding another late equaliser is \"tough to take\" but insists his side will \"stand up and face\" adversity after letting a two-goal lead slip in a 2-2 draw with relegation rivals Sunderland.",
-          "author": "",
-          "publishedAt": "2026-12-20T18:00:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e96/live/8d20b490-fc9a-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o#3",
-          "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Women's Super League match before the winter break.",
-          "author": "",
-          "publishedAt": "2026-12-20T17:58:24Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-20T23:21:34Z",
+      "fetchedAt": "2026-12-21T02:23:09Z",
       "articles": [
         {
           "guid": "",
@@ -275,7 +275,7 @@
         },
         {
           "guid": "",
-          "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
+          "title": "Brighton thrash Ipswich to end O'Neil's tenure",
           "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
           "description": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
           "author": "",
