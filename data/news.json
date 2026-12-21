@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-21T02:23:09Z",
+      "fetchedAt": "2026-12-21T09:18:20Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pv9prx#15",
+          "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pv9prx?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic ease past Aberdeen, Rangers rip through Hearts, and what happened to Hibs?",
+          "author": "",
+          "publishedAt": "2026-12-21T08:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9psh.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo#15",
+          "title": "O'Neill plays down McGregor injury fears - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes.",
+          "author": "",
+          "publishedAt": "2026-12-21T07:51:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b61f/live/2b037990-fd13-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-21T07:18:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#0",
+          "title": "'I felt I was representing all girls' - life as a female Premier League official",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+          "description": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+          "author": "",
+          "publishedAt": "2026-12-21T06:49:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo#3",
           "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
@@ -45,6 +85,16 @@
           "publishedAt": "2026-12-20T22:48:41Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go#3",
+          "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+          "author": "",
+          "publishedAt": "2026-12-20T22:21:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o#0",
@@ -157,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b58/live/10437a10-fcaf-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#2",
           "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
           "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
@@ -185,54 +235,44 @@
           "publishedAt": "2026-12-20T18:43:07Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed08/live/4e0d0160-fca3-11f1-b58d-1b7a227a3a13.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o#0",
-          "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
-          "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-          "author": "",
-          "publishedAt": "2026-12-20T18:28:51Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o#2",
-          "title": "Spurs make WSL strides as Man Utd seek forward power",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
-          "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-          "author": "",
-          "publishedAt": "2026-12-20T18:12:52Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo#0",
-          "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
-          "author": "",
-          "publishedAt": "2026-12-20T18:08:06Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do#3",
-          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.",
-          "author": "",
-          "publishedAt": "2026-12-20T18:05:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-21T02:23:09Z",
+      "fetchedAt": "2026-12-21T09:18:20Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Ref Watch LIVE! Send in your questions for Dermot",
+          "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-21T08:25:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/23/09/1920x1080/skysports-ref-watch-ssn-sky-sports-news_6276512.jpg?20230906161154"
+        },
+        {
+          "guid": "",
+          "title": "Merson: The next six games will decide Chelsea's season",
+          "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
+          "description": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention.",
+          "author": "",
+          "publishedAt": "2026-12-21T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-merse-says-chelsea_7433152.jpg?20261214163443"
+        },
+        {
+          "guid": "",
+          "title": "Transfer Centre LIVE! Gary Neville on why Man Utd need 'three defenders'",
+          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-21T06:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-harry-maguire-manchester-united_7438713.jpg?20261220182809"
+        },
         {
           "guid": "",
           "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
@@ -287,7 +327,7 @@
           "guid": "",
           "title": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
           "url": "https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
-          "description": "Mauricio Pochettino has said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
+          "description": "Mauricio Pochettino said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
           "author": "",
           "publishedAt": "2026-12-20T19:49:00Z",
           "publisher": "Sky Sports",
@@ -365,26 +405,6 @@
         },
         {
           "guid": "",
-          "title": "Sutton: Rangers the team to beat in title race",
-          "url": "https://www.skysports.com/football/news/11095/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton",
-          "description": "\"Today was as strong a performance as I've seen from them but we're not even halfway through the season.\"",
-          "author": "",
-          "publishedAt": "2026-12-20T18:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-ryan-naderi_7438672.jpg?20261220175720"
-        },
-        {
-          "guid": "",
-          "title": "Forest survive nervy finish to secure win against Everton",
-          "url": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
-          "description": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-20T16:19:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-nottingham-forest_7438527.jpg?20261220162520"
-        },
-        {
-          "guid": "",
           "title": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace",
           "url": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
@@ -395,7 +415,7 @@
         },
         {
           "guid": "",
-          "title": "Gomez double helps Brighton rout Ipswich to ramp up O'Neil pressure",
+          "title": "Gomez double helps Brighton rout Ipswich to end O'Neil reign",
           "url": "https://www.skysports.com/watch/video/13626162/brighton-4-0-ipswich-town-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Ipswich Town.",
           "author": "",
@@ -412,16 +432,6 @@
           "publishedAt": "2026-12-20T16:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-kevin-danso-sunderland_7438483.jpg?20261220160218"
-        },
-        {
-          "guid": "",
-          "title": "Forest win to leapfrog Everton despite late scares",
-          "url": "https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602",
-          "description": "Nottingham Forest moved above their opponents in the Premier League table with a 2-1 win over Everton at The City Ground.",
-          "author": "",
-          "publishedAt": "2026-12-20T16:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-liam-delap-nottingham-forest_7438416.jpg?20261220153657"
         },
         {
           "guid": "",
