@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-21T09:18:20Z",
+      "fetchedAt": "2026-12-21T09:41:26Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo#0",
+          "title": "Pocognoli - from humble beginnings to Scotland job",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+          "description": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
+          "author": "",
+          "publishedAt": "2026-12-21T09:20:06Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0pv9prx#15",
           "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
@@ -97,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o#2",
           "title": "State of play as European football enters winter break",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
           "description": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
@@ -225,24 +235,24 @@
           "publishedAt": "2026-12-20T18:53:52Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f37/live/ff22b940-fcb2-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o#0",
-          "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-          "author": "",
-          "publishedAt": "2026-12-20T18:43:07Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed08/live/4e0d0160-fca3-11f1-b58d-1b7a227a3a13.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-21T09:18:20Z",
+      "fetchedAt": "2026-12-21T09:41:26Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Everton latest: Moyes tells Barry to 'stop falling down' and hints at striker signing",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-21T09:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+        },
         {
           "guid": "",
           "title": "Ref Watch LIVE! Send in your questions for Dermot",
@@ -312,16 +322,6 @@
           "publishedAt": "2026-12-20T20:09:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921"
-        },
-        {
-          "guid": "",
-          "title": "Brighton thrash Ipswich to end O'Neil's tenure",
-          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
-          "description": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
-          "author": "",
-          "publishedAt": "2026-12-20T19:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-diego-gomez-brighton_7438324.jpg?20261220144447"
         },
         {
           "guid": "",
