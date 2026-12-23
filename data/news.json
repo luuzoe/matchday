@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-23T14:28:00Z",
+      "fetchedAt": "2026-12-23T15:14:12Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
+          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:07:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#0",
           "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
@@ -15,16 +25,6 @@
           "publishedAt": "2026-12-23T13:37:35Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
-          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
-          "author": "",
-          "publishedAt": "2026-12-23T13:33:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#0",
@@ -221,8 +221,28 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-23T14:28:01Z",
+      "fetchedAt": "2026-12-23T15:14:12Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Brighton latest: Dunk signs one-year contract extension",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T15:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
+        },
+        {
+          "guid": "",
+          "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T14:55:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+        },
         {
           "guid": "",
           "title": "Chelsea latest: James and Hato expected  to return 'after festive period'",
@@ -255,23 +275,13 @@
         },
         {
           "guid": "",
-          "title": "Arsenal latest: Hincapie signs new five-year contract",
+          "title": "Arsenal latest: Could Saka return this weekend?",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-23T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
-          "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
         },
         {
           "guid": "",
@@ -352,16 +362,6 @@
           "publishedAt": "2026-12-22T17:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-        },
-        {
-          "guid": "",
-          "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-22T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
         },
         {
           "guid": "",
