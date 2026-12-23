@@ -4,10 +4,30 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-23T06:52:50Z",
+      "fetchedAt": "2026-12-23T07:34:52Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-23T07:07:41Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#0",
+          "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+          "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+          "author": "",
+          "publishedAt": "2026-12-23T06:57:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#1",
           "title": "Ruiz leaves Brighton after only four months",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
           "description": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
@@ -77,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#0",
+          "guid": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#1",
           "title": "Bellingham takes nan as he is honoured by hometown",
           "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
           "description": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
@@ -127,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5",
           "title": "Blackburn post loss of £15.8m despite player sales",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
           "description": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
@@ -185,33 +205,13 @@
           "publishedAt": "2026-12-22T10:39:11Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#1",
-          "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-          "description": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
-          "author": "",
-          "publishedAt": "2026-12-22T10:12:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo#11",
-          "title": "Which Premier League players are close to yellow-card suspensions?",
-          "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-          "description": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-22T09:54:29Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77b/live/2efff980-fded-11f1-83aa-1be806eb3ef7.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-23T06:52:50Z",
+      "fetchedAt": "2026-12-23T07:34:52Z",
       "articles": [
         {
           "guid": "",
