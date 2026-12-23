@@ -4,10 +4,110 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-23T07:34:52Z",
+      "fetchedAt": "2026-12-23T14:28:00Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#0",
+          "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
+          "description": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+          "author": "",
+          "publishedAt": "2026-12-23T13:37:35Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
+          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+          "author": "",
+          "publishedAt": "2026-12-23T13:33:43Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#0",
+          "title": "Maresca happy with Donnarumma despite mistakes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+          "author": "",
+          "publishedAt": "2026-12-23T13:06:21Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#0",
+          "title": "Bolton defender Taylor charged with rape",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+          "description": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
+          "author": "",
+          "publishedAt": "2026-12-23T12:40:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o#0",
+          "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+          "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
+          "description": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+          "author": "",
+          "publishedAt": "2026-12-23T11:26:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#0",
+          "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+          "description": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+          "author": "",
+          "publishedAt": "2026-12-23T11:14:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
+          "title": "Palmer's mansion burgled as Chelsea played Villa",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+          "description": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+          "author": "",
+          "publishedAt": "2026-12-23T10:14:32Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o#14",
+          "title": "Celtic's Trusty attracting MLS interest - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+          "author": "",
+          "publishedAt": "2026-12-23T09:08:01Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a1b/live/2ccbf7e0-feb0-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pvrvgl#14",
+          "title": "Why a manager isn't just for Christmas",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pvrvgl?at_medium=RSS&at_campaign=rss",
+          "description": "Hired, Fired and Under Pressure: management in the Scottish Premiership.",
+          "author": "",
+          "publishedAt": "2026-12-23T08:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvrvm3.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo#0",
+          "title": "The lost art of nicknames, and why Brazilians are dropping them",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
+          "description": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+          "author": "",
+          "publishedAt": "2026-12-23T07:20:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#1",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -27,7 +127,17 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#1",
+          "guid": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#10",
+          "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+          "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+          "author": "",
+          "publishedAt": "2026-12-23T00:52:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#3",
           "title": "Ruiz leaves Brighton after only four months",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
           "description": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
@@ -37,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo#1",
           "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
           "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
@@ -47,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o#1",
           "title": "Sunderland want Amad return - Wednesday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
           "description": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
@@ -67,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#1",
           "title": "Man Utd consider move for England striker Toney",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
           "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
@@ -87,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
+          "guid": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#1",
           "title": "Six members of Maradona's medical team guilty of contributing to his death",
           "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
           "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
@@ -97,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#1",
+          "guid": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#3",
           "title": "Bellingham takes nan as he is honoured by hometown",
           "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
           "description": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
@@ -105,123 +215,113 @@
           "publishedAt": "2026-12-22T17:29:46Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0",
-          "title": "Court upholds Rubiales conviction over World Cup kiss",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-          "description": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-          "author": "",
-          "publishedAt": "2026-12-22T16:41:08Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo#1",
-          "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
-          "description": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-          "author": "",
-          "publishedAt": "2026-12-22T16:23:49Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo#1",
-          "title": "Rangers hit with ticket sanctions over fans' pyro use",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-          "description": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-          "author": "",
-          "publishedAt": "2026-12-22T15:42:35Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo#0",
-          "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-          "description": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-          "author": "",
-          "publishedAt": "2026-12-22T15:33:06Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo#5",
-          "title": "Blackburn post loss of £15.8m despite player sales",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
-          "description": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
-          "author": "",
-          "publishedAt": "2026-12-22T15:06:09Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6ef/live/a42261f0-fe0e-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#3",
-          "title": "Scotland forward Davidson to join Tottenham",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-          "description": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-          "author": "",
-          "publishedAt": "2026-12-22T14:43:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d1e/live/8de36600-fe13-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o#1",
-          "title": "Richarlison agrees to join Trabzonspor from Tottenham",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-          "description": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-          "author": "",
-          "publishedAt": "2026-12-22T13:27:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o#3",
-          "title": "Legia Warsaw fans sentenced over Villa clashes",
-          "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
-          "description": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
-          "author": "",
-          "publishedAt": "2026-12-22T12:59:55Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e09/live/74e06e40-fdfb-11f1-9c21-952c94c219bc.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo#5",
-          "title": "Imps lost £1.9m in League One title-winning season",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
-          "description": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
-          "author": "",
-          "publishedAt": "2026-12-22T11:21:29Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58dc/live/e93f5d40-fde8-11f1-aeca-836e7cd560a6.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#0",
-          "title": "Man City appeal hearing concludes - this is what happens now",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-          "description": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-          "author": "",
-          "publishedAt": "2026-12-22T10:39:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-23T07:34:52Z",
+      "fetchedAt": "2026-12-23T14:28:01Z",
       "articles": [
         {
           "guid": "",
-          "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-          "url": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-          "description": "The top stories and transfer rumours from Wednesday's newspapers...",
+          "title": "Chelsea latest: James and Hato expected  to return 'after festive period'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-22T22:51:00Z",
+          "publishedAt": "2026-12-23T14:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+        },
+        {
+          "guid": "",
+          "title": "Sunderland latest: Brobbey suffers 'significant' injury, says Le Bris",
+          "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T13:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
+        },
+        {
+          "guid": "",
+          "title": "EFL latest: Boss says Carey to remain interim Bristol City manager",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T12:01:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bristol-city-louis_7440495.jpg?20261223121111"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: Hincapie signs new five-year contract",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
+        },
+        {
+          "guid": "",
+          "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+          "url": "https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+          "description": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+          "author": "",
+          "publishedAt": "2026-12-23T10:44:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-nico-o-reilly-man-city_7440460.jpg?20261223115508"
+        },
+        {
+          "guid": "",
+          "title": "Man City latest: Maresca defends Donnarumma again after error against Hull",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T10:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T10:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Crystal Palace latest: No Mateta in training ahead of Arsenal game",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T09:55:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+        },
+        {
+          "guid": "",
+          "title": "Hull latest: Coyle ruled out of Liverpool game",
+          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-23T09:25:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
         },
         {
           "guid": "",
@@ -241,7 +341,17 @@
           "author": "",
           "publishedAt": "2026-12-22T18:33:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-barry-england_7440076.jpg?20261222183321"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-ipswich-barry-club_7440484.jpg?20261223115015"
+        },
+        {
+          "guid": "",
+          "title": "Spurs latest: De Zerbi - We have been unlucky with penalties",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-22T17:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
         },
         {
           "guid": "",
@@ -255,36 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Spurs latest: De Zerbi - I'd rather lose than be dishonest in pursuit of penalties",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-22T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-        },
-        {
-          "guid": "",
-          "title": "Club legend Kerr to rejoin Chelsea Women",
-          "url": "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-          "description": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
-          "author": "",
-          "publishedAt": "2026-12-22T16:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/24/06/1920x1080/sam-kerr-new-deal-kerr-chelsea_6580462.jpg?20240613113228"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-          "url": "https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-          "description": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
-          "author": "",
-          "publishedAt": "2026-12-22T16:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-badges_7380864.jpg?20261019161220"
-        },
-        {
-          "guid": "",
           "title": "Man Utd consider Toney move as January striker search intensifies",
           "url": "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
           "description": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
@@ -292,26 +372,6 @@
           "publishedAt": "2026-12-22T16:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ivan-toney-al-ahli_7439993.jpg?20261222155134"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Poch targetting early January deals",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-22T16:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal bottom of the class? WSL mid-season grades",
-          "url": "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
-          "description": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble?",
-          "author": "",
-          "publishedAt": "2026-12-22T15:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-wsl-womens-super-league_7439837.jpg?20261222110353"
         },
         {
           "guid": "",
@@ -325,93 +385,43 @@
         },
         {
           "guid": "",
-          "title": "Why Manzambi is such a fun addition to the Premier League",
-          "url": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
-          "description": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double <a href='https://www.skysports.com/football/chelsea-vs-aston-villa/6135949337861911232' target='_blank'>Aston Villa's lead at Chelsea</a>.",
-          "author": "",
-          "publishedAt": "2026-12-22T14:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247"
-        },
-        {
-          "guid": "",
           "title": "Every Premier League club's January transfer plans revealed",
           "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-22T13:51:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-transfers_7439756.jpg?20261222084601"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-transfer-transfers_7440404.jpg?20261223094903"
         },
         {
           "guid": "",
-          "title": "The tactical tweak that could save Man Utd from relegation",
-          "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-          "description": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
-          "author": "",
-          "publishedAt": "2026-12-22T11:34:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Your January transfer window questions answered",
+          "title": "Transfer Centre LIVE! Man Utd should sign Lewandowski on loan, says Scholes",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-22T11:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039"
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-robert-lewandowski_7408231.jpg?20261116225032"
         },
         {
           "guid": "",
-          "title": "Man City latest: Atletico interested in Ait-Nouri",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "title": "Everton latest: Keane unlikely to leave amid Palace interest",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-22T09:30:00Z",
+          "publishedAt": "2026-12-21T09:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
         },
         {
           "guid": "",
-          "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-          "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-          "description": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
-          "author": "",
-          "publishedAt": "2026-12-21T22:31:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-rogers-chelsea_7439651.jpg?20261221225055"
-        },
-        {
-          "guid": "",
-          "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "title": "Premier League predictor - play and see how the table could look!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-21T22:25:00Z",
+          "publishedAt": "2026-12-11T08:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
-        },
-        {
-          "guid": "",
-          "title": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
-          "url": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
-          "description": "Highlights from the Premier League match between Chelsea and Aston Villa.",
-          "author": "",
-          "publishedAt": "2026-12-21T22:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-aston-villa_7439630.jpg?20261221220239"
-        },
-        {
-          "guid": "",
-          "title": "Chelsea latest: Carra says Chavarria too small to be Premier League full-back",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-17T21:11:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
         }
       ]
     }
