@@ -4,8 +4,98 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-23T15:14:12Z",
+      "fetchedAt": "2026-12-23T20:06:47Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#0",
+          "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+          "description": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+          "author": "",
+          "publishedAt": "2026-12-23T19:20:34Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro#0",
+          "title": "Who is in Ballon d'Or contention at halfway point?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+          "description": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+          "author": "",
+          "publishedAt": "2026-12-23T17:45:27Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo#1",
+          "title": "Oxford given January transfer fee restriction",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+          "description": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+          "author": "",
+          "publishedAt": "2026-12-23T16:07:33Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o#14",
+          "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
+          "description": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
+          "author": "",
+          "publishedAt": "2026-12-23T16:00:36Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9868/live/f5794f50-fee5-11f1-9f6b-0f12987c0a22.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#0",
+          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+          "description": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:59:43Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
+          "title": "Palmer's mansion burgled as Chelsea played Villa",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+          "description": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:58:56Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#0",
+          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+          "description": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:53:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#0",
+          "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+          "description": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:34:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#0",
+          "title": "Promes drug smuggling sentence extended",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+          "description": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:32:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
           "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
@@ -17,7 +107,17 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o#3",
+          "title": "Northampton sign son of former Arsenal midfielder Edu",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
+          "description": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
+          "author": "",
+          "publishedAt": "2026-12-23T15:02:17Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41db/live/716fdce0-fedd-11f1-9964-5fae67907ab3.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#1",
           "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
           "description": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
@@ -37,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#0",
+          "guid": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#1",
           "title": "Bolton defender Taylor charged with rape",
           "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
           "description": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
@@ -57,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#1",
           "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
           "description": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
@@ -65,16 +165,6 @@
           "publishedAt": "2026-12-23T11:14:22Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
-          "title": "Palmer's mansion burgled as Chelsea played Villa",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-          "description": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-          "author": "",
-          "publishedAt": "2026-12-23T10:14:32Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o#14",
@@ -135,103 +225,33 @@
           "publishedAt": "2026-12-23T00:52:55Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#3",
-          "title": "Ruiz leaves Brighton after only four months",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-          "description": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-          "author": "",
-          "publishedAt": "2026-12-23T00:14:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo#1",
-          "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
-          "author": "",
-          "publishedAt": "2026-12-22T21:29:19Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o#1",
-          "title": "Sunderland want Amad return - Wednesday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-          "description": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-          "author": "",
-          "publishedAt": "2026-12-22T21:18:22Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#0",
-          "title": "Ipswich close to appointing England assistant Barry",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-          "description": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-          "author": "",
-          "publishedAt": "2026-12-22T20:19:51Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#1",
-          "title": "Man Utd consider move for England striker Toney",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-          "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-          "author": "",
-          "publishedAt": "2026-12-22T19:46:42Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo#0",
-          "title": "Kerr to rejoin Chelsea - just six months after leaving",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-          "description": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-          "author": "",
-          "publishedAt": "2026-12-22T19:28:20Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#1",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-          "author": "",
-          "publishedAt": "2026-12-22T17:58:06Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#3",
-          "title": "Bellingham takes nan as he is honoured by hometown",
-          "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-          "description": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-          "author": "",
-          "publishedAt": "2026-12-22T17:29:46Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-23T15:14:12Z",
+      "fetchedAt": "2026-12-23T20:06:47Z",
       "articles": [
         {
           "guid": "",
-          "title": "Brighton latest: Dunk signs one-year contract extension",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "title": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-23T15:00:00Z",
+          "publishedAt": "2026-12-23T19:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7440702.jpg?20261223190014"
+        },
+        {
+          "guid": "",
+          "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+          "url": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+          "description": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
+          "author": "",
+          "publishedAt": "2026-12-23T14:55:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-arsenal-havertz-nwaneri_7440614.jpg?20261223151955"
         },
         {
           "guid": "",
@@ -252,26 +272,6 @@
           "publishedAt": "2026-12-23T14:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
-          "title": "Sunderland latest: Brobbey suffers 'significant' injury, says Le Bris",
-          "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T13:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
-        },
-        {
-          "guid": "",
-          "title": "EFL latest: Boss says Carey to remain interim Bristol City manager",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T12:01:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-bristol-city-louis_7440495.jpg?20261223121111"
         },
         {
           "guid": "",
@@ -315,26 +315,6 @@
         },
         {
           "guid": "",
-          "title": "Crystal Palace latest: No Mateta in training ahead of Arsenal game",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T09:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
-        },
-        {
-          "guid": "",
-          "title": "Hull latest: Coyle ruled out of Liverpool game",
-          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T09:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
-        },
-        {
-          "guid": "",
           "title": "PL Predictions: How will your team fare on Boxing Day?",
           "url": "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
           "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
@@ -345,17 +325,7 @@
         },
         {
           "guid": "",
-          "title": "Ipswich latest: England assistant Barry frontrunner to take over",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-22T18:33:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-ipswich-barry-club_7440484.jpg?20261223115015"
-        },
-        {
-          "guid": "",
-          "title": "Spurs latest: De Zerbi - We have been unlucky with penalties",
+          "title": "Spurs latest: 'We have been unlucky with penalties' - De Zerbi",
           "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -375,13 +345,23 @@
         },
         {
           "guid": "",
-          "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "Arsenal bottom of the class? WSL mid-season grades",
+          "url": "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
+          "description": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble?",
           "author": "",
-          "publishedAt": "2026-12-22T14:45:00Z",
+          "publishedAt": "2026-12-22T15:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-wsl-womens-super-league_7439837.jpg?20261222110353"
+        },
+        {
+          "guid": "",
+          "title": "Why Manzambi is such a fun addition to the Premier League",
+          "url": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+          "description": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double <a href='https://www.skysports.com/football/chelsea-vs-aston-villa/6135949337861911232' target='_blank'>Aston Villa's lead at Chelsea</a>.",
+          "author": "",
+          "publishedAt": "2026-12-22T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247"
         },
         {
           "guid": "",
@@ -391,7 +371,17 @@
           "author": "",
           "publishedAt": "2026-12-22T13:51:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-transfer-transfers_7440404.jpg?20261223094903"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039"
+        },
+        {
+          "guid": "",
+          "title": "The tactical tweak that could save Man Utd from relegation",
+          "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+          "description": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+          "author": "",
+          "publishedAt": "2026-12-22T11:34:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841"
         },
         {
           "guid": "",
@@ -405,13 +395,33 @@
         },
         {
           "guid": "",
-          "title": "Everton latest: Keane unlikely to leave amid Palace interest",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+          "url": "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+          "description": "Rangers sit at the top of the tree while Kilmarnock are bottom this Christmas, but how much does that matter?",
           "author": "",
-          "publishedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-12-21T15:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-football-scottish-premiership_7439289.jpg?20261221133640"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd's most significant transfer window ever - but can they spend?",
+          "url": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+          "description": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
+          "author": "",
+          "publishedAt": "2026-12-21T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg?20261203161937"
+        },
+        {
+          "guid": "",
+          "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+          "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+          "description": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+          "author": "",
+          "publishedAt": "2026-12-21T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901"
         },
         {
           "guid": "",
