@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-24T06:09:39Z",
+      "fetchedAt": "2026-12-24T06:59:07Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo#1",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-24T06:22:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro#0",
+          "title": "Premier League cult heroes - tell us your stories",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+          "description": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+          "author": "",
+          "publishedAt": "2026-12-24T06:20:16Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo#0",
           "title": "Rogers joins Bellingham in receiving council's highest honour",
@@ -137,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o#5",
           "title": "Northampton sign son of former Arsenal midfielder Edu",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
           "description": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
@@ -187,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#3",
           "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
           "description": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
@@ -205,33 +225,13 @@
           "publishedAt": "2026-12-23T09:08:01Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a1b/live/2ccbf7e0-feb0-11f1-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pvrvgl#14",
-          "title": "Why a manager isn't just for Christmas",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pvrvgl?at_medium=RSS&at_campaign=rss",
-          "description": "Hired, Fired and Under Pressure: management in the Scottish Premiership.",
-          "author": "",
-          "publishedAt": "2026-12-23T08:00:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvrvm3.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo#0",
-          "title": "The lost art of nicknames, and why Brazilians are dropping them",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-          "description": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
-          "author": "",
-          "publishedAt": "2026-12-23T07:20:22Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-24T06:09:40Z",
+      "fetchedAt": "2026-12-24T06:59:07Z",
       "articles": [
         {
           "guid": "",
