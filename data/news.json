@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-24T14:42:26Z",
+      "fetchedAt": "2026-12-24T19:41:47Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o#0",
+          "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+          "author": "",
+          "publishedAt": "2026-12-24T18:59:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o#14",
+          "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
+          "description": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
+          "author": "",
+          "publishedAt": "2026-12-24T16:49:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o#0",
+          "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+          "description": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+          "author": "",
+          "publishedAt": "2026-12-24T16:25:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero#0",
+          "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+          "description": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+          "author": "",
+          "publishedAt": "2026-12-24T15:38:55Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo#14",
+          "title": "The big Boxing Day Scottish Premiership questions",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+          "description": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
+          "author": "",
+          "publishedAt": "2026-12-24T15:35:15Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d24/live/2abde510-ff84-11f1-b462-6bbda1ac84cb.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo#0",
           "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
@@ -17,7 +67,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#3",
           "title": "Southampton have done enough talking - Scienza",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
           "description": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
@@ -25,16 +75,6 @@
           "publishedAt": "2026-12-24T13:49:45Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o#0",
-          "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-          "description": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-          "author": "",
-          "publishedAt": "2026-12-24T13:10:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o#0",
@@ -85,16 +125,6 @@
           "publishedAt": "2026-12-24T10:04:16Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o#14",
-          "title": "Serie A interest in Hibs forward Elding - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss",
-          "description": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move...",
-          "author": "",
-          "publishedAt": "2026-12-24T08:57:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4774/live/14513190-ff09-11f1-857b-116d6e26972c.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o#0",
@@ -167,17 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo#0",
-          "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-          "author": "",
-          "publishedAt": "2026-12-23T21:39:20Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#1",
           "title": "West Brom 'great escape' hero Hoult dies aged 54",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
           "description": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
@@ -207,16 +227,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo#5",
-          "title": "Oxford given January transfer fee restriction",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-          "description": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-          "author": "",
-          "publishedAt": "2026-12-23T16:07:33Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o#14",
           "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
@@ -225,33 +235,33 @@
           "publishedAt": "2026-12-23T16:00:36Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9868/live/f5794f50-fee5-11f1-9f6b-0f12987c0a22.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#1",
-          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-          "description": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-          "author": "",
-          "publishedAt": "2026-12-23T15:59:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-24T14:42:26Z",
+      "fetchedAt": "2026-12-24T19:41:47Z",
       "articles": [
         {
           "guid": "",
-          "title": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-24T14:20:00Z",
+          "publishedAt": "2026-12-24T15:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "WATCH: 25 moments from 2026 you need to see again",
+          "url": "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-24T15:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-video-joshua_7440705.jpg?20261223190953"
         },
         {
           "guid": "",
@@ -262,16 +272,6 @@
           "publishedAt": "2026-12-24T13:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327"
-        },
-        {
-          "guid": "",
-          "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-24T13:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
         },
         {
           "guid": "",
@@ -312,6 +312,16 @@
           "publishedAt": "2026-12-24T11:55:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216"
+        },
+        {
+          "guid": "",
+          "title": "Chelsea latest: Penders signs contract extension",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-24T11:38:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
         },
         {
           "guid": "",
@@ -362,16 +372,6 @@
           "publishedAt": "2026-12-24T07:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419"
-        },
-        {
-          "guid": "",
-          "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-          "url": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
-          "description": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
-          "author": "",
-          "publishedAt": "2026-12-23T14:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-arsenal-havertz-nwaneri_7440614.jpg?20261223151955"
         },
         {
           "guid": "",
