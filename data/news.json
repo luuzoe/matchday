@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-23T20:43:52Z",
+      "fetchedAt": "2026-12-24T00:13:43Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo#0",
+          "title": "Rogers joins Bellingham in receiving council's highest honour",
+          "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+          "description": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+          "author": "",
+          "publishedAt": "2026-12-23T21:40:37Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo#0",
+          "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+          "author": "",
+          "publishedAt": "2026-12-23T21:39:20Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#0",
+          "title": "West Brom 'great escape' hero Hoult dies aged 54",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+          "description": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+          "author": "",
+          "publishedAt": "2026-12-23T21:14:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#0",
           "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
@@ -57,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
+          "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#1",
           "title": "Palmer's mansion burgled as Chelsea played Villa",
           "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
           "description": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
@@ -97,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#1",
           "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
           "description": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
@@ -117,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41db/live/716fdce0-fedd-11f1-9964-5fae67907ab3.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo#3",
           "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
           "description": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
@@ -127,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#1",
           "title": "Maresca happy with Donnarumma despite mistakes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
           "description": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
@@ -195,44 +225,24 @@
           "publishedAt": "2026-12-23T07:20:22Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#1",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-23T07:07:41Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#0",
-          "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-          "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-          "author": "",
-          "publishedAt": "2026-12-23T06:57:24Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#10",
-          "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-          "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-          "author": "",
-          "publishedAt": "2026-12-23T00:52:55Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-23T20:43:52Z",
+      "fetchedAt": "2026-12-24T00:13:43Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+          "url": "https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+          "description": "The top stories and transfer rumours from Thursday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-23T22:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
         {
           "guid": "",
           "title": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
@@ -322,16 +332,6 @@
           "publishedAt": "2026-12-22T19:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-        },
-        {
-          "guid": "",
-          "title": "Spurs latest: 'We have been unlucky with penalties' - De Zerbi",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-22T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
         },
         {
           "guid": "",
