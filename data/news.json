@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-25T10:57:43Z",
+      "fetchedAt": "2026-12-25T14:29:31Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#0",
+          "title": "66 goals in 10 games - the most remarkable day in English football history?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+          "description": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+          "author": "",
+          "publishedAt": "2026-12-25T12:02:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#0",
           "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
@@ -77,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#4",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o#6",
           "title": "Southampton have done enough talking - Scienza",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
           "description": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
@@ -167,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#6",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#4",
           "title": "Triumph, heartache & towels - Welsh football's year",
           "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
@@ -241,7 +251,7 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-25T10:57:43Z",
+      "fetchedAt": "2026-12-25T14:29:31Z",
       "articles": [
         {
           "guid": "",
