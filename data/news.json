@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-26T08:47:41Z",
+      "fetchedAt": "2026-12-26T11:25:27Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo#15",
@@ -177,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#4",
           "title": "Liverpool favour Fajardo as new technical director",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
           "description": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
@@ -187,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#2",
           "title": "Norwich appoint Tomasson head coach in Clement's absence",
           "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
           "description": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
@@ -251,17 +251,37 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-26T08:47:41Z",
+      "fetchedAt": "2026-12-26T11:25:27Z",
       "articles": [
         {
           "guid": "",
-          "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-          "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-          "description": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+          "title": "Sheff Utd vs Middlesbrough team news LIVE!",
+          "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-26T08:00:00Z",
+          "publishedAt": "2026-12-26T11:10:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7431364.jpg?20261212161018"
+        },
+        {
+          "guid": "",
+          "title": "Aston Villa vs Leeds team news LIVE!",
+          "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-26T11:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ibrahim-mbaye-aston-villa_7425317.jpg?20261205170353"
+        },
+        {
+          "guid": "",
+          "title": "EFL latest: Bristol City approach Ramsey over managerial vacancy",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-26T10:20:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
         },
         {
           "guid": "",
@@ -285,16 +305,6 @@
         },
         {
           "guid": "",
-          "title": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-24T14:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
-        },
-        {
-          "guid": "",
           "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
           "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
           "description": "Rock bottom. It has been said so often. New low. Old clich&#233;. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
@@ -312,16 +322,6 @@
           "publishedAt": "2026-12-24T12:20:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
-          "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-          "url": "https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-          "description": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
-          "author": "",
-          "publishedAt": "2026-12-24T11:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216"
         },
         {
           "guid": "",
@@ -375,16 +375,6 @@
         },
         {
           "guid": "",
-          "title": "Liverpool latest: Reds identify new technical director target",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-23T14:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
           "title": "PL Predictions: How will your team fare on Boxing Day?",
           "url": "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
           "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
@@ -432,6 +422,16 @@
           "publishedAt": "2026-12-21T15:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-football-scottish-premiership_7439289.jpg?20261221133640"
+        },
+        {
+          "guid": "",
+          "title": "From Irish league to Championship star: The rise of Jack Moylan",
+          "url": "https://www.skysports.com/football/news/11095/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
+          "description": "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
+          "author": "",
+          "publishedAt": "2026-12-21T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7422146.jpg?20261202081912"
         },
         {
           "guid": "",
