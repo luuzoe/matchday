@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T09:02:08Z",
+      "fetchedAt": "2026-12-27T12:07:08Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#16",
@@ -157,6 +157,16 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#1",
+          "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+          "description": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+          "author": "",
+          "publishedAt": "2026-12-26T21:33:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg"
+        },
+        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#1",
           "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
@@ -225,34 +235,24 @@
           "publishedAt": "2026-12-26T19:34:43Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo#1",
-          "title": "Rotherham apologise after music played as fan treated",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-          "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-          "author": "",
-          "publishedAt": "2026-12-26T19:27:08Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo#1",
-          "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-          "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-          "author": "",
-          "publishedAt": "2026-12-26T19:22:15Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T09:02:08Z",
+      "fetchedAt": "2026-12-27T12:07:08Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Hearts host Hibs in Edinburgh derby LIVE on Sky!",
+          "url": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T11:20:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440648.jpg?20261223155058"
+        },
         {
           "guid": "",
           "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
@@ -305,16 +305,6 @@
         },
         {
           "guid": "",
-          "title": "Magical Manzambi produces again as Fulham push self-destruct button",
-          "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T07:03:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827"
-        },
-        {
-          "guid": "",
           "title": "Do Arsenal have a midfield dilemma?",
           "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
           "description": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
@@ -322,6 +312,16 @@
           "publishedAt": "2026-12-27T07:03:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217"
+        },
+        {
+          "guid": "",
+          "title": "Magical Manzambi produces again as Fulham push self-destruct button",
+          "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T07:03:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827"
         },
         {
           "guid": "",
@@ -402,16 +402,6 @@
           "publishedAt": "2026-12-26T17:15:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-spurs-bournemouth_7441887.jpg?20261226170713"
-        },
-        {
-          "guid": "",
-          "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
-          "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
-          "description": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
-          "author": "",
-          "publishedAt": "2026-12-26T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-jack-hinshelwood_7442009.jpg?20261226181011"
         },
         {
           "guid": "",
