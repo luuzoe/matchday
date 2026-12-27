@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-26T22:59:01Z",
+      "fetchedAt": "2026-12-27T00:04:50Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1",
+          "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+          "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+          "author": "",
+          "publishedAt": "2026-12-26T23:41:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o#3",
+          "title": "'You have to think to change something' - Maresca on Donnarumma error",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+          "description": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-26T23:02:03Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo#0",
           "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
@@ -97,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o#7",
           "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
           "description": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League.",
@@ -235,34 +255,24 @@
           "publishedAt": "2026-12-26T06:25:23Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo#6",
-          "title": "Unlicensed betting sponsors to be banned from Premier League",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-          "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-          "author": "",
-          "publishedAt": "2026-12-26T06:07:10Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#9",
-          "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-          "author": "",
-          "publishedAt": "2026-12-24T23:02:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-26T22:59:02Z",
+      "fetchedAt": "2026-12-27T00:04:50Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man City latest: Donnarumma deserves more respect, says Redknapp",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-26T22:42:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
         {
           "guid": "",
           "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
@@ -271,7 +281,7 @@
           "author": "",
           "publishedAt": "2026-12-26T22:24:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226224616"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713"
         },
         {
           "guid": "",
@@ -305,16 +315,6 @@
         },
         {
           "guid": "",
-          "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
-          "url": "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
-          "description": "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:48:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-donnarumma-city_7442176.jpg?20261226205414"
-        },
-        {
-          "guid": "",
           "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
           "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
           "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
@@ -345,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Worst goal conceded in 2026? Cambridge United's comedy of ERRORS!",
-          "url": "https://www.skysports.com/watch/video/13627709/notts-county-vs-cambridge-a-comedy-of-errors-leads-to-a-bizarre-goal",
-          "description": "Cambridge United conceded a goal at Notts County which included the keeper firing a clearance into back of a striker and then an incredible air-kick own goal.",
-          "author": "",
-          "publishedAt": "2026-12-26T19:26:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-notts-county-cambridge_7442122.jpg?20261226193330"
-        },
-        {
-          "guid": "",
           "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
           "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
           "description": "Ruthless Rangers scored four goals at Kilmarnock to extend their Scottish Premiership lead to four points with the next Old Firm game in sight.",
@@ -372,6 +362,16 @@
           "publishedAt": "2026-12-26T18:23:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618"
+        },
+        {
+          "guid": "",
+          "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+          "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+          "description": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+          "author": "",
+          "publishedAt": "2026-12-26T18:07:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
         },
         {
           "guid": "",
