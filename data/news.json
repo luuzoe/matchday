@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T00:04:50Z",
+      "fetchedAt": "2026-12-27T02:21:54Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo#3",
+          "title": "Is the injury time out law flawed?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+          "author": "",
+          "publishedAt": "2026-12-27T00:10:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o#3",
+          "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-27T00:10:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1",
           "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
@@ -207,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o#7",
           "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
           "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
@@ -217,7 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o#7",
           "title": "Everton need to find way out of run we're in - Moyes",
           "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
           "description": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
@@ -235,33 +255,13 @@
           "publishedAt": "2026-12-26T16:51:39Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#1",
-          "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-          "description": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-          "author": "",
-          "publishedAt": "2026-12-26T16:28:27Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no#4",
-          "title": "The reasons behind Liverpool's curious running stats",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-          "description": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-          "author": "",
-          "publishedAt": "2026-12-26T06:25:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T00:04:50Z",
+      "fetchedAt": "2026-12-27T02:21:55Z",
       "articles": [
         {
           "guid": "",
