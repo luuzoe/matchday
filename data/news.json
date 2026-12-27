@@ -4,7 +4,7 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T12:07:08Z",
+      "fetchedAt": "2026-12-27T16:00:41Z",
       "articles": [
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#16",
@@ -17,7 +17,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#0",
           "title": "Five WSL players we should all know about for 2027",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
@@ -27,7 +27,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#0",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -57,7 +57,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1",
+          "guid": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#0",
           "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
           "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
@@ -77,7 +77,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo#1",
           "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
           "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
           "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
@@ -87,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo#1",
           "title": "Contentious Hull equaliser earns draw with Liverpool",
           "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
           "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
@@ -97,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o#1",
           "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
           "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
           "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
@@ -107,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro#1",
           "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
           "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
@@ -117,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo#1",
           "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
           "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
           "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
@@ -127,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo#1",
           "title": "Sunderland win at Everton as pressure mounts on Moyes",
           "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
           "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
@@ -137,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno#1",
           "title": "Gruev howler condemns Leeds to defeat at Villa",
           "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
           "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
@@ -157,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo#0",
           "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
           "description": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
@@ -167,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#0",
           "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
           "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
@@ -227,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo#2",
           "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
           "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
@@ -241,17 +241,97 @@
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T12:07:08Z",
+      "fetchedAt": "2026-12-27T16:00:42Z",
       "articles": [
         {
           "guid": "",
-          "title": "Hearts host Hibs in Edinburgh derby LIVE on Sky!",
-          "url": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
+          "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
+          "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
+          "description": "Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
+          "author": "",
+          "publishedAt": "2026-12-27T15:23:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442493.jpg?20261227152600"
+        },
+        {
+          "guid": "",
+          "title": "Joao Pedro and Palmer combine for Chelsea's second",
+          "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
+          "description": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
+          "author": "",
+          "publishedAt": "2026-12-27T15:21:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442484.jpg?20261227152106"
+        },
+        {
+          "guid": "",
+          "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
+          "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-27T11:20:00Z",
+          "publishedAt": "2026-12-27T14:55:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440648.jpg?20261223155058"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439115.jpg?20261221092100"
+        },
+        {
+          "guid": "",
+          "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
+          "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
+          "description": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
+          "author": "",
+          "publishedAt": "2026-12-27T14:12:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442444.jpg?20261227141401"
+        },
+        {
+          "guid": "",
+          "title": "RefCam to make Scottish football debut in Old Firm on Sky Sports!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T14:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442461.jpg?20261227143941"
+        },
+        {
+          "guid": "",
+          "title": "Altena's stunning free-kick earns Hearts derby win over Hibs",
+          "url": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
+          "description": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
+          "author": "",
+          "publishedAt": "2026-12-27T13:50:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730"
+        },
+        {
+          "guid": "",
+          "title": "Altena curls sensational free-kick to break derby deadlock!",
+          "url": "https://www.skysports.com/watch/video/13627836/hearts-vs-hibernian-jordi-altena-curls-sensational-free-kick-to-break-derby-deadlock",
+          "description": "Jordi Altena curls a sensational free-kick to break the deadlock in the derby between Hearts and Hibernian.",
+          "author": "",
+          "publishedAt": "2026-12-27T13:35:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-freekick-goal_7442431.jpg?20261227133852"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T13:31:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Joao Pedro scores hat-trick in Chelsea win at Coventry LIVE!",
+          "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7442502.jpg?20261227154037"
         },
         {
           "guid": "",
@@ -275,16 +355,6 @@
         },
         {
           "guid": "",
-          "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-          "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-          "description": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-          "author": "",
-          "publishedAt": "2026-12-27T07:06:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138"
-        },
-        {
-          "guid": "",
           "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
           "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
           "description": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
@@ -295,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-          "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-          "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-27T07:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-        },
-        {
-          "guid": "",
           "title": "Do Arsenal have a midfield dilemma?",
           "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
           "description": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
@@ -312,36 +372,6 @@
           "publishedAt": "2026-12-27T07:03:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217"
-        },
-        {
-          "guid": "",
-          "title": "Magical Manzambi produces again as Fulham push self-destruct button",
-          "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T07:03:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827"
-        },
-        {
-          "guid": "",
-          "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-          "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-          "description": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-27T07:03:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618"
-        },
-        {
-          "guid": "",
-          "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-          "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-          "description": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-          "author": "",
-          "publishedAt": "2026-12-27T07:03:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
         },
         {
           "guid": "",
@@ -375,16 +405,6 @@
         },
         {
           "guid": "",
-          "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T21:04:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
           "title": "Contentious Hull equaliser sees Liverpool draw",
           "url": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
           "description": "Highlights of the Premier League match between Hull and Liverpool.",
@@ -392,26 +412,6 @@
           "publishedAt": "2026-12-26T19:36:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147"
-        },
-        {
-          "guid": "",
-          "title": "Maddison strike earns Spurs win over Bournemouth",
-          "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
-          "description": "FREE TO WATCH: Highlights from Spurs&#8217; match against Bournemouth in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T17:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-spurs-bournemouth_7441887.jpg?20261226170713"
-        },
-        {
-          "guid": "",
-          "title": "Maddison lifts Spurs above Bournemouth",
-          "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
-          "description": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T16:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837"
         },
         {
           "guid": "",
