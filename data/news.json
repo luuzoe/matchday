@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T18:02:45Z",
+      "fetchedAt": "2026-12-27T20:31:25Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo#0",
+          "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+          "description": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+          "author": "",
+          "publishedAt": "2026-12-27T20:11:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo#3",
+          "title": "Pochettino 'so happy' with win over Forest",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+          "author": "",
+          "publishedAt": "2026-12-27T19:14:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o#3",
+          "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+          "description": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+          "author": "",
+          "publishedAt": "2026-12-27T19:13:56Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo#0",
+          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+          "description": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+          "author": "",
+          "publishedAt": "2026-12-27T18:24:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo#0",
+          "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+          "description": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+          "author": "",
+          "publishedAt": "2026-12-27T18:07:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#0",
           "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
@@ -18,7 +68,7 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0pwb7xc#16",
-          "title": "Sportsound: Reaction as Hearts edge by Hibs in Edinburgh derby",
+          "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
           "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
           "description": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
           "author": "",
@@ -47,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#2",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -185,83 +235,83 @@
           "publishedAt": "2026-12-26T21:33:58Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#0",
-          "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-          "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-          "author": "",
-          "publishedAt": "2026-12-26T21:16:32Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o#7",
-          "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
-          "description": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:47:53Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo#4",
-          "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:32:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86f8/live/785fef60-801f-11f0-ab3e-bd52082cd0ae.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo#3",
-          "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
-          "description": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:22:07Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T18:02:45Z",
+      "fetchedAt": "2026-12-27T20:31:25Z",
       "articles": [
         {
           "guid": "",
-          "title": "Rashford scores first PL goal in two years to put Man Utd two up",
-          "url": "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
-          "description": "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest.",
+          "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+          "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+          "description": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
           "author": "",
-          "publishedAt": "2026-12-27T17:43:00Z",
+          "publishedAt": "2026-12-27T19:36:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rashford-man-utd_7442574.jpg?20261227174312"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221"
         },
         {
           "guid": "",
-          "title": "Dowman starts for Arsenal against Crystal Palace LIVE!",
+          "title": "Man Utd latest: Gary Neville calls for TWO new defenders in January",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T19:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Forest latest: Gary Neville on 'nothing performance' vs Man Utd",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T19:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
+        },
+        {
+          "guid": "",
+          "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+          "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
+          "description": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
+          "author": "",
+          "publishedAt": "2026-12-27T18:31:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-nottm-forest_7442584.jpg?20261227175354"
+        },
+        {
+          "guid": "",
+          "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+          "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+          "description": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+          "author": "",
+          "publishedAt": "2026-12-27T18:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331"
+        },
+        {
+          "guid": "",
+          "title": "Havertz puts Arsenal in front against Crystal Palace LIVE! & highlights",
           "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-27T17:15:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-crystal-palace-arsenal_7440540.jpg?20261223132044"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-arsenal_7442663.jpg?20261227202628"
         },
         {
           "guid": "",
-          "title": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics",
-          "url": "https://www.skysports.com/watch/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
-          "description": "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande.",
+          "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
+          "url": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+          "description": "Chelsea manager Xabi Alonso labelled&#160;Joao Pedro&#160;one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
           "author": "",
-          "publishedAt": "2026-12-27T17:05:00Z",
+          "publishedAt": "2026-12-27T17:13:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7442567.jpg?20261227170749"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-xabi-alonso_7442621.jpg?20261227190436"
         },
         {
           "guid": "",
@@ -295,43 +345,13 @@
         },
         {
           "guid": "",
-          "title": "Man Utd score two quick-fire goals to lead Forest LIVE!",
-          "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T14:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331"
-        },
-        {
-          "guid": "",
-          "title": "Altena's stunning free-kick earns Hearts derby win over Hibs",
+          "title": "Altena free-kick earns Hearts derby win over Hibs",
           "url": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
           "description": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
           "author": "",
           "publishedAt": "2026-12-27T13:50:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T13:31:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T09:19:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
         },
         {
           "guid": "",
@@ -412,16 +432,6 @@
           "publishedAt": "2026-12-26T21:04:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "Aston Villa latest: Emery confirms Garnacho wants to leave",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T15:34:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
         },
         {
           "guid": "",
