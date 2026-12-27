@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T16:00:41Z",
+      "fetchedAt": "2026-12-27T18:02:45Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#0",
+          "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+          "description": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+          "author": "",
+          "publishedAt": "2026-12-27T16:20:12Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pwb7xc#16",
+          "title": "Sportsound: Reaction as Hearts edge by Hibs in Edinburgh derby",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
+          "description": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
+          "author": "",
+          "publishedAt": "2026-12-27T15:31:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#16",
           "title": "Chiakha ready for move amid links to Celtic - gossip",
@@ -205,93 +225,83 @@
           "publishedAt": "2026-12-26T20:22:07Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo#2",
-          "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:21:21Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo#3",
-          "title": "Gomez unsure why he was asked to leave pitch",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-          "description": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
-          "author": "",
-          "publishedAt": "2026-12-26T20:19:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo#2",
-          "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-          "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T19:34:43Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T16:00:42Z",
+      "fetchedAt": "2026-12-27T18:02:45Z",
       "articles": [
         {
           "guid": "",
-          "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-          "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
-          "description": "Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
+          "title": "Rashford scores first PL goal in two years to put Man Utd two up",
+          "url": "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
+          "description": "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest.",
           "author": "",
-          "publishedAt": "2026-12-27T15:23:00Z",
+          "publishedAt": "2026-12-27T17:43:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442493.jpg?20261227152600"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rashford-man-utd_7442574.jpg?20261227174312"
         },
         {
           "guid": "",
-          "title": "Joao Pedro and Palmer combine for Chelsea's second",
-          "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
-          "description": "Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
+          "title": "Dowman starts for Arsenal against Crystal Palace LIVE!",
+          "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-27T15:21:00Z",
+          "publishedAt": "2026-12-27T17:15:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442484.jpg?20261227152106"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-crystal-palace-arsenal_7440540.jpg?20261223132044"
         },
         {
           "guid": "",
-          "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
+          "title": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics",
+          "url": "https://www.skysports.com/watch/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
+          "description": "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande.",
+          "author": "",
+          "publishedAt": "2026-12-27T17:05:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7442567.jpg?20261227170749"
+        },
+        {
+          "guid": "",
+          "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T17:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+        },
+        {
+          "guid": "",
+          "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+          "url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+          "description": "Highlights from the Premier League match between Coventry and Chelsea.",
+          "author": "",
+          "publishedAt": "2026-12-27T16:11:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119"
+        },
+        {
+          "guid": "",
+          "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+          "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+          "description": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+          "author": "",
+          "publishedAt": "2026-12-27T16:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd score two quick-fire goals to lead Forest LIVE!",
           "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-27T14:55:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439115.jpg?20261221092100"
-        },
-        {
-          "guid": "",
-          "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-          "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-          "description": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-          "author": "",
-          "publishedAt": "2026-12-27T14:12:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442444.jpg?20261227141401"
-        },
-        {
-          "guid": "",
-          "title": "RefCam to make Scottish football debut in Old Firm on Sky Sports!",
-          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T14:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442461.jpg?20261227143941"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331"
         },
         {
           "guid": "",
@@ -305,16 +315,6 @@
         },
         {
           "guid": "",
-          "title": "Altena curls sensational free-kick to break derby deadlock!",
-          "url": "https://www.skysports.com/watch/video/13627836/hearts-vs-hibernian-jordi-altena-curls-sensational-free-kick-to-break-derby-deadlock",
-          "description": "Jordi Altena curls a sensational free-kick to break the deadlock in the derby between Hearts and Hibernian.",
-          "author": "",
-          "publishedAt": "2026-12-27T13:35:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-freekick-goal_7442431.jpg?20261227133852"
-        },
-        {
-          "guid": "",
           "title": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -325,13 +325,13 @@
         },
         {
           "guid": "",
-          "title": "Joao Pedro scores hat-trick in Chelsea win at Coventry LIVE!",
-          "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+          "title": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-27T12:00:00Z",
+          "publishedAt": "2026-12-27T09:19:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7442502.jpg?20261227154037"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
         },
         {
           "guid": "",
@@ -345,13 +345,13 @@
         },
         {
           "guid": "",
-          "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-          "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
-          "description": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+          "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+          "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
           "author": "",
-          "publishedAt": "2026-12-27T07:10:00Z",
+          "publishedAt": "2026-12-27T07:05:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
         },
         {
           "guid": "",
@@ -375,13 +375,13 @@
         },
         {
           "guid": "",
-          "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-          "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-          "description": "Rock bottom. It has been said so often. New low. Old clich&#233;. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
+          "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+          "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+          "description": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
           "author": "",
-          "publishedAt": "2026-12-27T07:01:00Z",
+          "publishedAt": "2026-12-27T07:03:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327"
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
         },
         {
           "guid": "",
@@ -405,43 +405,33 @@
         },
         {
           "guid": "",
-          "title": "Contentious Hull equaliser sees Liverpool draw",
-          "url": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
-          "description": "Highlights of the Premier League match between Hull and Liverpool.",
+          "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-26T19:36:00Z",
+          "publishedAt": "2026-12-26T21:04:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147"
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
         },
         {
           "guid": "",
-          "title": "The tactical tweak that could save Man Utd from relegation",
-          "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-          "description": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+          "title": "Aston Villa latest: Emery confirms Garnacho wants to leave",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-22T11:34:00Z",
+          "publishedAt": "2026-12-26T15:34:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
         },
         {
           "guid": "",
-          "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-          "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-          "description": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+          "title": "Everton latest: Top supporters don't boo their team, says Moyes",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-07-26T21:47:00Z",
+          "publishedAt": "2026-12-24T13:40:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858"
-        },
-        {
-          "guid": "",
-          "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
-          "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-          "description": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-          "author": "",
-          "publishedAt": "2026-07-26T19:24:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513"
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
         }
       ]
     }
