@@ -4,8 +4,38 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T05:40:01Z",
+      "fetchedAt": "2026-12-27T09:02:08Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#16",
+          "title": "Chiakha ready for move amid links to Celtic - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+          "description": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+          "author": "",
+          "publishedAt": "2026-12-27T08:40:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#1",
+          "title": "Five WSL players we should all know about for 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+          "author": "",
+          "publishedAt": "2026-12-27T08:35:14Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o#1",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-27T06:21:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo#3",
           "title": "Is the injury time out law flawed?",
@@ -117,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo#2",
           "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
           "description": "How Newcastle and Man City players rated following their Premier League match.",
@@ -215,54 +245,114 @@
           "publishedAt": "2026-12-26T19:22:15Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o#2",
-          "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-          "author": "",
-          "publishedAt": "2026-12-26T18:55:02Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o#7",
-          "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
-          "description": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T18:08:37Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o#7",
-          "title": "Everton need to find way out of run we're in - Moyes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-          "description": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
-          "author": "",
-          "publishedAt": "2026-12-26T17:37:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo#4",
-          "title": "Garnacho wants to leave Villa in January - Emery",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-          "description": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-          "author": "",
-          "publishedAt": "2026-12-26T16:51:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T05:40:01Z",
+      "fetchedAt": "2026-12-27T09:02:08Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T08:26:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313"
+        },
+        {
+          "guid": "",
+          "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+          "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+          "description": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+          "author": "",
+          "publishedAt": "2026-12-27T07:10:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901"
+        },
+        {
+          "guid": "",
+          "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+          "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+          "description": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+          "author": "",
+          "publishedAt": "2026-12-27T07:06:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138"
+        },
+        {
+          "guid": "",
+          "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+          "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+          "description": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+          "author": "",
+          "publishedAt": "2026-12-27T07:05:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713"
+        },
+        {
+          "guid": "",
+          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+          "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+          "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
+          "author": "",
+          "publishedAt": "2026-12-27T07:05:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
+        },
+        {
+          "guid": "",
+          "title": "Magical Manzambi produces again as Fulham push self-destruct button",
+          "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-27T07:03:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827"
+        },
+        {
+          "guid": "",
+          "title": "Do Arsenal have a midfield dilemma?",
+          "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+          "description": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+          "author": "",
+          "publishedAt": "2026-12-27T07:03:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217"
+        },
+        {
+          "guid": "",
+          "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+          "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
+          "description": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.&#160;",
+          "author": "",
+          "publishedAt": "2026-12-27T07:03:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618"
+        },
+        {
+          "guid": "",
+          "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+          "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+          "description": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+          "author": "",
+          "publishedAt": "2026-12-27T07:03:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
+        },
+        {
+          "guid": "",
+          "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+          "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+          "description": "Rock bottom. It has been said so often. New low. Old clich&#233;. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
+          "author": "",
+          "publishedAt": "2026-12-27T07:01:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327"
+        },
         {
           "guid": "",
           "title": "Man City latest: Donnarumma deserves more respect, says Redknapp",
@@ -272,16 +362,6 @@
           "publishedAt": "2026-12-26T22:42:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
-        },
-        {
-          "guid": "",
-          "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-          "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-          "description": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-          "author": "",
-          "publishedAt": "2026-12-26T22:24:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713"
         },
         {
           "guid": "",
@@ -295,16 +375,6 @@
         },
         {
           "guid": "",
-          "title": "Papers: Alexander-Arnold to reject PL return",
-          "url": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-          "description": "The top stories and transfer rumours from Sunday's newspapers...",
-          "author": "",
-          "publishedAt": "2026-12-26T22:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
           "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -312,26 +382,6 @@
           "publishedAt": "2026-12-26T21:04:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-          "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-          "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-26T20:35:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-        },
-        {
-          "guid": "",
-          "title": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch",
-          "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
-          "description": "Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
-          "author": "",
-          "publishedAt": "2026-12-26T19:49:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-football_7442188.jpg?20261226210617"
         },
         {
           "guid": "",
@@ -345,46 +395,6 @@
         },
         {
           "guid": "",
-          "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
-          "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
-          "description": "Ruthless Rangers scored four goals at Kilmarnock to extend their Scottish Premiership lead to four points with the next Old Firm game in sight.",
-          "author": "",
-          "publishedAt": "2026-12-26T19:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7442130.jpg?20261226194104"
-        },
-        {
-          "guid": "",
-          "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-          "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-          "description": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-26T18:23:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618"
-        },
-        {
-          "guid": "",
-          "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-          "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-          "description": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-          "author": "",
-          "publishedAt": "2026-12-26T18:07:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
-        },
-        {
-          "guid": "",
-          "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-          "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T18:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827"
-        },
-        {
-          "guid": "",
           "title": "Maddison strike earns Spurs win over Bournemouth",
           "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from Spurs&#8217; match against Bournemouth in the Premier League.",
@@ -392,26 +402,6 @@
           "publishedAt": "2026-12-26T17:15:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-spurs-bournemouth_7441887.jpg?20261226170713"
-        },
-        {
-          "guid": "",
-          "title": "Celtic need late Donovan strike to deny Motherwell",
-          "url": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
-          "description": "Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
-          "author": "",
-          "publishedAt": "2026-12-26T17:08:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7441874.jpg?20261226165941"
-        },
-        {
-          "guid": "",
-          "title": "Everton continue to slide after worrying Sunderland defeat",
-          "url": "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
-          "description": "Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games.",
-          "author": "",
-          "publishedAt": "2026-12-26T17:02:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454"
         },
         {
           "guid": "",
@@ -435,13 +425,13 @@
         },
         {
           "guid": "",
-          "title": "Everton latest: Top supporters don't boo their team, says Moyes",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
+          "title": "The tactical tweak that could save Man Utd from relegation",
+          "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+          "description": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
           "author": "",
-          "publishedAt": "2026-12-24T13:40:00Z",
+          "publishedAt": "2026-12-22T11:34:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841"
         },
         {
           "guid": "",
