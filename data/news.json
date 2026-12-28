@@ -4,17 +4,57 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-27T22:13:56Z",
+      "fetchedAt": "2026-12-28T00:11:22Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m0035zc4#0",
-          "title": "Watch: Match of the Day",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
-          "description": "Highlights from three games as the festive Premier League fixtures continue.",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#1",
+          "title": "Who has made Troy's Premier League team of the week?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+          "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
           "author": "",
-          "publishedAt": "2026-12-27T23:01:25Z",
+          "publishedAt": "2026-12-27T23:56:04Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtr10.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#1",
+          "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+          "author": "",
+          "publishedAt": "2026-12-27T23:21:56Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#0",
+          "title": "How Rashford gave Man Utd something different in number nine role",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+          "description": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+          "author": "",
+          "publishedAt": "2026-12-27T23:21:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#1",
+          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+          "description": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+          "author": "",
+          "publishedAt": "2026-12-27T23:01:46Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo#0",
+          "title": "Should Arsenal's goal have been ruled out for handball?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+          "author": "",
+          "publishedAt": "2026-12-27T23:01:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o#3",
@@ -195,54 +235,34 @@
           "publishedAt": "2026-12-27T06:21:42Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo#7",
-          "title": "Is the injury time out law flawed?",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
-          "author": "",
-          "publishedAt": "2026-12-27T00:10:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o#3",
-          "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-27T00:10:52Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1",
-          "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-          "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-          "author": "",
-          "publishedAt": "2026-12-26T23:41:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o#7",
-          "title": "'You have to think to change something' - Maresca on Donnarumma error",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-          "description": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-26T23:02:03Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-27T22:13:57Z",
+      "fetchedAt": "2026-12-28T00:11:22Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+          "url": "https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+          "description": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+          "author": "",
+          "publishedAt": "2026-12-27T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006"
+        },
+        {
+          "guid": "",
+          "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+          "url": "https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+          "description": "The top stories and transfer rumours from Monday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-27T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
         {
           "guid": "",
           "title": "Palace latest: Frank disagrees with 'inconclusive' VAR call for Havertz goal",
@@ -275,7 +295,7 @@
         },
         {
           "guid": "",
-          "title": "Arsenal latest: Wright calls for attacking reinforcements in January",
+          "title": "Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -312,16 +332,6 @@
           "publishedAt": "2026-12-27T19:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Forest latest: Gary Neville on 'nothing performance' vs Man Utd",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T19:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
         },
         {
           "guid": "",
@@ -415,26 +425,6 @@
         },
         {
           "guid": "",
-          "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-          "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-          "description": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-          "author": "",
-          "publishedAt": "2026-12-27T07:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713"
-        },
-        {
-          "guid": "",
-          "title": "Do Arsenal have a midfield dilemma?",
-          "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-          "description": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-          "author": "",
-          "publishedAt": "2026-12-27T07:03:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217"
-        },
-        {
-          "guid": "",
           "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -442,6 +432,16 @@
           "publishedAt": "2026-12-26T21:04:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+        },
+        {
+          "guid": "",
+          "title": "Premier League predictor - play and see how the table could look!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-11T08:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
         }
       ]
     }
