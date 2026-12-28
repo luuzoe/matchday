@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-28T06:26:40Z",
+      "fetchedAt": "2026-12-28T09:46:05Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko#17",
+          "title": "'Kuhn among Celtic wing targets' - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
+          "description": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
+          "author": "",
+          "publishedAt": "2026-12-28T09:40:40Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/903b/live/ec41d660-029f-11f2-857b-116d6e26972c.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#1",
+          "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+          "description": "Loans have become big business for clubs in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-28T08:46:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#1",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-28T06:38:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#1",
+          "title": "'Totally obsessed' Fabregas tipped for top as coach",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
+          "description": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+          "author": "",
+          "publishedAt": "2026-12-28T06:16:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0pwc3dz#2",
           "title": "Football Daily",
@@ -197,7 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#2",
           "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
           "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
           "description": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
@@ -205,43 +245,13 @@
           "publishedAt": "2026-12-27T16:20:12Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pwb7xc#17",
-          "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
-          "description": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
-          "author": "",
-          "publishedAt": "2026-12-27T15:31:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o#17",
-          "title": "Chiakha ready for move amid links to Celtic - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
-          "description": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-          "author": "",
-          "publishedAt": "2026-12-27T08:40:07Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#2",
-          "title": "Five WSL players we should all know about for 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-          "author": "",
-          "publishedAt": "2026-12-27T08:35:14Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-28T06:26:41Z",
+      "fetchedAt": "2026-12-28T09:46:05Z",
       "articles": [
         {
           "guid": "",
@@ -295,7 +305,7 @@
         },
         {
           "guid": "",
-          "title": "Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission",
+          "title": "Arsenal latest: Arteta quizzed on Lewis-Skelly omission",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -317,7 +327,7 @@
           "guid": "",
           "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
           "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-          "description": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
+          "description": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
           "author": "",
           "publishedAt": "2026-12-27T19:36:00Z",
           "publisher": "Sky Sports",
@@ -395,43 +405,43 @@
         },
         {
           "guid": "",
-          "title": "Altena free-kick earns Hearts derby win over Hibs",
-          "url": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
-          "description": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
+          "title": "EFL latest: Bristol City given permission to speak to Ramsey",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
           "author": "",
-          "publishedAt": "2026-12-27T13:50:00Z",
+          "publishedAt": "2026-12-27T09:19:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
         },
         {
           "guid": "",
-          "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+          "title": "Transfer Centre LIVE! Arsenal urged to make attacking signings",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-27T08:26:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313"
+          "imageUrl": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536"
         },
         {
           "guid": "",
-          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-          "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-          "description": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
-          "author": "",
-          "publishedAt": "2026-12-27T07:05:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-        },
-        {
-          "guid": "",
-          "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "title": "Hull latest: Vaz set to have loan from Roma cut short",
+          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-26T21:04:00Z",
+          "publishedAt": "2026-12-26T21:08:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
+        },
+        {
+          "guid": "",
+          "title": "Ref Watch: Send in your questions for 11am show after controversial Liverpool, Arsenal calls",
+          "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-21T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/23/09/1920x1080/skysports-ref-watch-ssn-sky-sports-news_6276512.jpg?20230906161154"
         },
         {
           "guid": "",
