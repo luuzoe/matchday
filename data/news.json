@@ -4,8 +4,78 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-28T09:46:05Z",
+      "fetchedAt": "2026-12-28T17:06:28Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o#0",
+          "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+          "author": "",
+          "publishedAt": "2026-12-28T16:21:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o#0",
+          "title": "Tomasson will not 'throw away' Clement's Norwich work",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
+          "description": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
+          "author": "",
+          "publishedAt": "2026-12-28T16:11:30Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#0",
+          "title": "Sunderland great Kerr dies aged 79",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+          "description": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+          "author": "",
+          "publishedAt": "2026-12-28T15:41:22Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o#0",
+          "title": "Hibs hit with double stand closure over pyrotechnics displays",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+          "description": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+          "author": "",
+          "publishedAt": "2026-12-28T15:30:19Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o#0",
+          "title": "Bristol City given permission to hold talks with Ramsey",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+          "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
+          "author": "",
+          "publishedAt": "2026-12-28T13:18:45Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo#0",
+          "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+          "author": "",
+          "publishedAt": "2026-12-28T12:02:20Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#0",
+          "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
+          "author": "",
+          "publishedAt": "2026-12-28T10:48:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko#17",
           "title": "'Kuhn among Celtic wing targets' - gossip",
@@ -17,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/903b/live/ec41d660-029f-11f2-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo#0",
           "title": "'Player farming' and loyalty bonuses - inside football's loan market",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
           "description": "Loans have become big business for clubs in the Premier League.",
@@ -27,7 +97,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#2",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -37,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#0",
           "title": "'Totally obsessed' Fabregas tipped for top as coach",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
           "description": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
@@ -57,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#2",
           "title": "Who has made Troy's Premier League team of the week?",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
           "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -67,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#0",
           "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
@@ -77,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#1",
           "title": "How Rashford gave Man Utd something different in number nine role",
           "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
           "description": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
@@ -87,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#2",
           "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
           "description": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
@@ -97,10 +167,10 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo#1",
           "title": "Should Arsenal's goal have been ruled out for handball?",
           "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+          "description": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
           "author": "",
           "publishedAt": "2026-12-27T23:01:18Z",
           "publisher": "BBC Sport",
@@ -127,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dce/live/0a481230-023e-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno#1",
           "title": "Disasi header earns Palace deserved draw against Arsenal",
           "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
@@ -137,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo#1",
           "title": "Rashford scores stunner as Man Utd beat Forest",
           "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
@@ -147,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo#1",
           "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
           "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
           "description": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
@@ -157,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo#2",
           "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
           "description": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
@@ -165,94 +235,114 @@
           "publishedAt": "2026-12-27T21:32:06Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo#1",
-          "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-          "description": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-          "author": "",
-          "publishedAt": "2026-12-27T21:30:29Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo#1",
-          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-          "description": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-          "author": "",
-          "publishedAt": "2026-12-27T21:30:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro#1",
-          "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-          "description": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-          "author": "",
-          "publishedAt": "2026-12-27T21:11:37Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo#1",
-          "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-          "description": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-          "author": "",
-          "publishedAt": "2026-12-27T21:09:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no#1",
-          "title": "Inter weigh up Donnarumma move  - Monday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-          "author": "",
-          "publishedAt": "2026-12-27T20:48:13Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo#5",
-          "title": "Pochettino 'so happy' with win over Forest",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-          "author": "",
-          "publishedAt": "2026-12-27T19:14:52Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o#5",
-          "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
-          "description": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
-          "author": "",
-          "publishedAt": "2026-12-27T19:13:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo#2",
-          "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-          "description": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-          "author": "",
-          "publishedAt": "2026-12-27T16:20:12Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-28T09:46:05Z",
+      "fetchedAt": "2026-12-28T17:06:28Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+          "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T15:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg?20261228142936"
+        },
+        {
+          "guid": "",
+          "title": "Man City latest: Maresca seeing signs of consistency needed for title challenge",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T13:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
+        {
+          "guid": "",
+          "title": "The most eye-catching sports images of 2026",
+          "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T13:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
+        },
+        {
+          "guid": "",
+          "title": "Should Havertz goal vs Palace have been disallowed for handball?",
+          "url": "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball",
+          "description": "Ref Watch takes a closer look at Kai Havertz goal against Crystal Palace and whether or not VAR made the correct decision to allow the goal to stand.",
+          "author": "",
+          "publishedAt": "2026-12-28T11:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ref-watch-kai-havertz_7442977.jpg?20261228111849"
+        },
+        {
+          "guid": "",
+          "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
+          "url": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
+          "description": "Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
+          "author": "",
+          "publishedAt": "2026-12-28T11:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442927.jpg?20261228094657"
+        },
+        {
+          "guid": "",
+          "title": "Why Gomez is the Premier League's most unusual player",
+          "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+          "description": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
+          "author": "",
+          "publishedAt": "2026-12-28T09:29:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-brighton_7442970.jpg?20261228110206"
+        },
+        {
+          "guid": "",
+          "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+          "url": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+          "description": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma&#8217;s deputy.",
+          "author": "",
+          "publishedAt": "2026-12-28T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7442469.jpg?20261227145828"
+        },
+        {
+          "guid": "",
+          "title": "Aston Villa latest: Neville hails Emery 'as best coach in the Premier League'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T08:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+        },
         {
           "guid": "",
           "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
@@ -262,26 +352,6 @@
           "publishedAt": "2026-12-27T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006"
-        },
-        {
-          "guid": "",
-          "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-          "url": "https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-          "description": "The top stories and transfer rumours from Monday's newspapers...",
-          "author": "",
-          "publishedAt": "2026-12-27T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
-          "title": "Palace latest: Frank disagrees with 'inconclusive' VAR call for Havertz goal",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T21:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
         },
         {
           "guid": "",
@@ -295,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Crystal Palace fight back to frustrate Arsenal in draw",
-          "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-          "description": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
-          "author": "",
-          "publishedAt": "2026-12-27T21:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-axel-disasi-premier-league_7442681.jpg?20261227204351"
-        },
-        {
-          "guid": "",
           "title": "Arsenal latest: Arteta quizzed on Lewis-Skelly omission",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -315,16 +375,6 @@
         },
         {
           "guid": "",
-          "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
-          "url": "https://www.skysports.com/watch/video/13627939/gary-neville-slams-players-for-exaggerating-contact-and-suggests-red-card-as-punishment",
-          "description": "Gary Neville has believes that players should receive a red card for exaggerating contact made during the game.",
-          "author": "",
-          "publishedAt": "2026-12-27T20:39:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-neville-red-card_7442689.jpg?20261227205658"
-        },
-        {
-          "guid": "",
           "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
           "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
           "description": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
@@ -332,76 +382,6 @@
           "publishedAt": "2026-12-27T19:36:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Gary Neville calls for TWO new defenders in January",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T19:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
-          "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
-          "description": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
-          "author": "",
-          "publishedAt": "2026-12-27T18:31:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-nottm-forest_7442584.jpg?20261227175354"
-        },
-        {
-          "guid": "",
-          "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
-          "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-          "description": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-          "author": "",
-          "publishedAt": "2026-12-27T18:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331"
-        },
-        {
-          "guid": "",
-          "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
-          "url": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-          "description": "Chelsea manager Xabi Alonso labelled&#160;Joao Pedro&#160;one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-          "author": "",
-          "publishedAt": "2026-12-27T17:13:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-xabi-alonso_7442621.jpg?20261227190436"
-        },
-        {
-          "guid": "",
-          "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
-          "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
-          "url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
-          "description": "Highlights from the Premier League match between Coventry and Chelsea.",
-          "author": "",
-          "publishedAt": "2026-12-27T16:11:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119"
-        },
-        {
-          "guid": "",
-          "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-          "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
-          "description": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
-          "author": "",
-          "publishedAt": "2026-12-27T16:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749"
         },
         {
           "guid": "",
@@ -425,33 +405,43 @@
         },
         {
           "guid": "",
-          "title": "Hull latest: Vaz set to have loan from Roma cut short",
-          "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "title": "Ipswich latest: Talks held with Corberan over head coach position",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-26T21:08:00Z",
+          "publishedAt": "2026-12-26T17:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
+          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
         },
         {
           "guid": "",
-          "title": "Ref Watch: Send in your questions for 11am show after controversial Liverpool, Arsenal calls",
+          "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-26T08:28:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+        },
+        {
+          "guid": "",
+          "title": "Sunderland great Kerr passes away, aged 79",
+          "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-25T09:28:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-kerr-bobby-sunderland_7443148.jpg?20261228145627"
+        },
+        {
+          "guid": "",
+          "title": "Ref Watch! 'More handball than not' - Havertz call and others analysed",
           "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-21T12:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/23/09/1920x1080/skysports-ref-watch-ssn-sky-sports-news_6276512.jpg?20230906161154"
-        },
-        {
-          "guid": "",
-          "title": "Premier League predictor - play and see how the table could look!",
-          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-11T08:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-havertz-kai-arsenal_7442979.png?20261228112451"
         }
       ]
     }
