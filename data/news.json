@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-29T03:08:00Z",
+      "fetchedAt": "2026-12-29T08:07:37Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o#0",
+          "title": "The amateur goalkeepers with millions of online fans",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+          "description": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+          "author": "",
+          "publishedAt": "2026-12-29T07:32:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o#0",
+          "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+          "author": "",
+          "publishedAt": "2026-12-29T06:53:11Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2026-12-29T06:35:48Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo#0",
+          "title": "The Welshman trying to improve world's second-worst team",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+          "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+          "author": "",
+          "publishedAt": "2026-12-29T04:45:25Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sounds/play/p0pwgdry#2",
           "title": "Football Daily",
@@ -97,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o#2",
           "title": "Hibs hit with double stand closure over pyrotechnics displays",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
           "description": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
@@ -107,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o#2",
           "title": "Bristol City given permission to hold talks with Ramsey",
           "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
           "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
@@ -127,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo#5",
           "title": "Former Portadown player Ferris dies aged 25",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo?at_medium=RSS&at_campaign=rss",
           "description": "Former Portadown and Ballyclare Comrades player Callum Ferris dies at the age of 25.",
@@ -137,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c10/live/96f25100-02ac-11f2-842d-97e6dbca8917.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#2",
           "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
           "description": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
@@ -167,16 +207,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#0",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-28T06:38:24Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo#2",
           "title": "'Totally obsessed' Fabregas tipped for top as coach",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
@@ -185,54 +215,24 @@
           "publishedAt": "2026-12-28T06:16:24Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#2",
-          "title": "Who has made Troy's Premier League team of the week?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-          "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-          "author": "",
-          "publishedAt": "2026-12-27T23:56:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#2",
-          "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-          "author": "",
-          "publishedAt": "2026-12-27T23:21:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o#1",
-          "title": "How Rashford gave Man Utd something different in number nine role",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-          "description": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-          "author": "",
-          "publishedAt": "2026-12-27T23:21:05Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#3",
-          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-          "description": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-          "author": "",
-          "publishedAt": "2026-12-27T23:01:46Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-29T03:08:00Z",
+      "fetchedAt": "2026-12-29T08:07:37Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "How to watch every midweek PL game on Sky Sports this week",
+          "url": "https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+          "description": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 &#8211; and you can watch every match on Sky Sports.",
+          "author": "",
+          "publishedAt": "2026-12-29T07:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7421293.jpg?20261201115559"
+        },
         {
           "guid": "",
           "title": "Papers: Cherki considering his Man City future",
@@ -345,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
-          "url": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
-          "description": "Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
-          "author": "",
-          "publishedAt": "2026-12-28T11:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442927.jpg?20261228094657"
-        },
-        {
-          "guid": "",
           "title": "Why Gomez is the Premier League's most unusual player",
           "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
           "description": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
@@ -405,16 +395,6 @@
         },
         {
           "guid": "",
-          "title": "Ipswich latest: Talks held with Corberan over head coach position",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
-        },
-        {
-          "guid": "",
           "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
           "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -432,6 +412,16 @@
           "publishedAt": "2026-12-21T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-havertz-kai-arsenal_7442979.png?20261228112451"
+        },
+        {
+          "guid": "",
+          "title": "Premier League predictor - play and see how the table could look!",
+          "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-11T08:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
         }
       ]
     }
