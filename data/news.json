@@ -4,8 +4,88 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-29T22:21:01Z",
+      "fetchedAt": "2026-12-29T23:53:32Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o#0",
+          "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+          "description": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+          "author": "",
+          "publishedAt": "2026-12-29T23:23:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo#0",
+          "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+          "author": "",
+          "publishedAt": "2026-12-29T23:12:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pwl5np#4",
+          "title": "Donnarumma dropped & Leeds move into top four",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
+          "description": "Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
+          "author": "",
+          "publishedAt": "2026-12-29T23:03:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo#0",
+          "title": "Everton left to rue missed chances in goalless draw against Man City",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+          "description": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickenson Stadium, as the Premier League match between the two sides finishes goalless.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:58:30Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo#0",
+          "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:32:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo#0",
+          "title": "Arsenal must use 'special talent' Dowman - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:31:51Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo#0",
+          "title": "Five star Leeds thrash Hull to move into top four",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:29:08Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo#2",
+          "title": "Marmoush scores but Tottenham held at home by Brighton",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+          "description": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:29:05Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do#0",
           "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
@@ -27,27 +107,17 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b3b/live/b72fb800-03d2-11f2-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo#1",
-          "title": "Man City's Donnarumma dropped for Everton game",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo#4",
+          "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+          "description": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
           "author": "",
           "publishedAt": "2026-12-29T20:00:14Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff0e/live/f48e0a50-03da-11f2-bab7-8798ccafe38e.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo#1",
-          "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-          "description": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-          "author": "",
-          "publishedAt": "2026-12-29T19:21:32Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo#5",
           "title": "Oxford to appoint Appleton as interim head coach",
           "url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
           "description": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
@@ -67,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3946/live/ccc6cf90-a082-11f1-a9bc-ad5fed338eb5.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do#4",
           "title": "Aluko likely to lead Ipswich in next two games",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
           "description": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
@@ -87,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o#3",
           "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
           "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
           "description": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
@@ -107,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff3/live/81b20c10-0390-11f2-961e-b970dd85c568.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o#3",
           "title": "Balogun World Cup ban row backfired on USA - Pochettino",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
           "description": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
@@ -127,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#4",
           "title": "Konate on Liverpool exit and wanting to become best in the world",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
           "description": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
@@ -147,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a488/live/79fb3dd0-0367-11f2-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo#3",
           "title": "The potential striker signings that could save a club's season",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at some of the strikers who could be available this January.",
@@ -167,7 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwhpn4.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o#4",
           "title": "The amateur goalkeepers with millions of online fans",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
           "description": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
@@ -175,84 +245,54 @@
           "publishedAt": "2026-12-29T07:32:00Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o#1",
-          "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-          "author": "",
-          "publishedAt": "2026-12-29T06:53:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#1",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-29T06:35:48Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo#3",
-          "title": "The Welshman trying to improve world's second-worst team",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-          "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
-          "author": "",
-          "publishedAt": "2026-12-29T04:45:25Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do#3",
-          "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-          "description": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-          "author": "",
-          "publishedAt": "2026-12-28T17:40:29Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo#5",
-          "title": "Man Utd transfer stance could open door to Amad exit",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-          "author": "",
-          "publishedAt": "2026-12-28T17:25:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o#3",
-          "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-          "author": "",
-          "publishedAt": "2026-12-28T16:21:26Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#5",
-          "title": "Sunderland great Kerr dies aged 79",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
-          "description": "As captain, Bobby Kerr led underdogs Sunderland to their famous 1973 FA Cup final victory against Leeds United.",
-          "author": "",
-          "publishedAt": "2026-12-28T15:41:22Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-29T22:21:01Z",
+      "fetchedAt": "2026-12-29T23:53:32Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man City latest: Maresca stays coy on goalkeeper choice",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-29T23:16:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+        },
+        {
+          "guid": "",
+          "title": "Everton earn deserved point as Rulli saves Man City",
+          "url": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
+          "description": "FREE TO WATCH: Highlights from Everton&#8217;s match against Manchester City in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:23:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-everton_7444074.jpg?20261229222756"
+        },
+        {
+          "guid": "",
+          "title": "Leeds latest: Farke not willing to talk Europe until his side hit 40 points",
+          "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-29T22:17:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
+        },
+        {
+          "guid": "",
+          "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+          "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+          "description": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416"
+        },
         {
           "guid": "",
           "title": "Spurs latest: 'Never seen a ref involved in a set-piece routine!' - Robertson",
@@ -265,6 +305,26 @@
         },
         {
           "guid": "",
+          "title": "Arsenal latest: Arteta ready to give Dowman more opportunities",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-29T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
+          "url": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/560774",
+          "description": "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
+          "author": "",
+          "publishedAt": "2026-12-29T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7443998.jpg?20261229215139"
+        },
+        {
+          "guid": "",
           "title": "Leeds put FIVE past Hull as Stach scores twice in rout",
           "url": "https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from the Premier League match between Hull City and Leeds United.",
@@ -272,6 +332,36 @@
           "publishedAt": "2026-12-29T21:46:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-football-premier-league_7443959.jpg?20261229213202"
+        },
+        {
+          "guid": "",
+          "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+          "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+          "description": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+          "author": "",
+          "publishedAt": "2026-12-29T21:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7443994.jpg?20261229214918"
+        },
+        {
+          "guid": "",
+          "title": "Millwall hit back to beat Portsmouth in thriller",
+          "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
+          "description": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
+          "author": "",
+          "publishedAt": "2026-12-29T21:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-millwall-portsmouth_7443978.jpg?20261229214618"
+        },
+        {
+          "guid": "",
+          "title": "Wolves drop out of top two after draw at Watford",
+          "url": "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783",
+          "description": "Wolves were booed off by their travelling fans after a gritty 0-0 draw at Watford, their fourth game without a win.",
+          "author": "",
+          "publishedAt": "2026-12-29T21:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-watford-wolves_7443934.jpg?20261229211259"
         },
         {
           "guid": "",
@@ -295,13 +385,23 @@
         },
         {
           "guid": "",
-          "title": "Leeds score five at Hull in derby demolition",
+          "title": "Leeds score five at Hull in derby demolition to go fourth",
           "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
-          "description": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth.",
+          "description": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth in the table.",
           "author": "",
           "publishedAt": "2026-12-29T21:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-nico-elvedi-leeds_7443888.jpg?20261229201826"
+        },
+        {
+          "guid": "",
+          "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+          "url": "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784",
+          "description": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
+          "author": "",
+          "publishedAt": "2026-12-29T21:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-preston-north-end_7444015.jpg?20261229215710"
         },
         {
           "guid": "",
@@ -315,26 +415,6 @@
         },
         {
           "guid": "",
-          "title": "EFL latest: Appleton set for Oxford return, Ramsey close to Bristol City move",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-29T20:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
-        },
-        {
-          "guid": "",
-          "title": "Gudjohnsen fires Blackburn past Wrexham",
-          "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
-          "description": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
-          "author": "",
-          "publishedAt": "2026-12-29T19:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-blackb-blackburn_7443847.jpg?20261229192759"
-        },
-        {
-          "guid": "",
           "title": "Man Utd latest: Juventus defender on January transfer shortlist",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -345,23 +425,13 @@
         },
         {
           "guid": "",
-          "title": "Much-improved Everton take deserved point against Man City LIVE!",
-          "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-29T18:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7444024.jpg?20261229220226"
-        },
-        {
-          "guid": "",
-          "title": "West Ham cruise to victory at Southampton LIVE!",
-          "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
+          "title": "Boro win; West Ham beat Saints & Stoke up to second - EFL highlights",
+          "url": "https://www.skysports.com/football/live-blog/11095/13626530/wrexham-vs-blackburn-live-championship-match-updates-score-stream-and-free-highlights",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-29T16:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-taty-castellanos_7444027.jpg?20261229220458"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-tomas-soucek-efl_7444018.jpg?20261229215838"
         },
         {
           "guid": "",
@@ -375,16 +445,6 @@
         },
         {
           "guid": "",
-          "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-29T12:19:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
           "title": "Transfer Centre LIVE! Ronaldo, Rashford and more...",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
@@ -392,66 +452,6 @@
           "publishedAt": "2026-12-28T18:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014"
-        },
-        {
-          "guid": "",
-          "title": "PL Predictions: How will your team fare this midweek?",
-          "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
-          "author": "",
-          "publishedAt": "2026-12-28T18:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-        },
-        {
-          "guid": "",
-          "title": "Arsenal latest: French club want to sign highly-rated academy player",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-28T17:49:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
-          "title": "Should players be sent off for feigning injury?",
-          "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-          "description": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
-          "author": "",
-          "publishedAt": "2026-12-28T17:48:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg?20261228175038"
-        },
-        {
-          "guid": "",
-          "title": "The most eye-catching sports images of 2026",
-          "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-28T13:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159"
-        },
-        {
-          "guid": "",
-          "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-28T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
-        },
-        {
-          "guid": "",
-          "title": "Ipswich latest: Talks held with Corberan over head coach position",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
         }
       ]
     }
