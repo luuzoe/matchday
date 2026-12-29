@@ -4,8 +4,58 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-29T10:54:34Z",
+      "fetchedAt": "2026-12-29T16:30:05Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo#0",
+          "title": "Arsenal must use 'special talent' Dowman - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-29T16:20:29Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0fd/live/29646510-03a1-11f2-ac2c-63cc85dabc94.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o#0",
+          "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+          "author": "",
+          "publishedAt": "2026-12-29T14:17:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no#16",
+          "title": "McInnes warns of Dundee threat to Premiership leaders",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no?at_medium=RSS&at_campaign=rss",
+          "description": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+          "author": "",
+          "publishedAt": "2026-12-29T14:03:29Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff3/live/81b20c10-0390-11f2-961e-b970dd85c568.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o#0",
+          "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+          "description": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+          "author": "",
+          "publishedAt": "2026-12-29T14:00:33Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o#0",
+          "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+          "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+          "author": "",
+          "publishedAt": "2026-12-29T11:39:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o#0",
           "title": "Konate on Liverpool exit and wanting to become best in the world",
@@ -67,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro#2",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -87,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pwgdry#2",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pwgdry#3",
           "title": "Football Daily",
           "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
           "description": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
@@ -97,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o#2",
           "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
           "description": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
@@ -107,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo#5",
           "title": "Celtic prioritise winger amid Hassan and Tounekti doubts",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo?at_medium=RSS&at_campaign=rss",
           "description": "Celtic are prioritising signing a wide player in the January transfer window after it emerged over the weekend that Haissem Hassan has \"a couple of disciplinary issues that he has to resolve\" while Sebastian Tounekti could be sidelined for the remainder of the season.",
@@ -127,7 +177,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o#3",
           "title": "EFL preview: Goodbye or good riddance to 2026?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
@@ -137,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do#2",
           "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
           "description": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
@@ -177,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o#2",
           "title": "Sunderland great Kerr dies aged 79",
           "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
           "description": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
@@ -185,44 +235,44 @@
           "publishedAt": "2026-12-28T15:41:22Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o#2",
-          "title": "Hibs hit with double stand closure over pyrotechnics displays",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-          "description": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-          "author": "",
-          "publishedAt": "2026-12-28T15:30:19Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o#2",
-          "title": "Bristol City given permission to hold talks with Ramsey",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-          "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-          "author": "",
-          "publishedAt": "2026-12-28T13:18:45Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo#0",
-          "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-          "author": "",
-          "publishedAt": "2026-12-28T12:02:20Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-29T10:54:34Z",
+      "fetchedAt": "2026-12-29T16:30:05Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Forrest: Celtic have proven 'dig deep' qualities for title race",
+          "url": "https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
+          "description": "James Forrest insists Celtic have shown the ability to \"dig in deep\" as they again find themselves the chasers in the Scottish Premiership title race.",
+          "author": "",
+          "publishedAt": "2026-12-29T15:13:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-james-forrest-celtic_7443731.jpg?20261229144754"
+        },
+        {
+          "guid": "",
+          "title": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
+          "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+          "description": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+          "author": "",
+          "publishedAt": "2026-12-29T13:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-chelsea-wesley-fofana_7414745.jpg?20261123193045"
+        },
+        {
+          "guid": "",
+          "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-29T12:19:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+        },
         {
           "guid": "",
           "title": "Everton latest: LaLiga striker added to shortlist for January",
@@ -245,17 +295,7 @@
         },
         {
           "guid": "",
-          "title": "Papers: Cherki considering his Man City future",
-          "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
-          "description": "The top stories and transfer rumours from Tuesday's newspapers...",
-          "author": "",
-          "publishedAt": "2026-12-28T22:15:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
+          "title": "Transfer Centre LIVE! Ronaldo, Rashford and more...",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
           "author": "",
@@ -295,17 +335,7 @@
         },
         {
           "guid": "",
-          "title": "Forest latest: Glasner warns Forest after Man Utd performance",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-28T17:45:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
-        },
-        {
-          "guid": "",
-          "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+          "title": "PL talking points: Spurs attack faces tough test as pressure ramps up on Moyes",
           "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
           "description": "",
           "author": "",
@@ -315,7 +345,27 @@
         },
         {
           "guid": "",
-          "title": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match",
+          "title": "The most eye-catching sports images of 2026",
+          "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T13:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159"
+        },
+        {
+          "guid": "",
+          "title": "Man Utd latest: Martinez boost as transfer plans explained",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-28T12:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
           "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
@@ -325,13 +375,13 @@
         },
         {
           "guid": "",
-          "title": "Should Havertz goal vs Palace have been disallowed for handball?",
-          "url": "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball",
-          "description": "Ref Watch takes a closer look at Kai Havertz goal against Crystal Palace and whether or not VAR made the correct decision to allow the goal to stand.",
+          "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
+          "url": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
+          "description": "Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
           "author": "",
-          "publishedAt": "2026-12-28T11:15:00Z",
+          "publishedAt": "2026-12-28T11:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ref-watch-kai-havertz_7442977.jpg?20261228111849"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442927.jpg?20261228094657"
         },
         {
           "guid": "",
@@ -355,53 +405,23 @@
         },
         {
           "guid": "",
-          "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
-          "url": "https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-          "description": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
-          "author": "",
-          "publishedAt": "2026-12-27T22:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006"
-        },
-        {
-          "guid": "",
-          "title": "Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
-          "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-          "description": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
-          "author": "",
-          "publishedAt": "2026-12-27T19:36:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221"
-        },
-        {
-          "guid": "",
-          "title": "Chelsea latest: No plans for Fofana exit",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "title": "Ipswich latest: Talks held with Corberan over head coach position",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-27T17:00:00Z",
+          "publishedAt": "2026-12-26T17:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+          "imageUrl": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123"
         },
         {
           "guid": "",
-          "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
+          "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
           "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
           "publishedAt": "2026-12-26T08:28:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-        },
-        {
-          "guid": "",
-          "title": "Ref Watch! 'More handball than not' - Havertz call and others analysed",
-          "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-21T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-havertz-kai-arsenal_7442979.png?20261228112451"
         },
         {
           "guid": "",
