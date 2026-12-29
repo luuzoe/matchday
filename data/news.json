@@ -4,17 +4,17 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-28T20:23:35Z",
+      "fetchedAt": "2026-12-29T01:02:25Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live#0",
-          "title": "Monday Night Club",
-          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-          "description": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pwgdry#2",
+          "title": "Football Daily",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+          "description": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
           "author": "",
-          "publishedAt": "2026-12-28T21:00:00Z",
+          "publishedAt": "2026-12-28T21:55:00Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o#0",
@@ -40,7 +40,7 @@
           "guid": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o#2",
           "title": "EFL preview: Goodbye or good riddance to 2026?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport highlights five things to look for in the final EFL action of 2026",
+          "description": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
           "author": "",
           "publishedAt": "2026-12-28T19:25:13Z",
           "publisher": "BBC Sport",
@@ -167,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o#0",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -185,16 +185,6 @@
           "publishedAt": "2026-12-28T06:16:24Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pwc3dz#3",
-          "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
-          "description": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
-          "author": "",
-          "publishedAt": "2026-12-28T00:34:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#2",
@@ -225,14 +215,34 @@
           "publishedAt": "2026-12-27T23:21:05Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#3",
+          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+          "description": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+          "author": "",
+          "publishedAt": "2026-12-27T23:01:46Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-28T20:23:35Z",
+      "fetchedAt": "2026-12-29T01:02:26Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Papers: Cherki considering his Man City future",
+          "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+          "description": "The top stories and transfer rumours from Tuesday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-28T22:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
         {
           "guid": "",
           "title": "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
@@ -242,6 +252,16 @@
           "publishedAt": "2026-12-28T18:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014"
+        },
+        {
+          "guid": "",
+          "title": "PL Predictions: How will your team fare this midweek?",
+          "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
+          "author": "",
+          "publishedAt": "2026-12-28T18:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
         },
         {
           "guid": "",
@@ -375,23 +395,13 @@
         },
         {
           "guid": "",
-          "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+          "title": "Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
           "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
           "description": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
           "author": "",
           "publishedAt": "2026-12-27T19:36:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221"
-        },
-        {
-          "guid": "",
-          "title": "EFL latest: Bristol City given permission to speak to Ramsey",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-27T09:19:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
         },
         {
           "guid": "",
@@ -412,16 +422,6 @@
           "publishedAt": "2026-12-26T08:28:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-        },
-        {
-          "guid": "",
-          "title": "Sunderland great Kerr passes away, aged 79",
-          "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-25T09:28:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-kerr-bobby-sunderland_7443148.jpg?20261228145627"
         },
         {
           "guid": "",
