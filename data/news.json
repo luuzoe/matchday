@@ -4,8 +4,18 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-31T00:50:51Z",
+      "fetchedAt": "2026-12-31T03:20:51Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo#1",
+          "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+          "description": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+          "author": "",
+          "publishedAt": "2026-12-31T00:58:09Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo#1",
           "title": "Who has made Troy's Premier League team of the week?",
@@ -70,7 +80,7 @@
           "guid": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo#2",
           "title": "Man Utd starting to play like a Pochettino team - Hart",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+          "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
           "author": "",
           "publishedAt": "2026-12-30T23:56:18Z",
           "publisher": "BBC Sport",
@@ -80,7 +90,7 @@
           "guid": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo#5",
           "title": "How Arsenal keep finding different ways to win",
           "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-          "description": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
+          "description": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
           "author": "",
           "publishedAt": "2026-12-30T23:55:58Z",
           "publisher": "BBC Sport",
@@ -107,7 +117,17 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f01/live/8df45930-04a6-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#1",
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pwqjvv#2",
+          "title": "Man Utd beat Sunderland for back-to-back wins",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal go six points clear & Liverpool produce stunning comeback",
+          "author": "",
+          "publishedAt": "2026-12-30T23:23:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#2",
           "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
           "description": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
@@ -217,7 +237,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502b/live/61e646b0-049b-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo#1",
           "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
           "description": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
@@ -225,33 +245,13 @@
           "publishedAt": "2026-12-30T19:11:08Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b5/live/363de060-047b-11f2-83aa-1be806eb3ef7.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo#9",
-          "title": "Manager ins and outs - 2026-27",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
-          "author": "",
-          "publishedAt": "2026-12-30T17:07:32Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo#3",
-          "title": "Bristol City appoint Oxford's Ramsey as head coach",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-          "description": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-          "author": "",
-          "publishedAt": "2026-12-30T17:00:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-31T00:50:51Z",
+      "fetchedAt": "2026-12-31T03:20:51Z",
       "articles": [
         {
           "guid": "",
