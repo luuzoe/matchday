@@ -4,8 +4,48 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-31T15:45:55Z",
+      "fetchedAt": "2026-12-31T18:53:22Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo#0",
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+          "author": "",
+          "publishedAt": "2026-12-31T17:01:59Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#0",
+          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "description": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+          "author": "",
+          "publishedAt": "2026-12-31T16:28:02Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o#3",
+          "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+          "description": "Jersey Bulls sign veteran striker Brett Pitman on a short-term basis.",
+          "author": "",
+          "publishedAt": "2026-12-31T16:07:04Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5c7/live/725842f0-0531-11f2-99bc-6bc8f8b395ce.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo#3",
+          "title": "New boss Ramsey excited by quality in Bristol City ranks",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss",
+          "description": "New Bristol City head coach Aaron Ramsey on City's quality, reconnecting with fans and getting stuck into his challenge.",
+          "author": "",
+          "publishedAt": "2026-12-31T15:53:48Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab60/live/241f7d10-052c-11f2-99bc-6bc8f8b395ce.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#0",
           "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
@@ -47,7 +87,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#2",
           "title": "'Make or break' - Championship transfer window preview",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
@@ -55,6 +95,16 @@
           "publishedAt": "2026-12-31T12:49:00Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo#4",
+          "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss",
+          "description": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
+          "author": "",
+          "publishedAt": "2026-12-31T12:12:49Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7591/live/2996de10-0512-11f2-8c99-63d4bb1b0bbe.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo#0",
@@ -97,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo#4",
           "title": "Oxford appoint Appleton as interim head coach",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
           "description": "Oxford United appoint former boss Michael Appleton as their interim head coach.",
@@ -105,16 +155,6 @@
           "publishedAt": "2026-12-31T09:37:39Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5b2/live/81d40f00-03bc-11f2-a841-eb6a387cfc73.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo#16",
-          "title": "Hibs' Elding linked with Bologna - gossip",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo?at_medium=RSS&at_campaign=rss",
-          "description": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
-          "author": "",
-          "publishedAt": "2026-12-31T09:18:11Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfa2/live/b54e89c0-0473-11f2-857b-116d6e26972c.png"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo#0",
@@ -147,7 +187,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo#2",
           "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
           "description": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
@@ -157,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo#3",
           "title": "Who has made Troy's Premier League team of the week?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
           "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -187,7 +227,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo#3",
           "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
           "description": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
@@ -195,73 +235,93 @@
           "publishedAt": "2026-12-31T00:06:24Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o#0",
-          "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-30T23:59:26Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo#0",
-          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-          "description": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-          "author": "",
-          "publishedAt": "2026-12-30T23:56:42Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo#2",
-          "title": "Man Utd starting to play like a Pochettino team - Hart",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-          "author": "",
-          "publishedAt": "2026-12-30T23:56:18Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo#5",
-          "title": "How Arsenal keep finding different ways to win",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
-          "author": "",
-          "publishedAt": "2026-12-30T23:55:58Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2369/live/e3cbd570-04a8-11f2-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-31T15:45:55Z",
+      "fetchedAt": "2026-12-31T18:53:22Z",
       "articles": [
         {
           "guid": "",
-          "title": "Gary Neville Podcast: Man Utd have turned a corner after wins",
+          "title": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
           "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-31T15:00:00Z",
+          "publishedAt": "2026-12-31T17:18:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
         },
         {
           "guid": "",
-          "title": "Everton latest: Moyes keen to get January business done early",
+          "title": "Gary Neville Podcast: Man Utd have turned a corner",
+          "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-31T17:10:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/25/08/1920x1080/skysports-football-gary-neville_6979640.png?20250801101141"
+        },
+        {
+          "guid": "",
+          "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-31T17:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536"
+        },
+        {
+          "guid": "",
+          "title": "Everton latest: Takeover progressing with TFG to support Moyes in January",
           "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-31T14:10:00Z",
+          "publishedAt": "2026-12-31T17:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+        },
+        {
+          "guid": "",
+          "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+          "url": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+          "description": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
+          "author": "",
+          "publishedAt": "2026-12-31T17:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-championship_7428319.jpg?20261208223302"
+        },
+        {
+          "guid": "",
+          "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-31T16:57:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+        },
+        {
+          "guid": "",
+          "title": "Turki Alalshikh dismisses ‘fake’ confirmation of Derby takeover",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-31T16:21:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-alalshikh-turki-alalshikh_7445196.jpg?20261231162140"
+        },
+        {
+          "guid": "",
+          "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+          "url": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+          "description": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+          "author": "",
+          "publishedAt": "2026-12-31T16:14:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651"
         },
         {
           "guid": "",
@@ -285,16 +345,6 @@
         },
         {
           "guid": "",
-          "title": "Referee for Old Firm revealed as RefCam set for Premiership debut",
-          "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-31T12:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-robertson-don_7445044.jpg?20261231124356"
-        },
-        {
-          "guid": "",
           "title": "Arsenal latest: Should Dowman start more for Gunners?",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -305,23 +355,13 @@
         },
         {
           "guid": "",
-          "title": "Dev's Digest: Team of the Season race heats up",
-          "url": "https://www.skysports.com/football/news/11095/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india",
-          "description": "The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
+          "title": "How Pochettino has reawakened Man Utd's difference-makers",
+          "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+          "description": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
           "author": "",
-          "publishedAt": "2026-12-31T12:30:00Z",
+          "publishedAt": "2026-12-31T12:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-vimal-yoganathan_7445034.jpg?20261231120726"
-        },
-        {
-          "guid": "",
-          "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
-          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-31T12:14:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-alex-scott-bournemouth_7334758.jpg?20260829154710"
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451"
         },
         {
           "guid": "",
@@ -332,16 +372,6 @@
           "publishedAt": "2026-12-31T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424"
-        },
-        {
-          "guid": "",
-          "title": "How Pochettino has reawakened Man Utd's difference-makers",
-          "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-          "description": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
-          "author": "",
-          "publishedAt": "2026-12-31T12:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451"
         },
         {
           "guid": "",
@@ -385,36 +415,6 @@
         },
         {
           "guid": "",
-          "title": "Innovative coach Rydstrom talks relationism tactics and why Man City are boring",
-          "url": "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
-          "description": "Henrik Rydstrom was one game away from pulling off a dramatic title win in Sweden. Eleven points behind when appointed in June, victory on the final day would have been enough for Hammarby to become champions for the first time in 25 years.",
-          "author": "",
-          "publishedAt": "2026-12-31T10:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-henrik-rydstrom-columbus-crew_7439576.jpg?20261221203703"
-        },
-        {
-          "guid": "",
-          "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-          "url": "https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-          "description": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
-          "author": "",
-          "publishedAt": "2026-12-31T09:25:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320098.jpg?20260812215814"
-        },
-        {
-          "guid": "",
-          "title": "EFL latest: Oxford confirm Appleton return after Ramsey departure",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-31T09:12:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/25/03/1920x1080/skysports-michael-appleton_6868040.jpg?20250326221958"
-        },
-        {
-          "guid": "",
           "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
           "url": "https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
           "description": "Jamie Carragher says he is still worried about Liverpool despite their <a href='https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614'>5-2 comeback win at Aston Villa</a>.",
@@ -425,16 +425,6 @@
         },
         {
           "guid": "",
-          "title": "WSL latest: Man Utd forward Schuller to join Frankfurt on loan",
-          "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-30T12:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-lea-schuller-man-utd_7445038.png?20261231121908"
-        },
-        {
-          "guid": "",
           "title": "Every Premier League clubs' January transfer plans revealed",
           "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
           "description": "",
@@ -442,6 +432,16 @@
           "publishedAt": "2026-12-22T13:51:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039"
+        },
+        {
+          "guid": "",
+          "title": "January transfer window 2027 - all you need to know ahead of opening",
+          "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+          "description": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+          "author": "",
+          "publishedAt": "2026-12-18T10:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/25/09/1920x1080/skysports-graphic-transfers_7009869.jpg?20250903091502"
         }
       ]
     }
