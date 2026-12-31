@@ -4,17 +4,157 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2026-12-30T22:55:17Z",
+      "fetchedAt": "2026-12-31T00:50:51Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/iplayer/episode/m0035zxm#0",
-          "title": "Match of the Day: Premier League highlights",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-          "description": "All the goals from the final round of Premier League fixtures in 2026.",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo#1",
+          "title": "Who has made Troy's Premier League team of the week?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+          "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
           "author": "",
-          "publishedAt": "2026-12-31T00:06:04Z",
+          "publishedAt": "2026-12-31T00:09:06Z",
           "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo#1",
+          "title": "Why Man Utd's January agenda hangs on Rashford's future",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+          "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+          "author": "",
+          "publishedAt": "2026-12-31T00:08:49Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo#5",
+          "title": "Coventry can't afford defensive errors - Warnock",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-31T00:08:36Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo#1",
+          "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+          "description": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+          "author": "",
+          "publishedAt": "2026-12-31T00:06:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o#1",
+          "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:59:26Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo#1",
+          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+          "description": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+          "author": "",
+          "publishedAt": "2026-12-30T23:56:42Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo#2",
+          "title": "Man Utd starting to play like a Pochettino team - Hart",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:56:18Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo#5",
+          "title": "How Arsenal keep finding different ways to win",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+          "description": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:55:58Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2369/live/e3cbd570-04a8-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo#1",
+          "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+          "description": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+          "author": "",
+          "publishedAt": "2026-12-30T23:45:38Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro#5",
+          "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
+          "description": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:32:50Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f01/live/8df45930-04a6-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#1",
+          "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+          "description": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+          "author": "",
+          "publishedAt": "2026-12-30T23:21:24Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo#5",
+          "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+          "description": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third minute of added time.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:15:21Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34fa/live/36ef4450-04a2-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o#0",
+          "title": "Liverpool score five as they fight back to beat 10-man Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+          "description": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is  sent off in the first half.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:10:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo#2",
+          "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+          "description": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T23:08:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o#5",
+          "title": "VAR is being ruined by the 'human' element - Lampard",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+          "description": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T22:54:06Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo#0",
@@ -68,23 +208,13 @@
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o#0",
-          "title": "Back-to-back wins for Man Utd as they beat Sunderland",
+          "title": "Man Utd beat Sunderland to earn consecutive wins",
           "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
           "description": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
           "author": "",
           "publishedAt": "2026-12-30T22:28:36Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502b/live/61e646b0-049b-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#3",
-          "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-          "description": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-          "author": "",
-          "publishedAt": "2026-12-30T20:08:01Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo#2",
@@ -115,144 +245,74 @@
           "publishedAt": "2026-12-30T17:00:58Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0pwp7q4#3",
-          "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-          "description": "What was the greatest EFL story of the year?",
-          "author": "",
-          "publishedAt": "2026-12-30T16:07:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o#2",
-          "title": "Quiz: How well do you remember the Championship in 2026?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
-          "description": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-          "author": "",
-          "publishedAt": "2026-12-30T12:18:13Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d117/live/9ebe6e50-047d-11f2-b462-6bbda1ac84cb.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o#3",
-          "title": "Freedman leaves role amid Premier League return links",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-          "description": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-30T11:47:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c04/live/c00a3b90-0444-11f2-b2f2-99ab563de293.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o#2",
-          "title": "Mackay leaves Hibs amid recruitment restructure",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-          "description": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-          "author": "",
-          "publishedAt": "2026-12-30T11:22:04Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fa/live/41fcb5e0-0442-11f2-b2f2-99ab563de293.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o#2",
-          "title": "How a South African teenager ended up playing with England's 1966 winners",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-          "description": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-          "author": "",
-          "publishedAt": "2026-12-30T11:16:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o#4",
-          "title": "Cardiff's Moylan living the dream amid transfer talk",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
-          "description": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-          "author": "",
-          "publishedAt": "2026-12-30T11:15:08Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33cd/live/dfce0fd0-0438-11f2-867a-3f6d23f2a099.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo#4",
-          "title": "Fifa said NI players needed British passport in 2006",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
-          "description": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
-          "author": "",
-          "publishedAt": "2026-12-30T10:31:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97ce/live/5e56fdc0-0390-11f2-961e-b970dd85c568.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego#1",
-          "title": "Santos goalkeeper and baby son die in speedboat accident",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-          "description": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-          "author": "",
-          "publishedAt": "2026-12-30T08:23:09Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno#3",
-          "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-          "description": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-          "author": "",
-          "publishedAt": "2026-12-30T07:43:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o#4",
-          "title": "'Be careful what you wish for' - Moyes warns fans",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-          "description": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-          "author": "",
-          "publishedAt": "2026-12-29T23:54:57Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ef/live/c39503e0-03df-11f2-bc25-99effdf91edc.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo#5",
-          "title": "Everton left to rue missed chances in goalless draw against Man City",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-          "description": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-          "author": "",
-          "publishedAt": "2026-12-29T22:58:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo#3",
-          "title": "Arsenal must use 'special talent' Dowman - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-          "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-29T22:31:51Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo#0",
-          "title": "Five-star Leeds thrash Hull to move into top four",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-          "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-          "author": "",
-          "publishedAt": "2026-12-29T22:29:08Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2026-12-30T22:55:17Z",
+      "fetchedAt": "2026-12-31T00:50:51Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Man Utd latest: Mainoo among best midfielders in the world - Poch",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-30T23:40:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Transfer Centre LIVE! Pochettino wants January signings 'as soon as possible'",
+          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-30T23:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261206112358"
+        },
+        {
+          "guid": "",
+          "title": "Liverpool latest: Carra still worried about Reds despite win at Villa",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-30T23:25:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+        },
+        {
+          "guid": "",
+          "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+          "url": "https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+          "description": "The top stories and transfer rumours from Thursday's newspapers...",
+          "author": "",
+          "publishedAt": "2026-12-30T23:20:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
+        {
+          "guid": "",
+          "title": "Aston Villa latest: 'Mings let his team down,' says Carra after red card",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-30T23:17:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
+        },
+        {
+          "guid": "",
+          "title": "Liverpool produce INCREDIBLE comeback to beat 10-man Villa",
+          "url": "https://www.skysports.com/watch/video/13628795/aston-villa-2-5-liverpool-premier-league-highlights",
+          "description": "FREE TO WATCH: Highlights from Aston Villa&#8217;s match against Liverpool in the Premier League.",
+          "author": "",
+          "publishedAt": "2026-12-30T22:58:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-football_7444790.jpg?20261230221919"
+        },
         {
           "guid": "",
           "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
@@ -275,36 +335,6 @@
         },
         {
           "guid": "",
-          "title": "Sunderland latest: Le Bris hoping for January 'reinforcements'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-30T22:13:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
-        },
-        {
-          "guid": "",
-          "title": "Man Utd latest: Poch wants new signings 'as soon as possible' despite wins",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-30T22:06:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Incredible scenes! Chiesa scores with FIRST touch to put Liverpool ahead",
-          "url": "https://www.skysports.com/watch/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
-          "description": "Federico Chiesa scores to put Liverpool ahead in their Premier League clash with Aston Villa.",
-          "author": "",
-          "publishedAt": "2026-12-30T21:55:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-liverpool-football_7444736.jpg?20261230215347"
-        },
-        {
-          "guid": "",
           "title": "Arsenal edge Fulham to extend lead at top as pressure mounts on Arbeloa",
           "url": "https://www.skysports.com/watch/video/13628731/fulham-1-2-arsenal-premier-league-highlights",
           "description": "FREE TO WATCH: Highlights from Fulham&#8217;s match against Arsenal in the Premier League.",
@@ -315,7 +345,7 @@
         },
         {
           "guid": "",
-          "title": "Kim shines as table-topping Rangers beat Dundee to extend winning run",
+          "title": "Minsu shines as table-topping Rangers beat Dundee to extend winning run",
           "url": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
           "description": "Minsu Kim scored his sixth goal in six games as Rangers ended the year in style with a 3-0 victory over 10-man Dundee to extend their winning run to 11 games.",
           "author": "",
@@ -345,6 +375,16 @@
         },
         {
           "guid": "",
+          "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
+          "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
+          "description": "Newcastle's dismal home record was extended by a resurgent Nottm Forest side who came from two goals down to snatch a 2-2 draw at St James&#8217; Park in a classic game of two halves.",
+          "author": "",
+          "publishedAt": "2026-12-30T21:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-gibbs-white_7444657.jpg?20261230210535"
+        },
+        {
+          "guid": "",
           "title": "Bournemouth end winless run to keep Palace in drop zone",
           "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/559616",
           "description": "Bournemouth ended their seven-game winless run with a 2-0 victory over Crystal Palace at Selhurst Park, leaving Thomas Frank's side to finish 2026 in the Premier League relegation zone.",
@@ -362,16 +402,6 @@
           "publishedAt": "2026-12-30T21:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-igor-thiago-brentford_7444606.jpg?20261230202003"
-        },
-        {
-          "guid": "",
-          "title": "Newcastle booed off after surrendering two-goal lead in Forest draw",
-          "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
-          "description": "Newcastle were booed off after Nottingham Forest extended their dismal home record, coming from two goals down to snatch a 2-2 draw at St James&#8217; Park in a classic game of two halves.",
-          "author": "",
-          "publishedAt": "2026-12-30T21:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-gibbs-white_7444657.jpg?20261230210535"
         },
         {
           "guid": "",
@@ -405,33 +435,13 @@
         },
         {
           "guid": "",
-          "title": "Reaction as Liverpool score five to beat 10-man Villa LIVE!",
-          "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
+          "title": "Hits and misses: Rashford emerges as Poch's main man",
+          "url": "https://www.skysports.com/football/news/11095/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
           "description": "",
           "author": "",
-          "publishedAt": "2026-12-30T18:45:00Z",
+          "publishedAt": "2026-12-29T23:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-koumas-liverpool_7444786.jpg?20261230221543"
-        },
-        {
-          "guid": "",
-          "title": "Fulham latest: 'I'm a fighter' - Arbeloa expects to stay in charge",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-30T15:34:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
-        },
-        {
-          "guid": "",
-          "title": "Forest latest: Talks opened over Sporting left-back",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-30T11:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
+          "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-manchester-united_7444537.jpg?20261230193644"
         },
         {
           "guid": "",
@@ -442,16 +452,6 @@
           "publishedAt": "2026-12-29T22:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-        },
-        {
-          "guid": "",
-          "title": "Newcastle latest: I warned players of Forest response, says Jaissle",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2026-12-26T23:38:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
         }
       ]
     }
