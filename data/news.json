@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-01T21:07:45Z",
+      "fetchedAt": "2027-01-01T22:56:05Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#0",
+          "title": "My family received death threats - Calvert-Lewin",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:44:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o#1",
+          "title": "Leeds beat struggling Everton to jump into top four",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+          "description": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:39:12Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#0",
           "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
@@ -147,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#2",
           "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
           "description": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
@@ -225,43 +245,103 @@
           "publishedAt": "2026-12-31T06:29:03Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo#4",
-          "title": "Why Man Utd's January agenda hangs on Rashford's future",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-          "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-          "author": "",
-          "publishedAt": "2026-12-31T00:08:49Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo#1",
-          "title": "Coventry can't afford defensive errors - Warnock",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
-          "description": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
-          "author": "",
-          "publishedAt": "2026-12-31T00:08:36Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-01T21:07:45Z",
+      "fetchedAt": "2027-01-01T22:56:05Z",
       "articles": [
         {
           "guid": "",
-          "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
-          "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
-          "description": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+          "title": "Leeds latest: Redknapp calls CL hopes 'a reality' but where will Leeds finish?",
+          "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2027-01-01T20:33:00Z",
+          "publishedAt": "2027-01-01T22:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809"
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
+        },
+        {
+          "guid": "",
+          "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+          "url": "https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+          "description": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440"
+        },
+        {
+          "guid": "",
+          "title": "Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-01T22:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Everton latest: Redknapp concerned after 'abysmal' performance at Leeds",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-01T22:20:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+        },
+        {
+          "guid": "",
+          "title": "Papers: Man Utd open talks for defender amid PSG interest",
+          "url": "https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+          "description": "The top stories and transfer rumours from Saturday's newspapers...",
+          "author": "",
+          "publishedAt": "2027-01-01T22:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+        },
+        {
+          "guid": "",
+          "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+          "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+          "description": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:04:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
+        },
+        {
+          "guid": "",
+          "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+          "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+          "description": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811"
+        },
+        {
+          "guid": "",
+          "title": "Chelsea latest: Alonso explains FPL ban for staff and players",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-01T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+        },
+        {
+          "guid": "",
+          "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-01T22:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
         },
         {
           "guid": "",
@@ -272,26 +352,6 @@
           "publishedAt": "2027-01-01T20:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-        },
-        {
-          "guid": "",
-          "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T19:28:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-        },
-        {
-          "guid": "",
-          "title": "What a turnaround! Burnley come from two down to beat Sheff Utd",
-          "url": "https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
-          "description": "Highlights of the Sky Bet Championship match between Burnley and Sheffield United.",
-          "author": "",
-          "publishedAt": "2027-01-01T19:27:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-football-burnley_7445887.jpg?20270101193559"
         },
         {
           "guid": "",
@@ -315,16 +375,6 @@
         },
         {
           "guid": "",
-          "title": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T18:40:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817"
-        },
-        {
-          "guid": "",
           "title": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
@@ -332,16 +382,6 @@
           "publishedAt": "2027-01-01T18:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127"
-        },
-        {
-          "guid": "",
-          "title": "Leeds 3-0 up at half-time AGAIN vs sorry Everton LIVE!",
-          "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T18:28:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445922.jpg?20270101202948"
         },
         {
           "guid": "",
@@ -365,26 +405,6 @@
         },
         {
           "guid": "",
-          "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
-          "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
-          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
-          "author": "",
-          "publishedAt": "2027-01-01T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139"
-        },
-        {
-          "guid": "",
-          "title": "West Brom edge Stoke to climb into second",
-          "url": "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
-          "description": "Callum Styles' 57th-minute tap-in gave West Bromwich Albion a 1-0 win against Stoke at The Hawthorns.",
-          "author": "",
-          "publishedAt": "2027-01-01T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-stoke-west-brom_7445693.jpg?20270101160233"
-        },
-        {
-          "guid": "",
           "title": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
           "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
@@ -405,16 +425,6 @@
         },
         {
           "guid": "",
-          "title": "Servais double steers Millwall past Wolves",
-          "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
-          "description": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
-          "author": "",
-          "publishedAt": "2027-01-01T14:20:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-servais-millwall_7445613.jpg?20270101131605"
-        },
-        {
-          "guid": "",
           "title": "January transfer window 2027 - all you need to know",
           "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
           "description": "The 2027 January transfer window is open and these are the key dates you need to know.",
@@ -432,16 +442,6 @@
           "publishedAt": "2026-12-31T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451"
-        },
-        {
-          "guid": "",
-          "title": "Brilliant Boro thump seven past Preston",
-          "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/560790",
-          "description": "Middlesbrough strengthened their position at the top of the Sky Bet Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg.",
-          "author": "",
-          "publishedAt": "2026-12-31T10:10:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-middlesbrough-fc_7445696.jpg?20270101160330"
         },
         {
           "guid": "",
