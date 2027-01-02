@@ -4,20 +4,60 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-01T22:56:05Z",
+      "fetchedAt": "2027-01-02T01:57:39Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#0",
+          "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+          "description": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+          "author": "",
+          "publishedAt": "2027-01-01T23:51:39Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#0",
+          "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+          "author": "",
+          "publishedAt": "2027-01-01T23:17:56Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#0",
           "title": "My family received death threats - Calvert-Lewin",
           "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
           "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
           "author": "",
-          "publishedAt": "2027-01-01T22:44:00Z",
+          "publishedAt": "2027-01-01T23:00:55Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o#1",
+          "guid": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o#1",
+          "title": "Everton have been in more difficult positions before - Moyes",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+          "description": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:55:23Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o#1",
+          "title": "I'm happy to have Calvert-Lewin - Farke",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:46:49Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o#0",
           "title": "Leeds beat struggling Everton to jump into top four",
           "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
           "description": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
@@ -67,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo#3",
           "title": "Charlton sign former Brighton winger March",
           "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
           "description": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
@@ -107,16 +147,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo#4",
-          "title": "The key player who never gets Wrexham headlines",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-          "description": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-          "author": "",
-          "publishedAt": "2027-01-01T08:25:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13a5/live/9f3d9d40-0529-11f2-99bc-6bc8f8b395ce.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o#2",
           "title": "Everton to open talks with Espanyol striker Fernandez",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
@@ -137,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#2",
           "title": "The men's footballers who could be on the move in January",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
@@ -157,16 +187,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvp5z7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/m0035ynj#4",
-          "title": "Football Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
-          "description": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
-          "author": "",
-          "publishedAt": "2026-12-31T17:26:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#2",
           "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
@@ -177,7 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#2",
           "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
@@ -197,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#4",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#8",
           "title": "'Make or break' - Championship transfer window preview",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
@@ -225,37 +245,27 @@
           "publishedAt": "2026-12-31T08:05:56Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo#8",
-          "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-          "description": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-          "author": "",
-          "publishedAt": "2026-12-31T07:56:20Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o#4",
-          "title": "Who am I? Plus today's other quizzes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
-          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-          "author": "",
-          "publishedAt": "2026-12-31T06:29:03Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-01T22:56:05Z",
+      "fetchedAt": "2027-01-02T01:57:40Z",
       "articles": [
         {
           "guid": "",
-          "title": "Leeds latest: Redknapp calls CL hopes 'a reality' but where will Leeds finish?",
+          "title": "PL Predictions: How will your team fare this weekend?",
+          "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+          "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
+          "author": "",
+          "publishedAt": "2027-01-01T23:20:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+        },
+        {
+          "guid": "",
+          "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
           "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -292,6 +302,16 @@
           "publishedAt": "2027-01-01T22:20:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+        },
+        {
+          "guid": "",
+          "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+          "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+          "description": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+          "author": "",
+          "publishedAt": "2027-01-01T22:17:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
         },
         {
           "guid": "",
@@ -365,16 +385,6 @@
         },
         {
           "guid": "",
-          "title": "Forest latest: 'Offer rejected for Premier League defender'",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T18:42:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
-        },
-        {
-          "guid": "",
           "title": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
           "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
           "description": "",
@@ -402,16 +412,6 @@
           "publishedAt": "2027-01-01T17:17:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T16:44:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
         },
         {
           "guid": "",
