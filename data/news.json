@@ -4,10 +4,20 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-02T08:50:55Z",
+      "fetchedAt": "2027-01-02T10:17:33Z",
       "articles": [
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#0",
+          "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+          "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+          "author": "",
+          "publishedAt": "2027-01-02T09:26:07Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#2",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -25,6 +35,16 @@
           "publishedAt": "2027-01-02T06:33:31Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sounds/play/p0pvfhf4#3",
+          "title": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&at_campaign=rss",
+          "description": "How was it leaving La Masia for London at 16, and where did he play his best football?",
+          "author": "",
+          "publishedAt": "2027-01-02T00:00:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvfhmv.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#0",
@@ -177,17 +197,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo#4",
-          "title": "Black football pioneer Stacey dies aged 82",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-          "description": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-          "author": "",
-          "publishedAt": "2026-12-31T19:48:17Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#3",
           "title": "The men's footballers who could be on the move in January",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
@@ -225,24 +235,24 @@
           "publishedAt": "2026-12-31T15:32:45Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#8",
-          "title": "'Make or break' - Championship transfer window preview",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-          "author": "",
-          "publishedAt": "2026-12-31T12:49:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-02T08:50:55Z",
+      "fetchedAt": "2027-01-02T10:17:33Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Newcastle latest: 'Bamba needs time to adjust,' says Jaissle",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-02T09:29:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+        },
         {
           "guid": "",
           "title": "PL Predictions: How will your team fare this weekend?",
@@ -252,16 +262,6 @@
           "publishedAt": "2027-01-01T23:20:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-        },
-        {
-          "guid": "",
-          "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
-          "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T22:30:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
         },
         {
           "guid": "",
@@ -282,6 +282,16 @@
           "publishedAt": "2027-01-01T22:30:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+        },
+        {
+          "guid": "",
+          "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+          "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-01T22:30:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
         },
         {
           "guid": "",
@@ -345,7 +355,7 @@
         },
         {
           "guid": "",
-          "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+          "title": "Aston Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
           "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
@@ -365,13 +375,13 @@
         },
         {
           "guid": "",
-          "title": "Burnley match 2026 home win total with New Year's Day fightback",
-          "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
-          "description": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+          "title": "Forest latest: 'Offer rejected for Premier League defender'",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "description": "",
           "author": "",
-          "publishedAt": "2027-01-01T19:20:00Z",
+          "publishedAt": "2027-01-01T18:42:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-burnley-sheffield-united_7445896.jpg?20270101194651"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
         },
         {
           "guid": "",
@@ -402,16 +412,6 @@
           "publishedAt": "2027-01-01T17:17:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-        },
-        {
-          "guid": "",
-          "title": "January transfer window 2027 - all you need to know",
-          "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
-          "description": "The 2027 January transfer window is open and these are the key dates you need to know.",
-          "author": "",
-          "publishedAt": "2027-01-01T09:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/25/09/1920x1080/skysports-graphic-transfers_7009869.jpg?20250903091502"
         },
         {
           "guid": "",
