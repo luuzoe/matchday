@@ -4,8 +4,28 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-02T20:25:37Z",
+      "fetchedAt": "2027-01-02T21:30:01Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvdeed8596w4o#5",
+          "title": "East Kilbride condemn alleged racial abuse of Balde",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvdeed8596w4o?at_medium=RSS&at_campaign=rss",
+          "description": "East Kilbride midfielder Joao Balde was allegedly racially abused by an Airdrieonians fan at the end of Saturday's Scottish League One match.",
+          "author": "",
+          "publishedAt": "2027-01-02T20:42:52Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c79c/live/b01a91d0-06e7-11f2-9d8c-1337589be89c.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6jddz8n4engo#1",
+          "title": "Everton target McKenna as Moyes successor - Sunday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jddz8n4engo?at_medium=RSS&at_campaign=rss",
+          "description": "Kieran McKenna emerging as potential successor for David Moyes at Everton, Martin Zubimendi considering options amid interest from other clubs, Roma interested in signing Alejandro Garnacho, plus more.",
+          "author": "",
+          "publishedAt": "2027-01-02T20:36:50Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a670/live/bf4bf700-06e9-11f2-b462-6bbda1ac84cb.png"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cx300l54g01zo#0",
           "title": "McGinn earns Villa draw as Bournemouth drop points again",
@@ -147,16 +167,6 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3317/live/1c3ff9c0-06c7-11f2-9baf-476164de8fe1.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sounds/play/p0px2kh9#16",
-          "title": "Listen: Reaction to Saturday's Premiership drama",
-          "url": "https://www.bbc.co.uk/sounds/play/p0px2kh9?at_medium=RSS&at_campaign=rss",
-          "description": "Kenny Macintyre and the team review all of Saturday's Scottish Premiership action",
-          "author": "",
-          "publishedAt": "2027-01-02T17:37:00Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
-        },
-        {
           "guid": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o#2",
           "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
           "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
@@ -225,33 +235,13 @@
           "publishedAt": "2027-01-02T14:57:57Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/271a/live/0a813c80-1c71-11f1-8206-178b2777dfa1.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do#3",
-          "title": "Who shone on landmark day and who looked rusty? Brighton v Man Utd ratings",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
-          "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
-          "author": "",
-          "publishedAt": "2027-01-02T14:28:09Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce11/live/f2c9ad50-06b4-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o#1",
-          "title": "With big players missing, can Celtic halt in-form Rangers?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o?at_medium=RSS&at_campaign=rss",
-          "description": "Celtic manager Martin O'Neill says he is going into the third Old Firm derby of the season with \"some big players missing\", but his depleted side will put their \"absolute heart and soul\" into trying to end Rangers' unbeaten run.",
-          "author": "",
-          "publishedAt": "2027-01-02T13:59:47Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1fd/live/9a347800-06af-11f2-83aa-1be806eb3ef7.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-02T20:25:37Z",
+      "fetchedAt": "2027-01-02T21:30:01Z",
       "articles": [
         {
           "guid": "",
@@ -265,13 +255,13 @@
         },
         {
           "guid": "",
-          "title": "Benitez sees size of task at Ipswich",
+          "title": "Benitez realises size of task at Ipswich after shock appointment",
           "url": "https://www.skysports.com/football/news/11095/13629345/rafael-benitez-sees-size-of-task-to-keep-ipswich-in-the-premier-league-after-watching-defeat-by-arsenal",
           "description": "Rafael Benitez had a watching brief at the Emirates Stadium but the new Ipswich manager, appointed just a few hours before kick-off, kept himself busy in the directors' box, continuing to scribble notes even as the game entered stoppage time.",
           "author": "",
           "publishedAt": "2027-01-02T19:39:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-rafa-benitez-ipswich-town_7446342.jpg?20270102152651"
+          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-rafael-benitez-ipswich_7446615.jpg?20270102202146"
         },
         {
           "guid": "",
@@ -305,23 +295,23 @@
         },
         {
           "guid": "",
-          "title": "Fulham latest: Arbeloa remains defiant despite fans' banner calling for exit",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-02T18:22:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855"
-        },
-        {
-          "guid": "",
-          "title": "Liverpool latest: Iraola confirms Jacquet hamstring injury",
+          "title": "Liverpool latest: Iraola confirms Jacquet injury - who could replace him?",
           "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "description": "",
           "author": "",
           "publishedAt": "2027-01-02T18:13:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+        },
+        {
+          "guid": "",
+          "title": "Transfer Centre LIVE! Mourinho rules out Vinicius Jr January exit",
+          "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-02T17:50:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/10/1920x1080/skysports-vinicius-jr-real-madrid_7379399.jpg?20261017202815"
         },
         {
           "guid": "",
@@ -375,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Hull hold on for win to leave Sunderland three points above drop zone",
-          "url": "https://www.skysports.com/watch/video/13629427/sunderland-0-1-hull-premier-league-highlights",
-          "description": "FREE TO WATCH: Highlights from Sunderland&#8217;s match against Hull City in the Premier League.",
-          "author": "",
-          "publishedAt": "2027-01-02T17:10:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-sunderland-hull_7446446.jpg?20270102171548"
-        },
-        {
-          "guid": "",
           "title": "Liverpool come from behind to beat Coventry in stoppage time",
           "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
           "description": "Liverpool completed a stunning second-half turnaround to beat Coventry 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
@@ -415,26 +395,6 @@
         },
         {
           "guid": "",
-          "title": "Forest heap misery on Fulham despite Delap red card",
-          "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
-          "description": "Nottingham Forest beat Fulham 1-0 through Neco Williams&#8217; goal and even Liam Delap's red card offered no reprieve for the beleaguered Alvaro Arbeloa.",
-          "author": "",
-          "publishedAt": "2027-01-02T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-neco-williams-nottingham-forest_7446559.jpg?20270102185439"
-        },
-        {
-          "guid": "",
-          "title": "Ajayi's bullet header beats toothless Sunderland to move Hull ninth",
-          "url": "https://www.skysports.com/football/sunderland-vs-hull-city/report/559633",
-          "description": "Toothless Sunderland were booed off as Semi Ajayi's bullet header gave Hull a 1-0 win at the Stadium of Light to move them up to ninth.",
-          "author": "",
-          "publishedAt": "2027-01-02T17:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-semi-ajayi-hull-city_7446361.jpg?20270102161432"
-        },
-        {
-          "guid": "",
           "title": "New year, same old story: Man Utd's defensive cracks exposed again",
           "url": "https://www.skysports.com/football/news/11095/13629398/man-utd-defensive-problems-why-mauricio-pochettino-needs-january-reinforcements-after-brighton-defeat",
           "description": "For a brief Christmas spell, Manchester United looked to have finally found their defensive footing.",
@@ -452,6 +412,36 @@
           "publishedAt": "2027-01-02T15:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+        },
+        {
+          "guid": "",
+          "title": "Brighton win thriller with Man Utd to go second",
+          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627",
+          "description": "Brighton won a 4-2 thriller with Man Utd to go second in the Premier League table and stall their visitors' recent revival under Mauricio Pochettino.",
+          "author": "",
+          "publishedAt": "2027-01-02T14:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-diego-gomez-brighton_7446279.jpg?20270102140237"
+        },
+        {
+          "guid": "",
+          "title": "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment",
+          "url": "https://www.skysports.com/football/news/11095/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
+          "description": "Paul Merson was left &#8220;flabbergasted&#8221; by Ipswich&#8217;s shock appointment of Rafael Benitez as their new manager.",
+          "author": "",
+          "publishedAt": "2027-01-02T13:45:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-merson-says-rafa-benitez_7446248.jpg?20270102133751"
+        },
+        {
+          "guid": "",
+          "title": "'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
+          "url": "https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
+          "description": "The moment Jamie O'Hara, Alan Pardew and Clinton Morrison found out that former Liverpool and Everton boss Rafa Benitez had been appointed the new Ipswich manager.",
+          "author": "",
+          "publishedAt": "2027-01-02T11:15:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-jamie-ohara_7446202.jpg?20270102112929"
         }
       ]
     }
