@@ -4,15 +4,45 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-02T15:54:00Z",
+      "fetchedAt": "2027-01-02T17:00:06Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/iplayer/episode/m0036k8j#15",
+          "title": "Watch Open all Mics",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036k8j?at_medium=RSS&at_campaign=rss",
+          "description": "Join the Sportsound team for all the latest Scottish football scores.",
+          "author": "",
+          "publishedAt": "2027-01-02T17:10:00Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0hmh81g.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo#0",
+          "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+          "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+          "author": "",
+          "publishedAt": "2027-01-02T16:55:06Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bc1/live/1aa7e3b0-06be-11f2-bcdd-2d50b06c43b3.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o#0",
+          "title": "New year but same defensive issues for Man Utd",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+          "author": "",
+          "publishedAt": "2027-01-02T16:45:54Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e942/live/570ba960-06c6-11f2-b462-6bbda1ac84cb.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o#2",
           "title": "Neal sorry for 'discriminatory behaviour' at Fleetwood",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
-          "description": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+          "description": "Harrison Neal says sorry after he was sacked by League Two club Fleetwood Town for \"alleged discriminatory behaviour\".",
           "author": "",
-          "publishedAt": "2027-01-02T15:44:49Z",
+          "publishedAt": "2027-01-02T16:41:30Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg"
         },
@@ -35,6 +65,16 @@
           "publishedAt": "2027-01-02T15:02:49Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9040/live/70e3ce70-06bd-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/news/articles/cq7771gl5p22o#2",
+          "title": "Prison sanctions for Barton over mobile phones",
+          "url": "https://www.bbc.co.uk/news/articles/cq7771gl5p22o?at_medium=RSS&at_campaign=rss",
+          "description": "The former footballer, who is accused of an assault at a golf club, is on remand at HMP Liverpool.",
+          "author": "",
+          "publishedAt": "2027-01-02T14:57:57Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/271a/live/0a813c80-1c71-11f1-8206-178b2777dfa1.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do#0",
@@ -67,7 +107,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058c/live/b6ead7a0-06c3-11f2-bcdd-2d50b06c43b3.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo#3",
           "title": "Ipswich reject Forest's bid for defender Davis",
           "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
           "description": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
@@ -77,7 +117,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e68/live/b15d6e80-0699-11f2-b95c-3b742ce37f43.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#2",
           "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
           "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
           "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
@@ -87,7 +127,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#3",
           "title": "Who am I? Plus today's other quizzes",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
           "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -97,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#2",
           "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
           "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
           "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
@@ -107,7 +147,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#2",
           "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
           "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
@@ -117,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#3",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#4",
           "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
           "description": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
@@ -127,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#2",
           "title": "My family received death threats - Calvert-Lewin",
           "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
           "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
@@ -167,7 +207,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#3",
           "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
           "description": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
@@ -177,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#3",
           "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
           "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
@@ -185,26 +225,6 @@
           "publishedAt": "2027-01-01T19:08:26Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo#4",
-          "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-          "description": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-          "author": "",
-          "publishedAt": "2027-01-01T15:44:39Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo#4",
-          "title": "Charlton sign former Brighton winger March",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-          "description": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-          "author": "",
-          "publishedAt": "2027-01-01T13:16:30Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o#3",
@@ -215,34 +235,24 @@
           "publishedAt": "2027-01-01T12:50:54Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo#8",
-          "title": "All done deals from January 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
-          "description": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-          "author": "",
-          "publishedAt": "2027-01-01T11:35:03Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#4",
-          "title": "The surprise contenders in Europe's top leagues",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-          "description": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-          "author": "",
-          "publishedAt": "2027-01-01T09:50:10Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-02T15:54:00Z",
+      "fetchedAt": "2027-01-02T17:00:06Z",
       "articles": [
+        {
+          "guid": "",
+          "title": "Scott starts for Bournemouth at Villa LIVE!",
+          "url": "https://www.skysports.com/football/bournemouth-vs-aston-villa/live/559625",
+          "description": "",
+          "author": "",
+          "publishedAt": "2027-01-02T16:00:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-bournemouth_7439151.jpg?20261221100446"
+        },
         {
           "guid": "",
           "title": "Ipswich latest: Benitez in stands at Arsenal to watch his new side",
@@ -315,23 +325,23 @@
         },
         {
           "guid": "",
-          "title": "Palace retake the lead at Brentford LIVE!",
+          "title": "Palace hit back to level late at Brentford in epic clash LIVE!",
           "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
           "description": "",
           "author": "",
           "publishedAt": "2027-01-02T13:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-yeremy-pino-crystal-palace_7446353.jpg?20270102154919"
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-jaidon-anthony-brentford_7446376.jpg?20270102163311"
         },
         {
           "guid": "",
-          "title": "Jesus hits woodwork with header as Forest chase opener against Fulham LIVE!",
+          "title": "Ten-man Forest beat Fulham to heap pressure on Arbeloa LIVE!",
           "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
           "description": "",
           "author": "",
           "publishedAt": "2027-01-02T13:30:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-igor-jesus-nottingham-forest_7446348.jpg?20270102154103"
+          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-neco-williams-nottingham-forest_7446378.jpg?20270102163748"
         },
         {
           "guid": "",
@@ -355,16 +365,6 @@
         },
         {
           "guid": "",
-          "title": "Reaction as Brighton beat Man Utd in six-goal stunner LIVE!",
-          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-02T11:00:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-pascal-gross-brighton_7446281.jpg?20270102141552"
-        },
-        {
-          "guid": "",
           "title": "Ipswich appoint Benitez as manager",
           "url": "https://www.skysports.com/football/news/11095/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
           "description": "Ipswich have appointed Rafa Benitez as their new manager.",
@@ -375,13 +375,13 @@
         },
         {
           "guid": "",
-          "title": "Alisson makes big mistake as Coventry lead Liverpool LIVE!",
+          "title": "Mac Allister gives Liverpool LATE lead over Coventry LIVE!",
           "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
           "description": "",
           "author": "",
           "publishedAt": "2027-01-02T10:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-victor-torp-coventry-city_7446351.jpg?20270102154538"
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-alexis-mac-allister_7446395.jpg?20270102165059"
         },
         {
           "guid": "",
@@ -395,23 +395,13 @@
         },
         {
           "guid": "",
-          "title": "Calvert-Lewin: My family received death threats after Everton exit",
-          "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-          "description": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+          "title": "Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "description": "",
           "author": "",
-          "publishedAt": "2027-01-01T22:17:00Z",
+          "publishedAt": "2027-01-01T22:00:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
-        },
-        {
-          "guid": "",
-          "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-          "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
-          "description": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
-          "author": "",
-          "publishedAt": "2027-01-01T22:04:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
+          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
         },
         {
           "guid": "",
@@ -425,23 +415,33 @@
         },
         {
           "guid": "",
-          "title": "Hull frustrating dominant Sunderland LIVE!",
+          "title": "Euro latest: 'Gabriel plays if he's better than Diomande and Vini Jr,' says Mourinho",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-31T17:44:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e0.365dm.com/27/01/1920x1080/skysports-jj-gabriel-real-madrid_7446290.jpg?20270102142504"
+        },
+        {
+          "guid": "",
+          "title": "Hull bounce back with win at Sunderland LIVE!",
           "url": "https://www.skysports.com/football/sunderland-vs-hull-city/live/559633",
           "description": "",
           "author": "",
           "publishedAt": "2026-11-11T10:19:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-nilson-angulo-john-egan_7446325.jpg?20270102151043"
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-semi-ajayi-hull-city_7446361.jpg?20270102161432"
         },
         {
           "guid": "",
-          "title": "Arsenal labouring as Ipswich threaten opening goal LIVE!",
+          "title": "Odegaard double downs Ipswich and sends Arsenal seven points clear LIVE!",
           "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/live/559624",
           "description": "",
           "author": "",
           "publishedAt": "2026-11-11T10:05:00Z",
           "publisher": "Sky Sports",
-          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-zian-flemming-gabriel-magalhaes_7446321.jpg?20270102150731"
+          "imageUrl": "https://e2.365dm.com/27/01/1920x1080/skysports-martin-odegaard-arsenal_7446362.jpg?20270102161842"
         }
       ]
     }
