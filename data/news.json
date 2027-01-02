@@ -4,13 +4,33 @@
     {
       "title": "BBC Sport",
       "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml?edition=int",
-      "fetchedAt": "2027-01-02T03:03:43Z",
+      "fetchedAt": "2027-01-02T08:50:55Z",
       "articles": [
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#0",
+          "title": "Who am I? Plus today's other quizzes",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "author": "",
+          "publishedAt": "2027-01-02T06:37:08Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+        },
+        {
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#0",
+          "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+          "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+          "author": "",
+          "publishedAt": "2027-01-02T06:33:31Z",
+          "publisher": "BBC Sport",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"
+        },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#0",
           "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
           "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-          "description": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+          "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
           "author": "",
           "publishedAt": "2027-01-01T23:51:39Z",
           "publisher": "BBC Sport",
@@ -117,7 +137,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o#2",
           "title": "We discussed following legends - Maresca on Moyes chat",
           "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
           "description": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
@@ -137,7 +157,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#0",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#2",
           "title": "The surprise contenders in Europe's top leagues",
           "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
           "description": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
@@ -147,7 +167,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o#4",
           "title": "Everton to open talks with Espanyol striker Fernandez",
           "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
           "description": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
@@ -197,7 +217,7 @@
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#2",
+          "guid": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#3",
           "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
           "description": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
@@ -205,16 +225,6 @@
           "publishedAt": "2026-12-31T15:32:45Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o#15",
-          "title": "How late Scottish manager Mackay brought belief back to Blackburn",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
-          "description": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
-          "author": "",
-          "publishedAt": "2026-12-31T13:25:23Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg"
         },
         {
           "guid": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o#8",
@@ -225,33 +235,13 @@
           "publishedAt": "2026-12-31T12:49:00Z",
           "publisher": "BBC Sport",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o#15",
-          "title": "What were the most-read Scottish sport stories of 2026?",
-          "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
-          "description": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
-          "author": "",
-          "publishedAt": "2026-12-31T11:04:13Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/640c/live/14336130-046b-11f2-b462-6bbda1ac84cb.png"
-        },
-        {
-          "guid": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo#3",
-          "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-          "description": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-          "author": "",
-          "publishedAt": "2026-12-31T08:05:56Z",
-          "publisher": "BBC Sport",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
         }
       ]
     },
     {
       "title": "Sky Sports",
       "feedUrl": "https://www.skysports.com/rss/11095",
-      "fetchedAt": "2027-01-02T03:03:44Z",
+      "fetchedAt": "2027-01-02T08:50:55Z",
       "articles": [
         {
           "guid": "",
@@ -415,16 +405,6 @@
         },
         {
           "guid": "",
-          "title": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "description": "",
-          "author": "",
-          "publishedAt": "2027-01-01T15:04:00Z",
-          "publisher": "Sky Sports",
-          "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-        },
-        {
-          "guid": "",
           "title": "January transfer window 2027 - all you need to know",
           "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
           "description": "The 2027 January transfer window is open and these are the key dates you need to know.",
@@ -442,6 +422,16 @@
           "publishedAt": "2026-12-31T12:00:00Z",
           "publisher": "Sky Sports",
           "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451"
+        },
+        {
+          "guid": "",
+          "title": "Test your knowledge with our new daily transfer quiz",
+          "url": "https://www.skysports.com/football/live-blog/11095/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more",
+          "description": "",
+          "author": "",
+          "publishedAt": "2026-12-22T15:01:00Z",
+          "publisher": "Sky Sports",
+          "imageUrl": "https://e1.365dm.com/27/01/1920x1080/skysports-quiz-football_7446125.jpg?20270102081710"
         },
         {
           "guid": "",
